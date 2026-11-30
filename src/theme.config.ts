@@ -1,4 +1,4 @@
-export const DARK_MODE_ENABLED = true;
+export const DARK_MODE_ENABLED = false;
 
 export const DARK_MODE_EXCLUDED_PATHS: string[] = [];
 
