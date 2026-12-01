@@ -36,12 +36,13 @@ export default function Layout({
   description = 'Internxt',
   segmentName = null,
   specialOffer,
+  lang: pageLang,
   pathnameForSEO,
   robots,
 }: LayoutProps) {
   const router = useRouter();
   const pathname = pathnameForSEO ? pathnameForSEO : router.pathname === '/' ? '' : router.pathname;
-  const lang = router.locale;
+  const lang = pageLang ?? router.locale;
   const langToUpperCase = lang?.toLocaleUpperCase() as string;
   const imagePreview = imageLang.has(langToUpperCase) ? langToUpperCase : 'EN';
 
