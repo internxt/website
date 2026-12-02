@@ -25,7 +25,7 @@ export enum Products {
   '20GB' = '20GB',
   '200GB' = '200GB',
   '2TB' = '2TB',
-  '5TB' = '5TB',
+  '3TB' = '3TB',
   '10TB' = '10TB',
 }
 

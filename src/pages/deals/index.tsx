@@ -14,7 +14,7 @@ export async function getStaticProps(ctx: GetStaticPropsContext) {
       heroImage: '/images/deals/deals-generic.webp',
       metatagsId: 'deals',
       couponCodeForLifetime: PromoCodeName.FreePlanUpsell,
-      popularPlanSize: '5TB',
+      popularPlanSize: '3TB',
       moreDealsUrls: {
         card1: 'deals/free-cloud-storage-deals',
         card2: 'deals/cloud-storage-lifetime',

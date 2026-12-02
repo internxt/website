@@ -52,7 +52,7 @@ export interface PriceCardProps {
 const STORAGE_LEVELS = {
   '1TB': 'Essential ',
   '2TB': 'Premium ',
-  '5TB': 'Ultimate ',
+  '3TB': 'Ultimate ',
   '10TB': 'Ultra ',
 };
 
@@ -170,11 +170,11 @@ export default function PriceCard({
         '30-day money-back guarantee',
       ],
     },
-    '5TB': {
-      title: '5TB',
+    '3TB': {
+      title: '3TB',
       price: '€1900',
       features: [
-        '5TB encrypted storage',
+        '3TB encrypted storage',
         'Zero-knowledge encryption',
         'Password-protected file sharing',
         'Post-quantum cryptography',
@@ -265,12 +265,12 @@ export default function PriceCard({
           '30-day money-back guarantee',
         ],
       },
-      '5TB': {
-        title: '5TB',
+      '3TB': {
+        title: '3TB',
         price: '1900',
         priceId: 'price_1PNxZkFAOdcgaBMQi0UCtXBj',
         features: [
-          '5TB encrypted storage',
+          '3TB encrypted storage',
           'Zero-knowledge encryption',
           'Password-protected file sharing',
           'Post-quantum cryptography',
@@ -331,12 +331,12 @@ export default function PriceCard({
           '30-day money-back guarantee',
         ],
       },
-      '5TB': {
-        title: '5TB',
+      '3TB': {
+        title: '3TB',
         price: isPcComponentes5tb ? '50' : '199.99',
         priceId: 'price_1OQ3H5FAOdcgaBMQwMJ734rd',
         features: [
-          '5TB encrypted storage',
+          '3TB encrypted storage',
           'Zero-knowledge encryption',
           'Password-protected file sharing',
           'Post-quantum cryptography',
@@ -366,12 +366,12 @@ export default function PriceCard({
     },
   };
 
-  const storageSelected = index === 0 ? '2TB' : index === 1 ? '5TB' : '10TB';
+  const storageSelected = index === 0 ? '2TB' : index === 1 ? '3TB' : '10TB';
   const storageSelectedStackCommerce =
     index === 0
       ? '2TB'
       : index === 1
-      ? '5TB'
+      ? '3TB'
       : index === 2
       ? '10TB'
       : index === 3
@@ -381,7 +381,7 @@ export default function PriceCard({
       : '100TB';
 
   const planTypePcComponentes = isLifetimePage ? 'Lifetime' : 'Subscription';
-  const storageSelectedPcComponentes = index === 0 ? '200GB' : index === 1 ? '2TB' : index === 2 ? '5TB' : '10TB';
+  const storageSelectedPcComponentes = index === 0 ? '200GB' : index === 1 ? '2TB' : index === 2 ? '3TB' : '10TB';
   const selectStorage = !isLifetimePage ? storageSelectedPcComponentes : storageSelected;
 
   const discountPCComponentes = (

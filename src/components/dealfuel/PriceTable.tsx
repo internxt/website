@@ -19,7 +19,7 @@ const PriceTable = ({ lang, country, textContent }) => {
         .split('.')[0],
     },
     TB5: {
-      storage: '5TB',
+      storage: '3TB',
       price: {
         '-1': '999',
       },
@@ -52,7 +52,7 @@ const PriceTable = ({ lang, country, textContent }) => {
         .split('.')[0],
     },
     TB5: {
-      storage: '5TB',
+      storage: '3TB',
       price: {
         '-1': '1099',
       },
@@ -97,7 +97,7 @@ const PriceTable = ({ lang, country, textContent }) => {
           planType="individual"
           storage={prices.TB5.storage}
           price={billingPrice(prices.TB5.price)}
-          cta={['checkout', 'lifetime5TB']}
+          cta={['checkout', 'lifetime3TB']}
           popular={prices.TB5.popular}
           country={country}
         />

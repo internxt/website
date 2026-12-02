@@ -15,7 +15,7 @@ export async function getStaticProps(ctx: GetStaticPropsContext) {
       metatagsId: 'free-cloud-storage-deals',
       couponCode: PromoCodeName.FreePlanUpsell,
       couponCodeForLifetime: PromoCodeName.FreePlanUpsell,
-      popularPlanSize: '5TB',
+      popularPlanSize: '3TB',
       moreDealsUrls: {
         card1: '/deals',
         card2: '/deals/cloud-storage-lifetime',
