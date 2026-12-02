@@ -22,12 +22,12 @@ interface PriceTableProps {
 const DISC_LIFETIME_PRICES = {
   eur: {
     '2TB': 249,
-    '3TB': 449,
+    '5TB': 449,
     '10TB': 749,
   },
   usd: {
     '2TB': 349,
-    '3TB': 599,
+    '5TB': 599,
     '10TB': 899,
   },
 };
@@ -146,7 +146,7 @@ const PriceTable = ({
               <div className="flex min-w-fit snap-x snap-mandatory flex-row gap-6">
                 {[
                   { storage: '2TB', price: '900.0', priceId: 'price_1PNxYtFAOdcgaBMQzkimr6OU' },
-                  { storage: '3TB', price: '1900.0', priceId: 'price_1PNxZkFAOdcgaBMQi0UCtXBj' },
+                  { storage: '5TB', price: '1900.0', priceId: 'price_1PNxZkFAOdcgaBMQi0UCtXBj' },
                   { storage: '10TB', price: '2900.0', priceId: 'price_1PLMTpFAOdcgaBMQ0Jag685H' },
                   { storage: '20TB', price: '4900.0', priceId: 'price_1RByJuFAOdcgaBMQBbzipdbU' },
                   { storage: '50TB', price: '7900.0', priceId: 'price_1RjEImFAOdcgaBMQZkAFCLqA' },

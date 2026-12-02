@@ -11,13 +11,13 @@ const MenuItems = {
   annual: [
     { label: '200GB', value: '200GB annual' },
     { label: '2TB', value: '2TB annual' },
-    { label: '3TB', value: '3TB annual' },
+    { label: '5TB', value: '5TB annual' },
     { label: '10TB', value: '10TB annual' },
   ],
   monthly: [
     { label: '200GB', value: '200GB monthly' },
     { label: '2TB', value: '2TB monthly' },
-    { label: '3TB', value: '3TB monthly' },
+    { label: '5TB', value: '5TB monthly' },
     { label: '10TB', value: '10TB monthly' },
   ],
 };
