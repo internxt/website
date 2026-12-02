@@ -16,9 +16,9 @@
         ]
       },
       "feature2": {
-        "title": "Jusqu'à 5 To de stockage",
+        "title": "Jusqu'à 3 To de stockage",
         "description": [
-          "Ne vous souciez plus jamais des limites de stockage. Profitez de jusqu'à 5 To pour tous vos contrats, feuilles de calcul, présentations et plus encore. Mettez facilement votre forfait à niveau dès que vous avez besoin de plus d'espace."
+          "Ne vous souciez plus jamais des limites de stockage. Profitez de jusqu'à 3 To pour tous vos contrats, feuilles de calcul, présentations et plus encore. Mettez facilement votre forfait à niveau dès que vous avez besoin de plus d'espace."
         ]
       },
       "feature3": {
@@ -155,7 +155,7 @@
     "planStorage": {
       "essential": "1 To",
       "premium": "2 To",
-      "ultimate": "5 To"
+      "ultimate": "3 To"
     }
   },
   "SemanticAccordion": {

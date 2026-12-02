@@ -1,7 +1,7 @@
 {
   "recommendedBy": "Recommended by:",
   "HeroSectionV3": {
-    "title": "Save 85% on 5TB lifetime cloud storage",
+    "title": "Save 85% on 3TB lifetime cloud storage",
     "subtitle": "Secure cloud storage guaranteed to protect your data and right to privacy",
     "cta": "Select plan"
   },
@@ -26,9 +26,9 @@
       "choosePlanLabel": "Choose your plan: "
     },
     "one": {
-      "title": "Save 85% on 5TB lifetime cloud storage",
+      "title": "Save 85% on 3TB lifetime cloud storage",
       "description": [
-        "Increase your cloud storage by 5TB.",
+        "Increase your cloud storage by 3TB.",
         "Store and share your files in complete privacy forever without using your hard disk space."
       ]
     }
@@ -36,7 +36,7 @@
   "FeaturesSectionForOnePlan": {
     "title": "Say goodbye to storage constraints!",
     "description": [
-      "With a 5TB lifetime plan, you can store and access your files locally without consuming your device’s physical drive space.",
+      "With a 3TB lifetime plan, you can store and access your files locally without consuming your device’s physical drive space.",
       " Enjoy peace of mind knowing your memories and important documents are safely backed up in the cloud, accessible on any device."
     ],
     "cta": "Get 85% OFF"
@@ -139,7 +139,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     },
     "title": "Lifetime storage plans",
     "subtitle": "All Internxt plans come with complete access to our privacy-focused features. Secure your plan and your files with lifetime security.",
@@ -197,8 +197,8 @@
           "Meet (3 participants)",
           "Mail (3 addresses)"
         ],
-        "5TB": [
-          "5TB zero-knowledge encrypted storage",
+        "3TB": [
+          "3TB zero-knowledge encrypted storage",
           "Post-quantum encryption",
           "Ultra fast unlimited VPN (FR, DE, PL, CA, UK)",
           "Antivirus",
@@ -215,15 +215,15 @@
     },
     "onePlan": {
       "mostPopular": "Most popular plan",
-      "title": "5TB Lifetime plan",
+      "title": "3TB Lifetime plan",
       "description": "Secure all your files and memories forever with a single, one-time payment. Get Internxt Drive, VPN, Antivirus, Meet and Mail forever.",
       "priceCard": {
         "planType": "Ultimate",
         "off": "off",
         "billingFrequency": "One-time payment",
         "cta": "Select plan",
-        "5TB": [
-          "5TB zero-knowledge encrypted storage",
+        "3TB": [
+          "3TB zero-knowledge encrypted storage",
           "Post-quantum encryption",
           "Ultra fast unlimited VPN (FR, DE, PL, CA, UK)",
           "Antivirus",
@@ -282,7 +282,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "FeatureSection": {

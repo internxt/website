@@ -65,7 +65,7 @@
       "descriptions": [
         "Internxt 是首个部署后量子加密 (Kyber-512) 的云盘，防止未来量子计算机破解标准 AES-256 加密。",
         "我们不仅提供存储，还提供完整的生态系统（VPN、杀毒、会议），通过一个安全订阅保护您的设备和身份。",
-        "不同于已取消 Pro 终身版的 Filen，Internxt 持续提供高达 5TB 的高性价比终身访问，并有 30 天退款保证。"
+        "不同于已取消 Pro 终身版的 Filen，Internxt 持续提供高达 3TB 的高性价比终身访问，并有 30 天退款保证。"
       ]
     }
   },
@@ -90,7 +90,7 @@
           },
           {
             "title": "灵活的终身计划",
-            "description": "最高 5TB 的终身访问权。支持叠加方案以扩容，并享受 {{percentage}}% 的折扣。"
+            "description": "最高 3TB 的终身访问权。支持叠加方案以扩容，并享受 {{percentage}}% 的折扣。"
           }
         ]
       },
@@ -160,7 +160,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "FaqSection": {

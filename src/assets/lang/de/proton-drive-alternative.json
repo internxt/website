@@ -56,7 +56,7 @@
       ],
       "descriptions": [
         "Internxt bietet Antivirus und Cleaner, um Ihr Gerät frei von Malware zu halten und die Leistung zu optimieren. Diese wesentlichen Sicherheitsfunktionen sind derzeit mit einem Proton-Konto nicht verfügbar.",
-        "Proton Drive bietet maximal 500 GB für den persönlichen Gebrauch. Dies ist begrenzt für große Projekte oder Mediatheken im Vergleich zu den Plänen von Internxt, die bis zu 5 TB reichen.",
+        "Proton Drive bietet maximal 500 GB für den persönlichen Gebrauch. Dies ist begrenzt für große Projekte oder Mediatheken im Vergleich zu den Plänen von Internxt, die bis zu 3 TB reichen.",
         "Proton Drive hat noch keine Post-Quanten-Verschlüsselung implementiert. Ohne PQE sind Nutzerdaten möglicherweise nicht ewig sicher, da sich Quantencomputing weiterentwickelt, um Standardalgorithmen zu knacken.",
         "Proton Drive fehlt die native Linux-Unterstützung. Internxt bietet volle Unterstützung für Linux, WebDAV, Rclone und NAS und damit mehr Flexibilität für fortgeschrittene Nutzer."
       ]
@@ -95,7 +95,7 @@
           },
           {
             "title": "Lifetime-Pläne",
-            "description": "Vermeiden Sie Abos mit einer Einmalzahlung für Pläne bis zu 5 TB. Nutzen Sie unsere Dienste für immer mit {{discount}}% Rabatt."
+            "description": "Vermeiden Sie Abos mit einer Einmalzahlung für Pläne bis zu 3 TB. Nutzen Sie unsere Dienste für immer mit {{discount}}% Rabatt."
           }
         ]
       },
@@ -165,7 +165,7 @@
     "planStorage": {
       "essential": "1 TB",
       "premium": "2 TB",
-      "ultimate": "5 TB"
+      "ultimate": "3 TB"
     }
   },
   "FaqSection": {

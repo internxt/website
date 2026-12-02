@@ -25,7 +25,7 @@
         "title": "Support für 4K und 8K Dateien",
         "description": [
           "Eine Cloud zu finden die Uploads und Cloud-Speicher für große Videodateien unterstützt kann herausfordernd sein, besonders für 4K und 8K Dateien. Mit Internxt Drive können Sie große Videodateien in die Cloud hochladen für sicheres Teilen oder Backups.",
-          "Wir bieten bis zu 5TB Cloud-Speicher für große Videodateien, genug für etwa 444 Stunden 4K oder 139 Stunden 8K Video. Sie können Ihren Plan jederzeit upgraden, so dass Ihnen nie der Speicher ausgeht."
+          "Wir bieten bis zu 3TB Cloud-Speicher für große Videodateien, genug für etwa 444 Stunden 4K oder 139 Stunden 8K Video. Sie können Ihren Plan jederzeit upgraden, so dass Ihnen nie der Speicher ausgeht."
         ]
       },
       "feature2": {
@@ -142,7 +142,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "FaqSection": {
@@ -169,7 +169,7 @@
         "question": "Kann ich große Videodateien zu Internxt Drive hochladen?",
         "answer": [
           "Ja, Sie können bis zu 40GB Videodateien mit Internxt Drive über die Web-App hochladen.",
-          "Internxt Drive bietet auch Pläne mit bis zu 5TB, was genug ist um große Videos über die Cloud hochzuladen und zu senden.",
+          "Internxt Drive bietet auch Pläne mit bis zu 3TB, was genug ist um große Videos über die Cloud hochzuladen und zu senden.",
           "Wenn Sie mehr Speicher brauchen, können Sie einen unserer Lifetime-Pläne kaufen und Ihren Speicher stapeln um zu vermeiden dass Ihnen der Speicher ausgeht."
         ]
       },

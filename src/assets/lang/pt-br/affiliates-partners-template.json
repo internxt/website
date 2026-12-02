@@ -1,7 +1,7 @@
 {
   "recommendedBy": "Recomendado por:",
   "HeroSectionV3": {
-    "title": "Economize 85% em 5 TB de armazenamento vitalício na nuvem",
+    "title": "Economize 85% em 3 TB de armazenamento vitalício na nuvem",
     "subtitle": "Armazenamento na nuvem seguro, com garantia de proteção dos seus dados e do seu direito à privacidade",
     "cta": "Selecionar plano"
   },
@@ -26,9 +26,9 @@
       "choosePlanLabel": "Escolha seu plano: "
     },
     "one": {
-      "title": "Economize 85% em 5 TB de armazenamento vitalício na nuvem",
+      "title": "Economize 85% em 3 TB de armazenamento vitalício na nuvem",
       "description": [
-        "Aumente seu armazenamento na nuvem em 5 TB.",
+        "Aumente seu armazenamento na nuvem em 3 TB.",
         "Armazene e compartilhe seus arquivos com privacidade completa para sempre, sem ocupar o espaço do seu disco rígido."
       ]
     }
@@ -36,7 +36,7 @@
   "FeaturesSectionForOnePlan": {
     "title": "Diga adeus às limitações de armazenamento!",
     "description": [
-      "Com um plano vitalício de 5 TB, você pode armazenar e acessar seus arquivos localmente sem consumir o espaço físico do disco do seu dispositivo.",
+      "Com um plano vitalício de 3 TB, você pode armazenar e acessar seus arquivos localmente sem consumir o espaço físico do disco do seu dispositivo.",
       " Tenha tranquilidade sabendo que suas memórias e seus documentos importantes estão seguros na nuvem, acessíveis em qualquer dispositivo."
     ],
     "cta": "Ganhe 85% DE DESCONTO"
@@ -139,7 +139,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     },
     "title": "Planos de armazenamento vitalício",
     "subtitle": "Todos os planos da Internxt incluem acesso completo aos nossos recursos focados em privacidade. Garanta seu plano e seus arquivos com segurança vitalícia.",
@@ -197,8 +197,8 @@
           "Meet (3 participantes)",
           "Mail (3 endereços)"
         ],
-        "5TB": [
-          "5 TB de armazenamento criptografado de conhecimento zero",
+        "3TB": [
+          "3 TB de armazenamento criptografado de conhecimento zero",
           "Criptografia pós-quântica",
           "VPN ultrarrápida e ilimitada (FR, DE, PL, CA, UK)",
           "Antivirus",
@@ -215,15 +215,15 @@
     },
     "onePlan": {
       "mostPopular": "Plano mais popular",
-      "title": "Plano vitalício de 5 TB",
+      "title": "Plano vitalício de 3 TB",
       "description": "Proteja todos os seus arquivos e memórias para sempre com um único pagamento. Tenha Internxt Drive, VPN, Antivirus, Meet e Mail para sempre.",
       "priceCard": {
         "planType": "Ultimate",
         "off": "de desconto",
         "billingFrequency": "Pagamento único",
         "cta": "Selecionar plano",
-        "5TB": [
-          "5 TB de armazenamento criptografado de conhecimento zero",
+        "3TB": [
+          "3 TB de armazenamento criptografado de conhecimento zero",
           "Criptografia pós-quântica",
           "VPN ultrarrápida e ilimitada (FR, DE, PL, CA, UK)",
           "Antivirus",
@@ -282,7 +282,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "FeatureSection": {

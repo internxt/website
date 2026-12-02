@@ -25,7 +25,7 @@
         "title": "Support pour fichiers 4K et 8K",
         "description": [
           "Trouver un stockage cloud qui supporte les uploads et le stockage cloud pour gros fichiers vidéo peut être difficile, surtout pour fichiers 4K et 8K. Avec Internxt Drive, vous pouvez uploader gros fichiers vidéo dans le cloud pour partage sécurisé ou sauvegardes.",
-          "Nous offrons jusqu'à 5 To de stockage cloud pour gros fichiers vidéo, assez pour environ 444 heures de 4K ou 139 heures de 8K vidéo. Vous pouvez upgrader votre plan à tout moment, donc vous ne manquez jamais de stockage."
+          "Nous offrons jusqu'à 3 To de stockage cloud pour gros fichiers vidéo, assez pour environ 444 heures de 4K ou 139 heures de 8K vidéo. Vous pouvez upgrader votre plan à tout moment, donc vous ne manquez jamais de stockage."
         ]
       },
       "feature2": {
@@ -142,7 +142,7 @@
     "planStorage": {
       "essential": "1 To",
       "premium": "2 To",
-      "ultimate": "5 To"
+      "ultimate": "3 To"
     }
   },
   "FaqSection": {
@@ -169,7 +169,7 @@
         "question": "Puis-je uploader gros fichiers vidéo sur Internxt Drive ?",
         "answer": [
           "Oui, vous pouvez uploader jusqu'à 40 Go de fichiers vidéo avec Internxt Drive via l'app web.",
-          "Internxt Drive offre aussi plans avec jusqu'à 5 To, qui est assez pour uploader et envoyer grosses vidéos via le cloud.",
+          "Internxt Drive offre aussi plans avec jusqu'à 3 To, qui est assez pour uploader et envoyer grosses vidéos via le cloud.",
           "Si vous avez besoin de plus de stockage, vous pouvez acheter un de nos plans à vie et empiler votre stockage pour éviter de manquer de stockage."
         ]
       },

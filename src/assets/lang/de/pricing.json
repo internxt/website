@@ -36,7 +36,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     },
     "ctaCompare": "Alle Pläne vergleichen"
   },
@@ -87,7 +87,7 @@
           },
           {
             "id": "storage_Ultimate",
-            "name": "5TB",
+            "name": "3TB",
             "avalability": {
               "Essential": false,
               "Premium": false,
@@ -458,7 +458,7 @@
       {
         "question": "Was sind Internxts Lifetime-Pläne?",
         "answer": [
-          "Wir bieten Lifetime-Pläne an, die Sie auf unserer Website kaufen können. Diese gewähren Ihnen lebenslangen Zugang zu unseren Plänen für eine einmalige Zahlung. Genießen Sie bis zu 5 TB Speicher auf Lebenszeit mit einer einmaligen Zahlung."
+          "Wir bieten Lifetime-Pläne an, die Sie auf unserer Website kaufen können. Diese gewähren Ihnen lebenslangen Zugang zu unseren Plänen für eine einmalige Zahlung. Genießen Sie bis zu 3 TB Speicher auf Lebenszeit mit einer einmaligen Zahlung."
         ]
       },
       {

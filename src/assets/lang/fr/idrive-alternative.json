@@ -24,7 +24,7 @@
         "Open-source",
         "AES-256 et Kyber-512",
         "Oui",
-        "Compétitif, pas de frais cachés, jusqu'à 5 To",
+        "Compétitif, pas de frais cachés, jusqu'à 3 To",
         "Drive, VPN, Antivirus, Cleaner, Meet, Mail, et plus encore",
         "Oui",
         "Oui",
@@ -95,7 +95,7 @@
           },
           {
             "title": "Forfaits à vie",
-            "description": "Plusieurs forfaits à vie jusqu'à 5 To, incluant l'accès au VPN, Meet, Cleaner, et plus. Accédez à ces services pour toujours avec {{discount}} % de réduction."
+            "description": "Plusieurs forfaits à vie jusqu'à 3 To, incluant l'accès au VPN, Meet, Cleaner, et plus. Accédez à ces services pour toujours avec {{discount}} % de réduction."
           }
         ]
       },
@@ -165,7 +165,7 @@
     "planStorage": {
       "essential": "1 To",
       "premium": "2 To",
-      "ultimate": "5 To"
+      "ultimate": "3 To"
     }
   },
   "FaqSection": {
@@ -194,7 +194,7 @@
       {
         "question": "IDrive est-il plus cher qu'Internxt ?",
         "answer": [
-          "IDrive coûte jusqu'à 69,95 € par an pour 5 To. Avec Internxt, vous pouvez obtenir 5 To de stockage chiffré post-quantique plus la suite de confidentialité complète avec {{percentage}} % de réduction pour la première année.",
+          "IDrive coûte jusqu'à 69,95 € par an pour 5 To. Avec Internxt, vous pouvez obtenir 3 To de stockage chiffré post-quantique plus la suite de confidentialité complète avec {{percentage}} % de réduction pour la première année.",
           "Vous pouvez également éviter les frais d'abonnement en choisissant un forfait à vie Internxt pour bénéficier d'une confidentialité totale à jamais, une option qu'IDrive ne propose pas."
         ]
       },

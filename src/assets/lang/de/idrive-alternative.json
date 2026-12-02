@@ -24,7 +24,7 @@
         "Open-Source",
         "AES-256 und Kyber-512",
         "Ja",
-        "Wettbewerbsfähig, keine versteckten Kosten, bis zu 5TB",
+        "Wettbewerbsfähig, keine versteckten Kosten, bis zu 3TB",
         "Drive, VPN, Antivirus, Cleaner, Meet, Mail und mehr",
         "Ja",
         "Ja",
@@ -95,7 +95,7 @@
           },
           {
             "title": "Lifetime-Pläne",
-            "description": "Mehrere lebenslange Pläne für bis zu 5TB, inklusive Zugang zu VPN, Meet, Cleaner und mehr. Nutzen Sie diese Dienste für immer mit {{discount}}% Rabatt."
+            "description": "Mehrere lebenslange Pläne für bis zu 3TB, inklusive Zugang zu VPN, Meet, Cleaner und mehr. Nutzen Sie diese Dienste für immer mit {{discount}}% Rabatt."
           }
         ]
       },
@@ -165,7 +165,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "FaqSection": {
@@ -194,7 +194,7 @@
       {
         "question": "Ist IDrive teurer als Internxt?",
         "answer": [
-          "IDrive kostet bis zu 69,95 € jährlich für 5TB. Mit Internxt erhalten Sie 5TB post-quanten-verschlüsselten Speicher plus die volle Privacy-Suite mit {{percentage}}% Rabatt im ersten Jahr.",
+          "IDrive kostet bis zu 69,95 € jährlich für 5TB. Mit Internxt erhalten Sie 3TB post-quanten-verschlüsselten Speicher plus die volle Privacy-Suite mit {{percentage}}% Rabatt im ersten Jahr.",
           "Sie können zudem Abo-Kosten vermeiden, indem Sie einen Internxt Lifetime-Plan wählen – eine Option, die IDrive nicht anbietet."
         ]
       },

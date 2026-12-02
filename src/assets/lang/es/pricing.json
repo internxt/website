@@ -36,7 +36,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     },
     "ctaCompare": "Comparar todos los planes"
   },
@@ -87,7 +87,7 @@
           },
           {
             "id": "storage_Ultimate",
-            "name": "5TB",
+            "name": "3TB",
             "avalability": {
               "Essential": false,
               "Premium": false,
@@ -458,7 +458,7 @@
       {
         "question": "¿Qué son los planes de por vida de Internxt?",
         "answer": [
-          "Ofrecemos planes de por vida que puedes comprar desde nuestro sitio web. Estos te otorgan acceso de por vida a nuestros planes, con un pago único. Disfruta hasta 5TB de almacenamiento de por vida con un pago único."
+          "Ofrecemos planes de por vida que puedes comprar desde nuestro sitio web. Estos te otorgan acceso de por vida a nuestros planes, con un pago único. Disfruta hasta 3TB de almacenamiento de por vida con un pago único."
         ]
       },
       {

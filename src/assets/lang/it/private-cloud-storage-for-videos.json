@@ -25,7 +25,7 @@
         "title": "Supporto per file 4K e 8K",
         "description": [
           "Trovare un cloud storage che supporta upload e cloud storage per file video grandi può essere sfidante, specialmente per file 4K e 8K. Con Internxt Drive, puoi caricare file video grandi nel cloud per condivisione sicura o backup.",
-          "Offriamo fino a 5TB di cloud storage per file video grandi, abbastanza per circa 444 ore di 4K o 139 ore di video 8K. Puoi aggiornare il tuo piano in qualsiasi momento, così non rimani mai senza storage."
+          "Offriamo fino a 3TB di cloud storage per file video grandi, abbastanza per circa 444 ore di 4K o 139 ore di video 8K. Puoi aggiornare il tuo piano in qualsiasi momento, così non rimani mai senza storage."
         ]
       },
       "feature2": {
@@ -142,7 +142,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "FaqSection": {
@@ -169,7 +169,7 @@
         "question": "Posso caricare file video grandi su Internxt Drive?",
         "answer": [
           "Sì, puoi caricare fino a 40GB di file video con Internxt Drive via web app.",
-          "Internxt Drive offre anche piani con fino a 5TB, che è abbastanza per caricare e inviare video grandi via cloud.",
+          "Internxt Drive offre anche piani con fino a 3TB, che è abbastanza per caricare e inviare video grandi via cloud.",
           "Se hai bisogno di più storage, puoi acquistare uno dei nostri piani lifetime e accumulare il tuo storage per evitare di rimanere senza storage."
         ]
       },

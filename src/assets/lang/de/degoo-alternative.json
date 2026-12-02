@@ -24,7 +24,7 @@
         "Quelloffen",
         "AES-256 und Kyber-512",
         "Ja",
-        "Wettbewerbsfähig, keine versteckten Kosten, bis zu 5 TB",
+        "Wettbewerbsfähig, keine versteckten Kosten, bis zu 3 TB",
         "Drive, VPN, Antivirus, Cleaner, Meet, Mail und mehr",
         "Regelmäßige Sicherheitsaudits",
         "Ja",
@@ -90,7 +90,7 @@
           },
           {
             "title": "Lebenslange Pläne",
-            "description": "Vermeiden Sie wiederholte Abonnements mit einer einmaligen Zahlung für Pläne bis zu 5 TB. Erhalten Sie dauerhaften Zugriff auf unsere Dienste mit einem {{percentage}}% Rabatt."
+            "description": "Vermeiden Sie wiederholte Abonnements mit einer einmaligen Zahlung für Pläne bis zu 3 TB. Erhalten Sie dauerhaften Zugriff auf unsere Dienste mit einem {{percentage}}% Rabatt."
           }
         ]
       },
@@ -161,7 +161,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "FaqSection": {

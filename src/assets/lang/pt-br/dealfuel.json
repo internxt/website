@@ -100,8 +100,8 @@
           "Suporte ao cliente premium",
           "Garantia de reembolso de 30 dias"
         ],
-        "5TB": [
-          "5TB de armazenamento criptografado",
+        "3TB": [
+          "3TB de armazenamento criptografado",
           "Compartilhamento criptografado de arquivos e pastas",
           "Compartilhamento de arquivos protegido por senha",
           "Acesse seus arquivos de qualquer dispositivo",
@@ -132,7 +132,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "PaymentSection": {

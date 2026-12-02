@@ -36,7 +36,7 @@
     "planStorage": {
       "essential": "1 To",
       "premium": "2 To",
-      "ultimate": "5 To"
+      "ultimate": "3 To"
     },
     "ctaCompare": "Comparer tous les plans"
   },
@@ -87,7 +87,7 @@
           },
           {
             "id": "storage_Ultimate",
-            "name": "5 To",
+            "name": "3 To",
             "avalability": {
               "Essential": false,
               "Premium": false,
@@ -458,7 +458,7 @@
       {
         "question": "Que sont les plans à vie d'Internxt ?",
         "answer": [
-          "Nous proposons des plans à vie que vous pouvez acheter sur notre site web. Ceux-ci vous accordent un accès à vie à nos plans, moyennant un paiement unique. Profitez jusqu'à 5 To de stockage à vie avec un paiement unique."
+          "Nous proposons des plans à vie que vous pouvez acheter sur notre site web. Ceux-ci vous accordent un accès à vie à nos plans, moyennant un paiement unique. Profitez jusqu'à 3 To de stockage à vie avec un paiement unique."
         ]
       },
       {

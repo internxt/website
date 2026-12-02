@@ -65,7 +65,7 @@
       "descriptions": [
         "Internxt 是首個部署後量子加密 (Kyber-512) 的雲碟，防止未來量子計算機破解標準 AES-256 加密。",
         "我們不僅提供儲存，還提供完整的生態系統（VPN、防毒、會議），透過一個安全訂閱保護您的裝置和身份。",
-        "不同於已取消 Pro 終身版的 Filen，Internxt 持續提供高達 5TB 的高性價比終身存取，並有 30 天退款保證。"
+        "不同於已取消 Pro 終身版的 Filen，Internxt 持續提供高達 3TB 的高性價比終身存取，並有 30 天退款保證。"
       ]
     }
   },
@@ -90,7 +90,7 @@
           },
           {
             "title": "靈活的終身方案",
-            "description": "最高 5TB 的終身存取權。支持疊加方案以擴容，並享受 {{percentage}}% 的折扣。"
+            "description": "最高 3TB 的終身存取權。支持疊加方案以擴容，並享受 {{percentage}}% 的折扣。"
           }
         ]
       },
@@ -160,7 +160,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "FaqSection": {
