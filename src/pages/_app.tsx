@@ -30,7 +30,7 @@ function MyApp({ Component, pageProps }: AppProps) {
   const pathname = router.pathname;
   const [campaign, setCampaign] = useState<Campaign>();
   useEffect(() => {
-    fetchActiveCampaign().then(setCampaign);
+    void fetchActiveCampaign().then(setCampaign);
   }, []);
   const darkMode = isDarkModePage(pathname, campaign);
 

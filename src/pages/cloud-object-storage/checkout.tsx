@@ -81,7 +81,7 @@ const IntegratedCheckout = ({ textContent }: IntegratedCheckoutProps): JSX.Eleme
   const pathname = usePathname();
   const [darkMode, setDarkMode] = useState<boolean>();
   useEffect(() => {
-    fetchActiveCampaign().then((campaign) => setDarkMode(isDarkModePage(pathname ?? '', campaign)));
+    void fetchActiveCampaign().then((campaign) => setDarkMode(isDarkModePage(pathname ?? '', campaign)));
   }, []);
 
   const [stripeElementsOptions, setStripeElementsOptions] = useState<StripeElementsOptions>();

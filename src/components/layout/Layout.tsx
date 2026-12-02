@@ -49,7 +49,7 @@ export default function Layout({
   const imagePreview = imageLang.has(langToUpperCase) ? langToUpperCase : 'EN';
   const [campaign, setCampaign] = useState<Campaign>();
   useEffect(() => {
-    fetchActiveCampaign().then(setCampaign);
+    void fetchActiveCampaign().then(setCampaign);
   }, []);
   const showTopBanner = isFeaturedCampaign(campaign) && !EXCLUDED_PATHS_FOR_TOP_BANNER.includes(router.pathname);
   const darkMode = isDarkModePage(router.pathname, campaign);
