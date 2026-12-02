@@ -24,7 +24,7 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
 
       const couponCodes = {
         '2TB': twoTB,
-        '3TB': fiveTB,
+        '5TB': fiveTB,
         '10TB': tenTB,
       };
 
