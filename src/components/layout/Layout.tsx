@@ -1,11 +1,13 @@
-import React, { useEffect } from 'react';
+import React, { useEffect, useState } from 'react';
 import Head from 'next/head';
 import { useRouter } from 'next/router';
 import Script from 'next/script';
-import { INTERNXT_URL } from '@/constants';
+import TopBanner from '@/components/banners/TopBanner';
+import { EXCLUDED_PATHS_FOR_TOP_BANNER, INTERNXT_URL } from '@/constants';
 import { handleImpact } from '@/services/impact.service';
 import { saveGclidToCookie, saveTrackingParamsToCookies } from '@/lib/cookies';
 import { isDarkModePage } from '@/theme.config';
+import { Campaign, fetchActiveCampaign, isFeaturedCampaign } from '@/lib/helpers/campaigns';
 
 const slogan = {
   en: "Internxt is a secure cloud storage service based on encryption and absolute privacy. Internxt's open-source suite of cloud storage services protects your right to privacy. Internxt Drive, Photos, Send, and more.",
@@ -45,6 +47,12 @@ export default function Layout({
   const lang = pageLang ?? router.locale;
   const langToUpperCase = lang?.toLocaleUpperCase() as string;
   const imagePreview = imageLang.has(langToUpperCase) ? langToUpperCase : 'EN';
+  const [campaign, setCampaign] = useState<Campaign>();
+  useEffect(() => {
+    fetchActiveCampaign().then(setCampaign);
+  }, []);
+  const showTopBanner = isFeaturedCampaign(campaign) && !EXCLUDED_PATHS_FOR_TOP_BANNER.includes(router.pathname);
+  const darkMode = isDarkModePage(router.pathname, campaign);
 
   // THIS USE EFFECT SHOULD NOT BE REMOVED OR MODIFIED IN ANY WAY BECAUSE IT IS USED TO SEE THE NUMBER OF VISITS TO THE WEBSITE FROM AFFILIATES IN IMPACT
   useEffect(() => {
@@ -73,12 +81,13 @@ export default function Layout({
   }, [segmentName]);
 
   useEffect(() => {
+    (globalThis as any).__INTERNXT_DARK_MODE__ = darkMode;
     const banner = document.getElementById('cookieBanner');
     const cookieBannerApi = (globalThis as any).cookieBanner;
     if (!banner || !cookieBannerApi) return;
     banner.remove();
     cookieBannerApi.init();
-  }, [router.locale]);
+  }, [router.locale, darkMode]);
 
   return (
     <>
@@ -147,10 +156,6 @@ export default function Layout({
         }`}
       </Script>
 
-      <Script id="internxt-dark-mode-flag" strategy="beforeInteractive">
-        {`window.__INTERNXT_DARK_MODE__ = ${isDarkModePage(router.pathname)};`}
-      </Script>
-
       <Script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js" strategy="beforeInteractive" />
       <Script src="/js/cookiebanner.script.js" strategy="afterInteractive" />
       <Script id="cookie-banner-init" strategy="afterInteractive">
@@ -166,7 +171,9 @@ export default function Layout({
         `}
       </Script>
 
-      <div className="flex flex-col">{children}</div>
+      {showTopBanner && <TopBanner lang={pageLang} campaign={campaign} />}
+
+      <div className={`flex flex-col ${showTopBanner ? 'pt-[64px] lg:pt-[54px]' : ''}`}>{children}</div>
 
       {/* <BFBanner /> */}
     </>

@@ -16,6 +16,7 @@ import { loadStripe, Stripe, StripeElementsOptions } from '@stripe/stripe-js';
 import { StripeElements } from '@stripe/stripe-js/dist';
 import { useRouter, useSearchParams, usePathname } from 'next/navigation';
 import { isDarkModePage } from '@/theme.config';
+import { fetchActiveCampaign } from '@/lib/helpers/campaigns';
 import { notificationService } from '@/components/Snackbar';
 import { IntegratedCheckoutText } from '@/assets/types/integrated-checkout';
 import { PromoCodeName, PromoCodeProps } from '@/lib/types';
@@ -78,7 +79,10 @@ const IntegratedCheckout = ({ textContent }: IntegratedCheckoutProps): JSX.Eleme
   const paymentService = new ObjStoragePaymentsService(process.env.NEXT_PUBLIC_PAYMENTS_API as string);
   const router = useRouter();
   const pathname = usePathname();
-  const darkMode = isDarkModePage(pathname ?? '');
+  const [darkMode, setDarkMode] = useState<boolean>();
+  useEffect(() => {
+    fetchActiveCampaign().then((campaign) => setDarkMode(isDarkModePage(pathname ?? '', campaign)));
+  }, []);
 
   const [stripeElementsOptions, setStripeElementsOptions] = useState<StripeElementsOptions>();
   const [plan, setPlan] = useState<PlanData>();
@@ -95,6 +99,7 @@ const IntegratedCheckout = ({ textContent }: IntegratedCheckoutProps): JSX.Eleme
     THEME_STYLES[darkMode ? 'dark' : 'light'];
 
   useEffect(() => {
+    if (darkMode === undefined) return;
     paymentService
       .fetchPlanById(PRICE_ID, 'eur')
       .then((plan) => {
@@ -107,7 +112,7 @@ const IntegratedCheckout = ({ textContent }: IntegratedCheckoutProps): JSX.Eleme
         console.error('Plan fetch failed, redirecting to storage page:', err);
         router.push('/cloud-object-storage');
       });
-  }, []);
+  }, [darkMode]);
 
   useEffect(() => {
     if (couponCode) {

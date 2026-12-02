@@ -1,4 +1,4 @@
-import { memo, useEffect } from 'react';
+import { memo, useEffect, useState } from 'react';
 import { AppProps } from 'next/app';
 import { useRouter } from 'next/router';
 import Script from 'next/script';
@@ -11,6 +11,7 @@ import ShowSnackbar from '@/components/Snackbar';
 import BottomBanner from '@/components/banners/BottomBanner';
 import { EXCLUDED_PATHS_FOR_BANNER } from '@/constants';
 import { isDarkModePage } from '@/theme.config';
+import { Campaign, fetchActiveCampaign } from '@/lib/helpers/campaigns';
 import { FreeCardPromoBanner } from '@/components/banners/FreeCardPromoBanner';
 import { FreeCardPromoBannerPPC } from '@/components/ppc/FreeCardPromoBanner';
 import cookies, { saveReferralToCookie } from '@/lib/cookies';
@@ -27,7 +28,11 @@ const EXCLUDE_INTERCOM_PATHS = [
 function MyApp({ Component, pageProps }: AppProps) {
   const router = useRouter();
   const pathname = router.pathname;
-  const darkMode = isDarkModePage(pathname);
+  const [campaign, setCampaign] = useState<Campaign>();
+  useEffect(() => {
+    fetchActiveCampaign().then(setCampaign);
+  }, []);
+  const darkMode = isDarkModePage(pathname, campaign);
 
   const shouldShowBanner = !EXCLUDED_PATHS_FOR_BANNER.includes(pathname);
 
