@@ -13,19 +13,19 @@
       "descriptions": [
         "Cost for cloud storage for video files comes down to three things: per-GB price, file-size limits, and what's actually in the bundle. Free tiers from Google Photos, Dropbox, OneDrive, and iCloud cap at 5 to 15 GB, which is fine for a few clips but not for a 4K or 8K library. Internxt's free tier is 1 GB. Paid plans start at €3 a month annual, or one-time lifetime plans from €285 (1 TB) to €585 (3 TB). Plans throw in VPN, Antivirus, Cleaner, Mail, and Meet. Petabyte-scale needs go to Internxt S3 at €7 per TB per month, no transfer fees.",
         "Cloud storage for video files is secure when the provider can't actually read what it stores. The test that matters: who holds the encryption key. Standard providers (Google Photos, Dropbox, OneDrive) hold the keys themselves and reserve the right under their terms of service to scan content for content moderation, ad targeting, or AI training. Internxt's zero-knowledge architecture generates the key on your device, so the server only ever sees ciphertext it can't decrypt. The 2024 Securitum audit verified there's no backdoor, no master-key recovery path. Files run on AES-256, Kyber-512 post-quantum cryptography, TLS 1.3, and ISO 27001:2022 certification.",
-        "Cloud storage for video files runs out fast at high resolutions. A 3 TB plan holds 444 hours of 4K, 139 hours of 8K, or about 60,000 RAW photos at 80 MB each. When that isn't enough, Internxt's lifetime plans stack on the same email: a second 3 TB layers on top of the first to give 10 TB, a third gives 15 TB, no migration needed. For petabyte-scale needs (media library, long-form production pipeline, broadcast archive), Internxt S3 runs €7 per TB per month with no transfer fees. Both tiers sit on the same European data centers via OVHcloud."
+        "Cloud storage for video files runs out fast at high resolutions. A 3 TB plan holds 267 hours of 4K, 84 hours of 8K, or about 37,500 RAW photos at 80 MB each. When that isn't enough, Internxt's lifetime plans stack on the same email: a second 3 TB layers on top of the first to give 6 TB, a third gives 9 TB, no migration needed. For petabyte-scale needs (media library, long-form production pipeline, broadcast archive), Internxt S3 runs €7 per TB per month with no transfer fees. Both tiers sit on the same European data centers via OVHcloud."
       ]
     }
   },
   "FeaturesSection": {
     "intro": "Internxt is cloud storage for videos that stores, shares, and backs up your files. Encryption happens on your device, so we hold only ciphertext. No AI scanning, no ad targeting, no exceptions.",
     "title": "Best Cloud Storage for videos",
-    "h2Intro": "The best cloud storage for videos handles three things at once: the file sizes modern cameras spit out, transfer speeds fast enough you're not waiting around, and sharing that doesn't leak the file or its metadata. The numbers get ugly fast. 4K phone footage is about 375 MB per minute, 8K closer to 600, RAW from a mirrorless can hit 100 MB per second. Internxt Drive goes up to 3 TB, roughly 444 hours of 4K or 139 hours of 8K, with WebDAV and Rclone for scripted uploads. Files use AES-256 plus Kyber-512 post-quantum, audited by Securitum.",
+    "h2Intro": "The best cloud storage for videos handles three things at once: the file sizes modern cameras spit out, transfer speeds fast enough you're not waiting around, and sharing that doesn't leak the file or its metadata. The numbers get ugly fast. 4K phone footage is about 375 MB per minute, 8K closer to 600, RAW from a mirrorless can hit 100 MB per second. Internxt Drive goes up to 3 TB, roughly 267 hours of 4K or 84 hours of 8K, with WebDAV and Rclone for scripted uploads. Files use AES-256 plus Kyber-512 post-quantum, audited by Securitum.",
     "features": {
       "feature1": {
         "title": "Support for 4K and 8K files",
         "description": [
-          "Most consumer cloud services hit a wall at 4K and 8K: file size capped, upgrade path slow. Internxt Drive doesn't. The Ultimate plan holds up to 3 TB (that's 444 hours of 4K, or 139 hours of 8K), with per-file uploads up to 100 GB on Ultimate, 50 GB on Premium, 1 GB on Essential. RAW, ProRes, and H.265 (HEVC) upload as opaque file types. And when 3 TB isn't enough, lifetime plans stack on the same email, so you can layer them to 10 TB or more without migrating between providers."
+          "Most consumer cloud services hit a wall at 4K and 8K: file size capped, upgrade path slow. Internxt Drive doesn't. The Ultimate plan holds up to 3 TB (that's 267 hours of 4K, or 84 hours of 8K), with per-file uploads up to 100 GB on Ultimate, 50 GB on Premium, 1 GB on Essential. RAW, ProRes, and H.265 (HEVC) upload as opaque file types. And when 3 TB isn't enough, lifetime plans stack on the same email, so you can layer them to 9 TB or more without migrating between providers."
         ]
       },
       "feature2": {
@@ -158,7 +158,7 @@
         "question": "Can I store RAW or 4K video files in the cloud?",
         "answer": [
           "Yes. RAW, 4K, 8K, ProRes, H.265, and other large formats all upload to Internxt Drive without transcoding.",
-          "Per-file limits go up to 100 GB on Ultimate, 50 GB on Premium, 1 GB on Essential. A 3 TB plan holds roughly 444 hours of 4K or 139 hours of 8K.",
+          "Per-file limits go up to 100 GB on Ultimate, 50 GB on Premium, 1 GB on Essential. A 3 TB plan holds roughly 267 hours of 4K or 84 hours of 8K.",
           "WebDAV and Rclone handle batch and scripted uploads, and the Internxt CLI lets you automate ingest straight from a camera card, NAS, or tape archive."
         ]
       },
@@ -183,7 +183,7 @@
         "question": "How long will 1 TB of video last?",
         "answer": [
           "1 TB of cloud storage holds roughly 89 hours of 4K footage at the typical phone-camera bitrate, about 28 hours of 8K, or 12,500 RAW photos at around 80 MB each.",
-          "A 3 TB plan stretches that to 444 hours of 4K or 139 hours of 8K.",
+          "A 3 TB plan stretches that to 267 hours of 4K or 84 hours of 8K.",
           "For long-form pro workflows that blow past 3 TB, lifetime plans stack on the same email so you can pile on storage without migrating libraries, and Internxt S3 runs €7 per TB per month with no transfer fees for petabyte-scale needs."
         ]
       }

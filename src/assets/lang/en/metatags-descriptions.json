@@ -92,12 +92,12 @@
   {
     "id": "partner-discount",
     "title": "Internxt — Partner Discount",
-    "description": "Get Internxt annual plans at an exclusive 75% discount. Enjoy privacy and security with up to 10TB storage."
+    "description": "Get Internxt annual plans at an exclusive 75% discount. Enjoy privacy and security with up to 3TB storage."
   },
   {
     "id": "special-offer",
     "title": "Internxt — Special Offer",
-    "description": "Get Internxt annual and lifetime plans at an exclusive 80% discount. Enjoy privacy and security with up to 10TB storage."
+    "description": "Get Internxt annual and lifetime plans at an exclusive 80% discount. Enjoy privacy and security with up to 3TB storage."
   },
   {
     "id": "affiliates",
@@ -498,11 +498,6 @@
     "id": "green-cloud-computing",
     "title": "Internxt — A Commitment to Green Cloud Computing and Sustainability",
     "description": " Internxt’s eco-friendly data centers drive our commitment to green cloud computing and sustainability, supporting a cleaner, greener environment."
-  },
-  {
-    "id": "internxt-brave",
-    "title": "Internxt x Brave – Special offer for Brave Private Browser users",
-    "description": "Internxt has partnered with Brave Private Browser to offer secure, private, and encrypted cloud storage."
   },
   {
     "id": "internxt-antivirus",
