@@ -1,6 +1,7 @@
 import { useEffect, useMemo } from 'react';
 import { useRouter } from 'next/router';
 import { PromoCodeName } from '@/lib/types';
+import { getCookie } from '@/utils/getCookie';
 
 export const ALLOWED_PATHS = [
   'baity',
@@ -967,6 +968,12 @@ export const COUPON_CODES = {
   entropywse: PromoCodeName.entropywse,
 };
 
+export const EXTERNAL_REDIRECTS: Record<string, string> = {
+  niklas: 'https://internxt.sjv.io/jR9kP6',
+};
+
+const IMPACT_PARAMS = ['irclickid', 'irgwc', 'utm_source', 'utm_medium', 'utm_campaign'];
+
 interface OfferConfig {
   selectedPathname: string | null;
   isDarkMode: boolean;
@@ -1060,6 +1067,15 @@ export const usePathRedirect = (selectedPathname: string | null): void => {
   useEffect(() => {
     if (selectedPathname === null) {
       router.replace('/specialoffer');
+      return;
+    }
+
+    const externalRedirect = EXTERNAL_REDIRECTS[selectedPathname];
+    const params = new URLSearchParams(window.location.search);
+
+    if (externalRedirect  && !IMPACT_PARAMS.some((p) => params.has(p) && !getCookie('impactBounce'))) {
+      document.cookie = 'impactBounce=1;max-age=300;Path=/';
+      window.location.replace(externalRedirect);
     }
   }, [selectedPathname, router]);
 };
