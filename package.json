@@ -57,7 +57,7 @@
     "next-csrf": "^0.2.1",
     "next-share": "^0.18.1",
     "pdf-lib": "^1.17.1",
-    "pdfjs-dist": "4.2.67",
+    "pdfjs-dist": "4.10.38",
     "random-words": "^2.0.0",
     "react": "^19.3.0",
     "react-device-detect": "^1.17.0",
@@ -75,7 +75,7 @@
     "zxcvbn": "^4.4.2"
   },
   "devDependencies": {
-    "@opennextjs/cloudflare": "^1.20.17",
+    "@opennextjs/cloudflare": "^1.20.19",
     "@svgr/webpack": "^6.5.1",
     "@types/browser-image-compression": "^1.0.13",
     "@types/jest": "^29.4.0",
@@ -85,7 +85,7 @@
     "@typescript-eslint/eslint-plugin": "^4.22.0",
     "@typescript-eslint/parser": "^4.22.0",
     "baseline-browser-mapping": "2.11.0",
-    "cypress": "^13.12.0",
+    "cypress": "^15.21.2",
     "eslint": "^7.32.0",
     "eslint-config-prettier": "^9.1.0",
     "jspdf": "^4.2.1",
@@ -113,14 +113,16 @@
     "react-select/**/yaml": "1.10.3",
     "**/@cypress/request/form-data": "^4.0.6",
     "**/useragent/tmp": "^0.2.7",
-    "tar": "^7.5.22",
     "**/@cypress/request/qs": "^6.16.1",
     "minimatch": "^11.0.8",
     "picomatch": "^2.3.2",
     "tinyglobby/picomatch": "^4.0.3",
     "sharp": "^0.35.5",
     "jspdf": "4.2.1",
-    "postcss-selector-parser": "7.1.6"
+    "postcss-selector-parser": "7.1.6",
+    "ws": "^8.23.1",
+    "terser": "^5.51.4",
+    "next-csrf/cookie": "^0.7.2"
   },
   "engines": {
     "node": ">=22.0.0"
