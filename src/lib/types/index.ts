@@ -310,6 +310,10 @@ export enum PromoCodeName {
   falucho = 'FALUCHO',
   GADS85 = 'GADS85',
   META85 = 'META85',
+  GADS85BF90 = 'GADS85BF90',
+  GADS85CW90 = 'GADS85CW90',
+  META85BF90 = 'META85BF90',
+  META85CW90 = 'META85CW90',
   salvilla = 'SALVILLA',
   techandtips = 'TECHANDTIPS',
   techchip = 'TECHCHIP',
@@ -511,6 +515,15 @@ export enum PromoCodeName {
   shoopcw90 = 'SHOOPCW90',
   voucherbf90 = 'VOUCHERBF90',
   vouchercw90 = 'VOUCHERCW90',
+  isa = 'ISA',
+  slackjeff = 'SLACKJEFF',
+  milan = 'MILAN',
+  ks = 'KS',
+  aorus = 'AORUS',
+  mithun = 'MITHUN',
+  lapaastech = 'LAPAASTECH',
+  caleel = 'CALEEL',
+  entropywse = 'ENTROPYWSE',
 }
 
 export interface PromoCodeProps {
