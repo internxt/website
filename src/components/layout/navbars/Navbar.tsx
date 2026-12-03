@@ -11,7 +11,7 @@ import Image from 'next/image';
 import { ItemsNavigation } from '../components/navbar/ItemsNavigation';
 import { getImage } from '@/lib/getImage';
 import { NavigationBarText } from '@/assets/types/layout/types';
-import { Campaign, fetchActiveCampaign } from '@/lib/helpers/campaigns';
+import { Campaign, fetchActiveCampaign, isFeaturedCampaign } from '@/lib/helpers/campaigns';
 import LanguageMobileBox from '../components/LanguageMobileBox';
 
 export interface NavbarProps {
@@ -259,20 +259,22 @@ export default function Navbar(props: Readonly<NavbarProps>) {
                         {props.textContent.links.pricing}
                       </Link>
 
-                      <Link
-                        href={isCyberWeek ? '/cyber-week' : '/black-friday'}
-                        locale={props.lang}
-                        role="link"
-                        tabIndex={0}
-                        onClick={() => {
-                          setMenuState(false);
-                        }}
-                        className={`flex w-full translate-y-0 px-8 py-4 font-bold text-primary outline-none transition delay-100 duration-300 ${
-                          menuState ? 'opacity-100' : '-translate-y-4 opacity-0'
-                        }`}
-                      >
-                        {isCyberWeek ? props.textContent.links.cyberWeek : props.textContent.links.blackFriday}
-                      </Link>
+                      {isFeaturedCampaign(campaign) && (
+                        <Link
+                          href={isCyberWeek ? '/cyber-week' : '/black-friday'}
+                          locale={props.lang}
+                          role="link"
+                          tabIndex={0}
+                          onClick={() => {
+                            setMenuState(false);
+                          }}
+                          className={`flex w-full translate-y-0 px-8 py-4 font-bold text-primary outline-none transition delay-100 duration-300 ${
+                            menuState ? 'opacity-100' : '-translate-y-4 opacity-0'
+                          }`}
+                        >
+                          {isCyberWeek ? props.textContent.links.cyberWeek : props.textContent.links.blackFriday}
+                        </Link>
+                      )}
 
                       <Disclosure
                         as="div"

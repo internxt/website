@@ -13,7 +13,7 @@ import { FooterText } from '@/assets/types/layout/types';
 import { getImage } from '@/lib/getImage';
 import { Breadcrumb, BreadcrumbItem } from '@/components/shared/Breadcrumb';
 import { addLangToDriveURL } from '@/lib/auth';
-import { Campaign, fetchActiveCampaign } from '@/lib/helpers/campaigns';
+import { Campaign, fetchActiveCampaign, isFeaturedCampaign } from '@/lib/helpers/campaigns';
 
 export default function Footer({
   textContent,
@@ -650,9 +650,7 @@ export default function Footer({
                     <Link href="/deals" locale={lang} passHref className="items-center hover:text-primary">
                       {textContent.FooterSection.sections.resources.deals}
                     </Link>
-                    <Link href={campaignDealsHref} locale={lang} passHref className="items-center hover:text-primary">
-                      {campaignDealsText}
-                    </Link>
+                    {isFeaturedCampaign(campaign) && <Link href={campaignDealsHref} locale={lang} passHref className="items-center hover:text-primary">{campaignDealsText}</Link>}
                   </div>
                 </div>
               </div>
@@ -1647,9 +1645,7 @@ export default function Footer({
                       <Link href="/deals" locale={lang} passHref className="items-center hover:text-primary">
                       {textContent.FooterSection.sections.resources.deals}
                     </Link>
-                    <Link href={campaignDealsHref} locale={lang} passHref className="items-center hover:text-primary">
-                      {campaignDealsText}
-                    </Link>
+                    {isFeaturedCampaign(campaign) && <Link href={campaignDealsHref} locale={lang} passHref className="items-center hover:text-primary">{campaignDealsText}</Link>}
                     </Disclosure.Panel>
                   </Transition>
                 </>

@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import { CaretDown } from '@phosphor-icons/react';
 import { NavigationBarText } from '@/assets/types/layout/types';
-import { Campaign } from '@/lib/helpers/campaigns';
+import { Campaign, isFeaturedCampaign } from '@/lib/helpers/campaigns';
 
 interface NavigationLinkProps {
   href: string;
@@ -136,14 +136,16 @@ export const ItemsNavigation = ({
           isDarkMode={darkMode}
           lang={lang}
         />
-        <NavigationLink
-          href={campaignHref}
-          text={isCyberWeek ? textContent.links.cyberWeek : textContent.links.blackFriday}
-          isActive={router.pathname.startsWith(campaignHref)}
-          isDarkMode={darkMode}
-          isHighlighted
-          lang={lang}
-        />
+        {isFeaturedCampaign(campaign) && (
+          <NavigationLink
+            href={campaignHref}
+            text={isCyberWeek ? textContent.links.cyberWeek : textContent.links.blackFriday}
+            isActive={router.pathname.startsWith(campaignHref)}
+            isDarkMode={darkMode}
+            isHighlighted
+            lang={lang}
+          />
+        )}
         <DropdownMenu
           label={textContent.links.products}
           items={[

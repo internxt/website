@@ -76,6 +76,8 @@ export const EARLY_RELEASE_CAMPAIGNS: ReadonlySet<Campaign> = new Set([
 
 export const EARLY_RELEASE_DAYS = 1;
 
+export const FEATURED_CAMPAIGNS: ReadonlySet<Campaign> = new Set([Campaign.BlackFriday, Campaign.CyberWeek]);
+
 const EARLY_RELEASE_CODES: ReadonlySet<PromoCodeName> = new Set([PromoCodeName.simon42]);
 
 export const isCampaign = (value: unknown): value is Campaign =>
@@ -93,6 +95,8 @@ export const fetchActiveCampaign = (): Promise<Campaign | undefined> => {
 };
 
 export const hasEarlyRelease = (name: PromoCodeName): boolean => EARLY_RELEASE_CODES.has(name);
+
+export const isFeaturedCampaign = (campaign?: Campaign): campaign is Campaign => !!campaign && FEATURED_CAMPAIGNS.has(campaign);
 
 export const isCampaignException = (name: PromoCodeName): boolean => CAMPAIGN_EXCEPTIONS.has(name);
 
