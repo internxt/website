@@ -255,6 +255,8 @@ export const ALLOWED_PATHS = [
   'lapaastech',
   'caleel',
   'entropywse',
+  'techdog',
+  'havefun',
 ];
 
 export const ENFORCED_LOCALE: Record<string, string> = {
@@ -710,6 +712,8 @@ export const ANNUAL_DISCOUNT_PLANS_PATHS = new Set<string>([
   'lapaastech',
   'caleel',
   'entropywse',
+  'techdog',
+  'havefun',
 ]);
 
 export const COUPON_CODES = {
@@ -965,6 +969,8 @@ export const COUPON_CODES = {
   lapaastech: PromoCodeName.lapaastech,
   caleel: PromoCodeName.caleel,
   entropywse: PromoCodeName.entropywse,
+  techdog: PromoCodeName.techdog,
+  havefun: PromoCodeName.havefun,
 };
 
 interface OfferConfig {
