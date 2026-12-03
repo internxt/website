@@ -29,7 +29,7 @@ export function getStaticProps(ctx: GetStaticPropsContext) {
         metatagsId: 'cyber-week',
         couponCode: PromoCodeName.META85CW90,
         couponCodeForLifetime: PromoCodeName.META85CW90,
-        popularPlanSize: '5TB',
+        popularPlanSize: '3TB',
       },
     },
   };

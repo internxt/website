@@ -39,7 +39,7 @@ export const HorizontalPricingSection = ({ textContent, couponName, bgColor }: P
 
   useEffect(() => {
     if (!loadingCards && lifetimePlans && lifetimePlans.length > 0) {
-      const initialProduct = lifetimePlans.find((plan) => plan.storage === '5TB');
+      const initialProduct = lifetimePlans.find((plan) => plan.storage === '3TB');
       if (initialProduct) {
         setActiveProduct(initialProduct);
       }
