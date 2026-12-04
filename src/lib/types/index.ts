@@ -524,6 +524,8 @@ export enum PromoCodeName {
   lapaastech = 'LAPAASTECH',
   caleel = 'CALEEL',
   entropywse = 'ENTROPYWSE',
+  techdog = 'TECHDOG',
+  havefun = 'HAVEFUN',
 }
 
 export interface PromoCodeProps {
