@@ -48,9 +48,20 @@ const objectStorageCurrencyValue = {
 
 let countryRequest: Promise<{ country: string }> | undefined;
 
-const getCountry = () => {
+const fetchCountry = async (withFallback?: boolean) => {
+  try {
+    const { data } = await axios.get(`${process.env.NEXT_PUBLIC_COUNTRY_API_URL}`);
+    return data;
+  } catch (error) {
+    if (!withFallback) throw error;
+    const { data } = await axios.get(`${process.env.NEXT_PUBLIC_COUNTRY_FALLBACK_API_URL}`);
+    return { country: data.location };
+  }
+};
+
+const getCountry = (withFallback?: boolean) => {
   if (!countryRequest) {
-    countryRequest = axios.get(`${process.env.NEXT_PUBLIC_COUNTRY_API_URL}`).then(({ data }) => data);
+    countryRequest = fetchCountry(withFallback);
     countryRequest.catch(() => (countryRequest = undefined));
   }
 

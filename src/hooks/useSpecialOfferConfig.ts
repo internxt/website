@@ -462,6 +462,21 @@ export const ULTIMATE_PREMIUM_PLANS_PATHS = new Set<string>([]);
 export const ANNUAL_PLANS_PATHS = new Set<string>(['annual', 'ultimate']);
 export const ANNUAL_FIRST_PLANS_PATHS = new Set<string>(['utsav', 'nextuniverz', 'thelinuxexp',]);
 export const LIFETIME_PLANS_PATHS = new Set<string>(['lifetime', 'einfach']);
+export const COUNTRY_FALLBACK_PATHS = new Set<string>([
+  'peter',
+  'douglas',
+  'decodificandoti',
+  'negocios',
+  'lucas',
+  'youensina',
+  'attilio',
+  'diolinux',
+  'ondeeuclico',
+  'darlan',
+  'adrenaline',
+  'labs',
+  'slackjeff',
+]);
 export const URGENT_CHECKOUT_PATHS = new Set<string>([
   'bjoern',
   'heisect',
@@ -991,6 +1006,7 @@ interface OfferConfig {
   isPrivacyTutor: boolean;
   isPriorityHero: boolean;
   redirectToUrgentCheckout: boolean;
+  countryFallback: boolean;
 }
 
 export const useOfferConfig = (pathname: string): OfferConfig => {
@@ -1016,6 +1032,7 @@ export const useOfferConfig = (pathname: string): OfferConfig => {
         isPrivacyTutor: false,
         isPriorityHero: false,
         redirectToUrgentCheckout: false,
+        countryFallback: false,
       };
     }
 
@@ -1034,6 +1051,7 @@ export const useOfferConfig = (pathname: string): OfferConfig => {
     const isPriorityHero = selectedPathname === 'priority-offer-em';
     const requireAnnualDiscount = ANNUAL_DISCOUNT_PLANS_PATHS.has(selectedPathname);
     const redirectToUrgentCheckout = URGENT_CHECKOUT_PATHS.has(selectedPathname);
+    const countryFallback = COUNTRY_FALLBACK_PATHS.has(selectedPathname);
 
     const alternativeImages = ALTERNATIVE_IMAGES_PATHS.has(selectedPathname)
       ? selectedPathname
@@ -1057,6 +1075,7 @@ export const useOfferConfig = (pathname: string): OfferConfig => {
       isPriorityHero,
       requireAnnualDiscount,
       redirectToUrgentCheckout,
+      countryFallback,
     };
   }, [pathname]);
 };
