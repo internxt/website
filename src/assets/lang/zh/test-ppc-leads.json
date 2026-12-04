@@ -79,10 +79,10 @@
     "premiumCard": {
       "label": "Premium",
       "badge": "专属折扣",
-      "storage": "1-5 TB",
+      "storage": "1-3 TB",
       "price": "低至 {{currency}}{{minimumPrice}}/月",
       "features": [
-        "1 TB、2 TB 或 5 TB 存储空间",
+        "1 TB、2 TB 或 3 TB 存储空间",
         "完整隐私套件：VPN、杀毒、Cleaner 等",
         "高级客户支持",
         "30 天退款保证"
@@ -119,7 +119,7 @@
       {
         "question": "如果我需要超过 1 GB 怎么办？",
         "answer": [
-          "你可以随时升级到付费套餐，账户、文件和加密方式都保持不变。Internxt Premium 套餐从 1 TB 起，最高可达 5 TB，并包含 VPN、杀毒、Cleaner 等完整隐私套件。"
+          "你可以随时升级到付费套餐，账户、文件和加密方式都保持不变。Internxt Premium 套餐从 1 TB 起，最高可达 3 TB，并包含 VPN、杀毒、Cleaner 等完整隐私套件。"
         ]
       },
       {

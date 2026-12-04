@@ -20,9 +20,9 @@
         ]
       },
       "feature2": {
-        "title": "Up to 5TB of storage",
+        "title": "Up to 3TB of storage",
         "description": [
-          "Never worry about storage limits again. Enjoy up to 5TB for all your contracts, spreadsheets, presentations, and more. Easily upgrade your plan whenever you need more space."
+          "Never worry about storage limits again. Enjoy up to 3TB for all your contracts, spreadsheets, presentations, and more. Easily upgrade your plan whenever you need more space."
         ]
       },
       "feature3": {
@@ -151,7 +151,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "SemanticAccordion": {

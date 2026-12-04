@@ -24,7 +24,7 @@
         "Open-Source",
         "Auf deinem Gerät verschlüsselt",
         "Ja",
-        "Wettbewerbsfähig, keine versteckten Kosten, bis zu 5 TB",
+        "Wettbewerbsfähig, keine versteckten Kosten, bis zu 3 TB",
         "Drive, VPN, Antivirus, Cleaner, Meet, Mail und mehr",
         "Regelmäßige Sicherheitsaudits",
         "Ja",
@@ -90,7 +90,7 @@
           },
           {
             "title": "Lifetime-Pläne",
-            "description": "Vermeide wiederholte Abonnements mit einer einmaligen Zahlung für Pläne bis zu 5 TB. Greife für immer mit {{percentage}}% Rabatt auf unsere Dienste zu."
+            "description": "Vermeide wiederholte Abonnements mit einer einmaligen Zahlung für Pläne bis zu 3 TB. Greife für immer mit {{percentage}}% Rabatt auf unsere Dienste zu."
           }
         ]
       },
@@ -161,7 +161,7 @@
     "planStorage": {
       "essential": "1 TB",
       "premium": "2 TB",
-      "ultimate": "5 TB"
+      "ultimate": "3 TB"
     }
   },
   "FaqSection": {

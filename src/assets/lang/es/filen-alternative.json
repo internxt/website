@@ -70,7 +70,7 @@
       "descriptions": [
         "Internxt es la primera nube en implementar cifrado post-cuántico (Kyber-512), protegiendo tus datos contra futuros ataques de ordenadores cuánticos que romperán el estándar AES-256.",
         "Internxt va más allá del almacenamiento, ofreciendo un ecosistema (VPN, Antivirus, Meet) para proteger tu dispositivo e identidad online en una sola suscripción segura.",
-        "A diferencia de Filen, que ha retirado la mayoría de sus planes Pro de por vida, Internxt sigue ofreciendo acceso vitalicio asequible de hasta 5TB con garantía de devolución de 30 días."
+        "A diferencia de Filen, que ha retirado la mayoría de sus planes Pro de por vida, Internxt sigue ofreciendo acceso vitalicio asequible de hasta 3TB con garantía de devolución de 30 días."
       ]
     }
   },
@@ -95,7 +95,7 @@
           },
           {
             "title": "Planes de por vida flexibles",
-            "description": "Pago único para acceso de por vida hasta 5TB. Planes acumulables para ampliar tu almacenamiento cuando quieras con un {{percentage}}% de descuento."
+            "description": "Pago único para acceso de por vida hasta 3TB. Planes acumulables para ampliar tu almacenamiento cuando quieras con un {{percentage}}% de descuento."
           }
         ]
       },
@@ -165,7 +165,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "FaqSection": {

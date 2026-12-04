@@ -24,7 +24,7 @@
         "開源",
         "是的，在您的設備上加密",
         "從不",
-        "免費，高達 5TB 的終身儲存",
+        "免費，高達 3TB 的終身儲存",
         "Internxt AI, Drive, VPN, Antivirus, Cleaner, Meet, Mail 和 Send",
         "定期安全審計",
         "聊天絕不用於訓練我們的 AI",
@@ -95,7 +95,7 @@
           },
           {
             "title": "免費和超值的方案",
-            "description": "Internxt AI 是免費的，您可以將其與高達 5TB 的 Internxt Drive 終身方案結合使用。享受 85% 的折扣。"
+            "description": "Internxt AI 是免費的，您可以將其與高達 3TB 的 Internxt Drive 終身方案結合使用。享受 85% 的折扣。"
           }
         ]
       },
@@ -166,7 +166,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "FaqSection": {

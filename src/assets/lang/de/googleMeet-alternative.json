@@ -24,7 +24,7 @@
         "Open-Source",
         "Videos auf Ihrem Gerät verschlüsselt",
         "Ja",
-        "Wettbewerbsfähig, keine versteckten Kosten, bis zu 5TB",
+        "Wettbewerbsfähig, keine versteckten Kosten, bis zu 3TB",
         "Drive, VPN, Antivirus, Cleaner, Meet, Mail und mehr",
         "Regelmäßige Sicherheits-Audits",
         "Ja",
@@ -90,7 +90,7 @@
           },
           {
             "title": "Lebenslange Pläne",
-            "description": "Vermeiden Sie Abos durch eine Einmalzahlung für bis zu 5TB. Nutzen Sie unsere Dienste dauerhaft mit {{discount}}% Rabatt."
+            "description": "Vermeiden Sie Abos durch eine Einmalzahlung für bis zu 3TB. Nutzen Sie unsere Dienste dauerhaft mit {{discount}}% Rabatt."
           }
         ]
       },
@@ -160,7 +160,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "FaqSection": {

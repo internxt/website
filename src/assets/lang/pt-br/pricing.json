@@ -35,7 +35,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     },
     "ctaCompare": "Comparar planos"
   },
@@ -66,7 +66,7 @@
           },
           {
             "id": "storage_Ultimate",
-            "name": "5TB",
+            "name": "3TB",
             "avalability": { "Essential": false, "Premium": false, "Ultimate": true }
           }
         ]
@@ -324,7 +324,7 @@
       {
         "question": "O que são os planos vitalícios da Internxt?",
         "answer": [
-          "Oferecemos planos vitalícios que você pode adquirir em nosso site. Eles garantem acesso vitalício aos nossos planos com um pagamento único.  Aproveite até 5 TB de armazenamento para toda a vida com um único pagamento."
+          "Oferecemos planos vitalícios que você pode adquirir em nosso site. Eles garantem acesso vitalício aos nossos planos com um pagamento único.  Aproveite até 3 TB de armazenamento para toda a vida com um único pagamento."
         ]
       },
       {
@@ -383,7 +383,7 @@
       {
         "question": "O que são os planos vitalícios da Internxt?",
         "answer": [
-          "Oferecemos planos vitalícios que você pode adquirir em nosso site. Eles garantem acesso vitalício aos nossos planos com um pagamento único.  Aproveite até 5 TB de armazenamento para toda a vida com um único pagamento."
+          "Oferecemos planos vitalícios que você pode adquirir em nosso site. Eles garantem acesso vitalício aos nossos planos com um pagamento único.  Aproveite até 3 TB de armazenamento para toda a vida com um único pagamento."
         ]
       },
       {
