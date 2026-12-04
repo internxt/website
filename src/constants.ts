@@ -16,6 +16,10 @@ export const VPN_FIREFOX_WEB_STORE = 'https://addons.mozilla.org/addon/internxt-
 export const INTERNXT_URL = 'https://internxt.com';
 export const COOKIE_DOMAIN = 'internxt.com';
 export const IMPACT_LOGIN_USER = 'https://app.impact.com/login.user';
+export const IMPACT_PARAMS = ['irclickid', 'irgwc', 'utm_source', 'utm_medium', 'utm_campaign'];
+export const EXTERNAL_REDIRECTS: Record<string, string> = {
+  niklas: 'https://internxt.sjv.io/jR9kP6',
+};
 
 export const SUPPORTED_LANGUAGES = ['en', 'es', 'fr', 'it', 'zh', 'ru', 'de', 'zh-tw', 'pt-br'];
 
