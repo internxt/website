@@ -16,7 +16,7 @@ export async function getStaticProps(ctx: GetStaticPropsContext) {
       metatagsId: 'cyber-week',
       couponCode: PromoCodeName.seolp,
       couponCodeForLifetime: PromoCodeName.seolp,
-      popularPlanSize: '5TB',
+      popularPlanSize: '3TB',
       moreDealsUrls: {
         card1: 'cyber-week-internxt/cw-cloud-storage-deals',
         card2: 'cyber-week-internxt/cw-personal-cloud-storage-deals',

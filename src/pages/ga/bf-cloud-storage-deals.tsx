@@ -16,7 +16,7 @@ export async function getStaticProps(ctx: GetStaticPropsContext) {
       metatagsId: 'black-friday-cloud-storage',
       couponCode: PromoCodeName.GADS85BF90,
       couponCodeForLifetime: PromoCodeName.GADS85BF90,
-      popularPlanSize: '5TB',
+      popularPlanSize: '3TB',
       moreDealsUrls: {
         card1: 'black-friday-deals',
         card2: 'bf-personal-cloud-storage-deals',

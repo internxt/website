@@ -32,7 +32,7 @@ export async function getServerSideProps(ctx: GetServerSidePropsContext) {
       metatagsId: 'cyber-week',
       couponCode: PromoCodeName.cyberweek90,
       couponCodeForLifetime: PromoCodeName.cyberweek90,
-      popularPlanSize: '5TB',
+      popularPlanSize: '3TB',
       moreDealsUrls: {
         card1: 'cw-cloud-storage-deals',
         card2: 'cw-personal-cloud-storage-deals',
