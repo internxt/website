@@ -24,7 +24,7 @@
         "Open-source",
         "Confidentialité totale par défaut",
         "Audits de sécurité réguliers",
-        "Gratuit, stockage à vie jusqu'à 5 To",
+        "Gratuit, stockage à vie jusqu'à 3 To",
         "Basé en Europe (Espagne)",
         "Nous ne collectons ni ne vendons de données",
         "Ne peut jamais accéder à vos fichiers",
@@ -99,7 +99,7 @@
           },
           {
             "title": "Forfaits à vie",
-            "description": "Obtenez jusqu'à 5 To avec un paiement unique et {{percentage}} % de réduction."
+            "description": "Obtenez jusqu'à 3 To avec un paiement unique et {{percentage}} % de réduction."
           }
         ]
       },
@@ -184,7 +184,7 @@
     "planStorage": {
       "essential": "1 To",
       "premium": "2 To",
-      "ultimate": "5 To"
+      "ultimate": "3 To"
     }
   },
   "FaqSection": {

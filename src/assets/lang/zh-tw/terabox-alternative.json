@@ -24,7 +24,7 @@
         "開源",
         "在您的裝置上加密",
         "是",
-        "具競爭力，無隱藏費用，最高 5TB",
+        "具競爭力，無隱藏費用，最高 3TB",
         "網碟、VPN、防毒、清理器、會議、郵件等",
         "定期的安全稽核",
         "是",
@@ -90,7 +90,7 @@
           },
           {
             "title": "終身方案",
-            "description": "一次性支付方案最高 5TB。享受 {{percentage}}% 折扣，永久使用我们的服务。"
+            "description": "一次性支付方案最高 3TB。享受 {{percentage}}% 折扣，永久使用我们的服务。"
           }
         ]
       },
@@ -160,7 +160,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "FaqSection": {

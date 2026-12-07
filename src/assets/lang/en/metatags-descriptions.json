@@ -87,17 +87,17 @@
   {
     "id": "lifetime",
     "title": "Lifetime Cloud Storage: One-Time Payment Plans | Internxt",
-    "description": "Get lifetime cloud storage with a one-time payment. Choose the perfect plan for your needs: 1TB, 2TB, or 5TB. Secure your data forever with Internxt."
+    "description": "Get lifetime cloud storage with a one-time payment. Choose the perfect plan for your needs: 1TB, 2TB, or 3TB. Secure your data forever with Internxt."
   },
   {
     "id": "partner-discount",
     "title": "Internxt — Partner Discount",
-    "description": "Get Internxt annual plans at an exclusive 75% discount. Enjoy privacy and security with up to 10TB storage."
+    "description": "Get Internxt annual plans at an exclusive 75% discount. Enjoy privacy and security with up to 3TB storage."
   },
   {
     "id": "special-offer",
     "title": "Internxt — Special Offer",
-    "description": "Get Internxt annual and lifetime plans at an exclusive 80% discount. Enjoy privacy and security with up to 10TB storage."
+    "description": "Get Internxt annual and lifetime plans at an exclusive 80% discount. Enjoy privacy and security with up to 3TB storage."
   },
   {
     "id": "affiliates",
@@ -111,8 +111,8 @@
   },
   {
     "id": "oneplan",
-    "title": "Internxt — 5TB  Lifetime Cloud Storage Plan",
-    "description": "Get an Internxt 5TB Lifetime Plan to keep your files private and never worry about running out of space again."
+    "title": "Internxt — 3TB  Lifetime Cloud Storage Plan",
+    "description": "Get an Internxt 3TB Lifetime Plan to keep your files private and never worry about running out of space again."
   },
   {
     "id": "techradar-discount",
@@ -498,11 +498,6 @@
     "id": "green-cloud-computing",
     "title": "Internxt — A Commitment to Green Cloud Computing and Sustainability",
     "description": " Internxt’s eco-friendly data centers drive our commitment to green cloud computing and sustainability, supporting a cleaner, greener environment."
-  },
-  {
-    "id": "internxt-brave",
-    "title": "Internxt x Brave – Special offer for Brave Private Browser users",
-    "description": "Internxt has partnered with Brave Private Browser to offer secure, private, and encrypted cloud storage."
   },
   {
     "id": "internxt-antivirus",

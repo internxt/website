@@ -24,7 +24,7 @@
         "開源",
         "AES-256 和 Kyber-512",
         "是",
-        "具競爭力，包含完整的產品套件，最高 5TB",
+        "具競爭力，包含完整的產品套件，最高 3TB",
         "Drive、VPN、Antivirus、Cleaner、Meet、Mail 等",
         "定期安全稽核",
         "是",
@@ -90,7 +90,7 @@
           },
           {
             "title": "終身計劃",
-            "description": "終身計劃最高可達 5TB，包括 VPN、Meet、Cleaner 等的使用權限。以 {{discount}}% 的折扣永久使用這些服務。"
+            "description": "終身計劃最高可達 3TB，包括 VPN、Meet、Cleaner 等的使用權限。以 {{discount}}% 的折扣永久使用這些服務。"
           }
         ]
       },
@@ -160,7 +160,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "FaqSection": {

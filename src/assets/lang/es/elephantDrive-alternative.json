@@ -24,7 +24,7 @@
         "Código abierto",
         "AES-256 y Kyber-512",
         "Sí",
-        "Competitivo, sin costes ocultos, hasta 5TB",
+        "Competitivo, sin costes ocultos, hasta 3TB",
         "Drive, VPN, Antivirus, Cleaner, Meet, Mail y más",
         "Auditorías de seguridad regulares",
         "Sí",
@@ -95,7 +95,7 @@
           },
           {
             "title": "Planes de por vida",
-            "description": "Evita suscripciones repetidas con un pago único para planes de hasta 5TB. Accede a nuestros servicios para siempre con un {{percentage}}% de descuento."
+            "description": "Evita suscripciones repetidas con un pago único para planes de hasta 3TB. Accede a nuestros servicios para siempre con un {{percentage}}% de descuento."
           }
         ]
       },
@@ -166,7 +166,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "FaqSection": {
@@ -195,7 +195,7 @@
       {
         "question": "¿Es ElephantDrive más caro que Internxt?",
         "answer": [
-          "ElephantDrive cuesta hasta 400€ al año por 1TB de almacenamiento en la nube. Con Internxt, puedes obtener 5TB de almacenamiento cifrado post-cuántico, además de VPN, Antivirus, Meet, Mail y más por 56,62€ durante el primer año. También puedes evitar los costes de suscripción eligiendo un plan Internxt de por vida para obtener privacidad total para siempre.",
+          "ElephantDrive cuesta hasta 400€ al año por 1TB de almacenamiento en la nube. Con Internxt, puedes obtener 3TB de almacenamiento cifrado post-cuántico, además de VPN, Antivirus, Meet, Mail y más por 56,62€ durante el primer año. También puedes evitar los costes de suscripción eligiendo un plan Internxt de por vida para obtener privacidad total para siempre.",
           "Con tu descuento exclusivo del {{percentage}}%, Internxt ofrece almacenamiento en la nube y una amplia gama de funciones no disponibles con ningún otro proveedor de nube, incluido ElephantDrive."
         ]
       },

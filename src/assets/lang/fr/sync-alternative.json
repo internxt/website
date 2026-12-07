@@ -95,7 +95,7 @@
           },
           {
             "title": "Forfaits à vie",
-            "description": "Évitez les abonnements répétés avec un paiement unique pour des forfaits jusqu'à 5 To. Accédez à nos services pour toujours avec {{discount}} % de réduction."
+            "description": "Évitez les abonnements répétés avec un paiement unique pour des forfaits jusqu'à 3 To. Accédez à nos services pour toujours avec {{discount}} % de réduction."
           }
         ]
       },
@@ -165,7 +165,7 @@
     "planStorage": {
       "essential": "1 To",
       "premium": "2 To",
-      "ultimate": "5 To"
+      "ultimate": "3 To"
     }
   },
   "FaqSection": {

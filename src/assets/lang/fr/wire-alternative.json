@@ -25,7 +25,7 @@
         "Encrypted on your device",
         "Yes",
         "Start from 16 € annually, or lifetime plans",
-        "5 To cloud storage, Antivirus, VPN, Cleaner, and more",
+        "3 To cloud storage, Antivirus, VPN, Cleaner, and more",
         "Regular security audits",
         "Yes",
         "Can never access your video, audio, chat, or file content",
@@ -95,7 +95,7 @@
           },
           {
             "title": "Lifetime plans",
-            "description": "Avoid repeated subscriptions with a one-time payment for plans up to 5 To. Access our services forever for {{discount}} % off."
+            "description": "Avoid repeated subscriptions with a one-time payment for plans up to 3 To. Access our services forever for {{discount}} % off."
           }
         ]
       },
@@ -165,7 +165,7 @@
     "planStorage": {
       "essential": "1 To",
       "premium": "2 To",
-      "ultimate": "5 To"
+      "ultimate": "3 To"
     }
   },
   "FaqSection": {

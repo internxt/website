@@ -35,7 +35,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     },
     "ctaCompare": "Compare plans"
   },
@@ -66,7 +66,7 @@
           },
           {
             "id": "storage_Ultimate",
-            "name": "5TB",
+            "name": "3TB",
             "avalability": { "Essential": false, "Premium": false, "Ultimate": true }
           }
         ]
@@ -324,7 +324,7 @@
       {
         "question": "What are Internxt lifetime plans?",
         "answer": [
-          "We offer lifetime plans which you can purchase from our website. These grant you lifetime access to our plans, for unique, one-time payment.  Enjoy up to 5TB of storage for life with a unique, one-time payment."
+          "We offer lifetime plans which you can purchase from our website. These grant you lifetime access to our plans, for unique, one-time payment.  Enjoy up to 3TB of storage for life with a unique, one-time payment."
         ]
       },
       {
@@ -383,7 +383,7 @@
       {
         "question": "What are Internxt lifetime plans?",
         "answer": [
-          "We offer lifetime plans which you can purchase from our website. These grant you lifetime access to our plans, for unique, one-time payment.  Enjoy up to 5TB of storage for life with a unique, one-time payment."
+          "We offer lifetime plans which you can purchase from our website. These grant you lifetime access to our plans, for unique, one-time payment.  Enjoy up to 3TB of storage for life with a unique, one-time payment."
         ]
       },
       {

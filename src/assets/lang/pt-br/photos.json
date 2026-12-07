@@ -133,7 +133,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "SemanticAccordion": {
@@ -148,7 +148,7 @@
       {
         "question": "Qual plano inclui o Internxt Photos?",
         "answer": [
-          "O Internxt Photos está incluído em todos os planos Ultimate anuais e vitalícios. Isso também dá acesso a 5 TB de armazenamento na nuvem e à nossa suíte completa de privacidade."
+          "O Internxt Photos está incluído em todos os planos Ultimate anuais e vitalícios. Isso também dá acesso a 3 TB de armazenamento na nuvem e à nossa suíte completa de privacidade."
         ]
       },
       {

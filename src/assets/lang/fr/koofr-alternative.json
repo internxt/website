@@ -24,7 +24,7 @@
         "Open-source",
         "AES-256 et Kyber-512",
         "Oui",
-        "Compétitif, inclut la suite complète de produits, jusqu'à 5 To",
+        "Compétitif, inclut la suite complète de produits, jusqu'à 3 To",
         "Drive, VPN, Antivirus, Cleaner, Meet, Mail, et plus",
         "Audits de sécurité réguliers",
         "Oui",
@@ -56,7 +56,7 @@
       ],
       "descriptions": [
         "Tous les fichiers que vous stockez avec Koofr ne sont pas protégés par un chiffrement à connaissance zéro. Seuls les fichiers que vous déplacez manuellement dans le *Koofr Vault* sont chiffrés de bout en bout, tandis que tout le reste de votre stockage cloud régulier reste accessible au fournisseur via un chiffrement côté serveur.",
-        "Les forfaits à vie de Koofr sont limités à 1 To, qui ne peuvent pas être cumulés, ou des forfaits annuels allant jusqu'à 20 To pour 1 428,20 €/an. Pour le même coût que le forfait annuel de 5 To de Koofr, vous pouvez obtenir 5 To de stockage à vie avec Internxt, plus l'accès à Meet, Mail, la gestion des versions de fichiers, VPN, et plus encore. Pour une confidentialité totale en ligne, combinez le chiffrement de confidentialité complet d'Internxt avec sa suite de produits exhaustive.",
+        "Les forfaits à vie de Koofr sont limités à 1 To, qui ne peuvent pas être cumulés, ou des forfaits annuels allant jusqu'à 20 To pour 1 428,20 €/an. Pour le même coût que le forfait annuel de 5 To de Koofr, vous pouvez obtenir 3 To de stockage à vie avec Internxt, plus l'accès à Meet, Mail, la gestion des versions de fichiers, VPN, et plus encore. Pour une confidentialité totale en ligne, combinez le chiffrement de confidentialité complet d'Internxt avec sa suite de produits exhaustive.",
         "Koofr utilise le chiffrement standard de l'industrie AES-256. Ce modèle de chiffrement pourrait bientôt devenir obsolète, car l'émergence d'ordinateurs post-quantiques pourrait briser les modèles de chiffrement actuels utilisés par Koofr et d'autres. Internxt utilise le chiffrement post-quantique (Kyber-512).",
         "Koofr propose un stockage cloud allant jusqu'à 20 To, qui comprend 10 coffres-forts Koofr (*safeboxes*), la gestion des versions et la protection par mot de passe. Cependant, si vous souhaitez un chiffrement à connaissance zéro pour tous les fichiers dans le cloud, ainsi qu'une suite de confidentialité complète pour protéger votre appareil, votre connexion Internet, et plus encore, Internxt est une alternative plus complète à Koofr."
       ]
@@ -83,7 +83,7 @@
           },
           {
             "title": "Plans à vie",
-            "description": "Plusieurs plans à vie allant jusqu'à 5 To, y compris l'accès à VPN, Meet, Cleaner, et plus encore. Accédez à ces services pour toujours avec une réduction de 85 %."
+            "description": "Plusieurs plans à vie allant jusqu'à 3 To, y compris l'accès à VPN, Meet, Cleaner, et plus encore. Accédez à ces services pour toujours avec une réduction de 85 %."
           }
         ]
       },
@@ -153,7 +153,7 @@
     "planStorage": {
       "essential": "1 To",
       "premium": "2 To",
-      "ultimate": "5 To"
+      "ultimate": "3 To"
     }
   },
   "FaqSection": {

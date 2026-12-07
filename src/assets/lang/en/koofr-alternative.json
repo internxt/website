@@ -24,7 +24,7 @@
         "Open Source",
         "AES-256 and Kyber-512",
         "Yes",
-        "Competitive, includes full product suite, up to 5TB",
+        "Competitive, includes full product suite, up to 3TB",
         "Drive, VPN, Antivirus, Cleaner, Meet, Mail, and more",
         "Regular security audits",
         "Yes",
@@ -56,7 +56,7 @@
       ],
       "descriptions": [
         "Not all your files you store with Koofr cloud storage are protected with zero-knowledge encryption. Only files you manually move into the Koofr vault are encrypted end-to-end, while everything else in your regular cloud storage is still accessible to the provider through server-side encryption.",
-        "Koofr’s lifetime plans are limited to 1TB, which cannot be stacked, or annual plans of up to 20TB at €1,428.20 /year. For the same cost as Koofr’s 5TB annual plan, you can get 5TB of lifetime storage with Internxt, plus access to Meet, Mail, File versioning, VPN, and more. For total privacy online, combine Internxt’s full privacy encryption with its comprehensive product suite.",
+        "Koofr’s lifetime plans are limited to 1TB, which cannot be stacked, or annual plans of up to 20TB at €1,428.20 /year. For the same cost as Koofr’s 5TB annual plan, you can get 3TB of lifetime storage with Internxt, plus access to Meet, Mail, File versioning, VPN, and more. For total privacy online, combine Internxt’s full privacy encryption with its comprehensive product suite.",
         "Koofr uses the industry standard AES-256 encryption. This encryption model may soon become outdated, as the emergence of post-quantum computers could break current encryption models used by Koofr and others. Internxt uses post-quantum encryption (Kyber-512).",
         "Koofr offers cloud storage for up to 20TB, which includes 10 Koofr safeboxes, versioning, and password protection. However, if you want zero-knowledge encryption for all files in the cloud, plus a full privacy suite to protect your device, internet connection, and more, then Internxt is a more comprehensive alternative to Koofr."
       ]
@@ -83,7 +83,7 @@
           },
           {
             "title": "Lifetime plans",
-            "description": "Multiple lifetime plans for up to 5TB, including access to VPN, Meet, Cleaner, and more. Access these services forever for 85% off."
+            "description": "Multiple lifetime plans for up to 3TB, including access to VPN, Meet, Cleaner, and more. Access these services forever for 85% off."
           }
         ]
       },
@@ -153,7 +153,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "FaqSection": {

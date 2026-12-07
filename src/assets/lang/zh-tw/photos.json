@@ -115,7 +115,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "SemanticAccordion": {
@@ -130,7 +130,7 @@
       {
         "question": "哪些方案包含 Internxt 相片？",
         "answer": [
-          "所有 Ultimate 年度及終身方案均包含 Internxt 相片。此外，您還將獲得 5TB 的雲端儲存空間以及完整的隱私套件存取權。"
+          "所有 Ultimate 年度及終身方案均包含 Internxt 相片。此外，您還將獲得 3TB 的雲端儲存空間以及完整的隱私套件存取權。"
         ]
       },
       {

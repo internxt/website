@@ -122,7 +122,7 @@
           },
           {
             "title": "Abonnementbasiert",
-            "description": "5TB-Pläne sind 14% teurer und bietet nur monatliche oder jährliche Abonnements."
+            "description": "Teurere Pläne und bietet nur monatliche oder jährliche Abonnements."
           }
         ]
       }
@@ -156,7 +156,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "HorizontalScrollableSection": {

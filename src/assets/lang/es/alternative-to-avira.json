@@ -24,7 +24,7 @@
         "Código abierto",
         "Privacidad total por defecto",
         "Auditorías de seguridad periódicas",
-        "Gratis, almacenamiento de por vida hasta 5TB",
+        "Gratis, almacenamiento de por vida hasta 3TB",
         "Basado en Europa (España)",
         "No recopilamos ni vendemos datos",
         "Nunca puede acceder a tus archivos",
@@ -95,7 +95,7 @@
           },
           {
             "title": "Planes de por vida",
-            "description": "Obtén hasta 5TB de almacenamiento con un pago único y un {{percentage}}% de descuento."
+            "description": "Obtén hasta 3TB de almacenamiento con un pago único y un {{percentage}}% de descuento."
           }
         ]
       },
@@ -166,7 +166,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "FaqSection": {
