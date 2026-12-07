@@ -24,7 +24,7 @@
         "开源",
         "AES-256 和 Kyber-512",
         "是",
-        "具有竞争力，无隐藏费用，最高可达 5TB",
+        "具有竞争力，无隐藏费用，最高可达 3TB",
         "云盘、VPN、杀毒软件、清理工具、会议、邮件等",
         "定期安全审计",
         "是",
@@ -90,7 +90,7 @@
           },
           {
             "title": "终身计划",
-            "description": "一次性付款即可获得高达 5TB 的计划，避免重复订阅。以 {{percentage}}% 的折扣永久使用我们的服务。"
+            "description": "一次性付款即可获得高达 3TB 的计划，避免重复订阅。以 {{percentage}}% 的折扣永久使用我们的服务。"
           }
         ]
       },
@@ -161,7 +161,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "FaqSection": {

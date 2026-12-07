@@ -95,7 +95,7 @@
           },
           {
             "title": "Lifetime plans",
-            "description": "Avoid repeated subscriptions with a one-time payment for plans up to 5TB. Access our services forever for {{discount}}% off."
+            "description": "Avoid repeated subscriptions with a one-time payment for plans up to 3TB. Access our services forever for {{discount}}% off."
           }
         ]
       },
@@ -165,7 +165,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "FaqSection": {

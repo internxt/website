@@ -70,7 +70,7 @@
       "descriptions": [
         "Internxt est le premier cloud à implémenter le chiffrement post-quantique (Kyber-512), protégeant vos données contre les futures attaques d'ordinateurs quantiques qui briseront le standard AES-256.",
         "Internxt va au-delà du stockage, offrant un écosystème complet (VPN, Antivirus, Meet) pour protéger votre appareil et votre identité en ligne avec un seul abonnement sécurisé.",
-        "Contrairement à Filen, qui a retiré la plupart de ses plans Pro à vie, Internxt continue de proposer un accès vitalice abordable jusqu'à 5 To avec une garantie de remboursement de 30 jours."
+        "Contrairement à Filen, qui a retiré la plupart de ses plans Pro à vie, Internxt continue de proposer un accès vitalice abordable jusqu'à 3 To avec une garantie de remboursement de 30 jours."
       ]
     }
   },
@@ -95,7 +95,7 @@
           },
           {
             "title": "Plans à Vie Flexibles",
-            "description": "Paiement unique pour un accès à vie jusqu'à 5 To. Plans cumulables pour étendre votre stockage à tout moment avec {{percentage}} % de réduction."
+            "description": "Paiement unique pour un accès à vie jusqu'à 3 To. Plans cumulables pour étendre votre stockage à tout moment avec {{percentage}} % de réduction."
           }
         ]
       },
@@ -165,7 +165,7 @@
     "planStorage": {
       "essential": "1 To",
       "premium": "2 To",
-      "ultimate": "5 To"
+      "ultimate": "3 To"
     }
   },
   "FaqSection": {

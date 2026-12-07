@@ -52,7 +52,7 @@
         "title": "Stockage dans le cloud pour les photos RAW",
         "description": [
           "Pour les photographes qui travaillent avec des images grandes et de haute qualité, il peut être difficile de trouver un stockage dans le cloud pour les photos RAW avec des plans de stockage adaptés aux exigences de ce type d'image.",
-          "Les photos RAW ne sont pas traitées et contiennent plus de données que les formats d'image standard, ce qui les rend idéales pour l'édition, mais elles sont beaucoup plus volumineuses. Internxt propose des plans allant jusqu'à 5 To de stockage en ligne pour les photos dans le cloud afin de répondre à vos besoins. Si vous avez besoin de plus d'espace, vous pouvez acheter d'autres plans et augmenter votre capacité de stockage."
+          "Les photos RAW ne sont pas traitées et contiennent plus de données que les formats d'image standard, ce qui les rend idéales pour l'édition, mais elles sont beaucoup plus volumineuses. Internxt propose des plans allant jusqu'à 3 To de stockage en ligne pour les photos dans le cloud afin de répondre à vos besoins. Si vous avez besoin de plus d'espace, vous pouvez acheter d'autres plans et augmenter votre capacité de stockage."
         ]
       },
       {
@@ -107,7 +107,7 @@
       {
         "question": "De quelle quantité de stockage cloud ai-je besoin pour les photos ?",
         "answer": [
-          "Une règle approximative : 1 To permet de stocker environ 250 000 photos à 12 MP (qualité smartphone, moyenne de ~4 Mo chacune), ou environ 12 500 fichiers RAW à 80 Mo chacun. Pour un photographe amateur, 1 To dure de cinq à dix ans de prises de vue normales. Pour un photographe professionnel avec des flux de travail RAW, 5 To permettent de stocker environ 60 000 fichiers RAW, assez pour plusieurs années de travail professionnel. Internxt propose des forfaits de 1 To à 5 To ; le cumul des offres à vie permet de gérer les bibliothèques au-delà."
+          "Une règle approximative : 1 To permet de stocker environ 250 000 photos à 12 MP (qualité smartphone, moyenne de ~4 Mo chacune), ou environ 12 500 fichiers RAW à 80 Mo chacun. Pour un photographe amateur, 1 To dure de cinq à dix ans de prises de vue normales. Pour un photographe professionnel avec des flux de travail RAW, 3 To permettent de stocker environ 60 000 fichiers RAW, assez pour plusieurs années de travail professionnel. Internxt propose des forfaits de 1 To à 3 To ; le cumul des offres à vie permet de gérer les bibliothèques au-delà."
         ]
       },
       {
@@ -133,7 +133,7 @@
   "FeatureSection": {
     "title": "Obtenez le stockage cloud pour photos le plus sûr pour conserver vos albums et vos souvenirs pour toujours",
     "titleLine2": "",
-    "description": "Le stockage cloud pour photos est un stockage en ligne où les fichiers d'images sont chiffrés sur votre appareil avant d'être téléchargés, de sorte que le fournisseur peut stocker les données mais ne peut pas voir, scanner ou remettre les contenus. Avec Google Photos, Dropbox ou OneDrive, le fournisseur détient les clés et se réserve le droit, selon les conditions de service, de scanner les contenus des albums pour la modération, le ciblage publicitaire ou l'entraînement de l'IA. Internxt ne détient que du texte chiffré.\n\nUn cloud photo privé conserve chaque partage à l'intérieur de cette limite, qu'il s'agisse d'un album de famille envoyé aux grands-parents, de photos de vacances partagées avec des amis ou d'une galerie client remise à un réviseur non technique. Chaque album reste chiffré avec AES-256, et la clé de chiffrement ne quitte jamais votre appareil. Les cinq blocs ci-dessous couvrent l'architecture : le fonctionnement des mots de passe, le parcours des liens de partage, la gestion d'une bibliothèque de 5 To par les dossiers partagés, l'emplacement des fichiers et l'évolution du forfait.",
+    "description": "Le stockage cloud pour photos est un stockage en ligne où les fichiers d'images sont chiffrés sur votre appareil avant d'être téléchargés, de sorte que le fournisseur peut stocker les données mais ne peut pas voir, scanner ou remettre les contenus. Avec Google Photos, Dropbox ou OneDrive, le fournisseur détient les clés et se réserve le droit, selon les conditions de service, de scanner les contenus des albums pour la modération, le ciblage publicitaire ou l'entraînement de l'IA. Internxt ne détient que du texte chiffré.\n\nUn cloud photo privé conserve chaque partage à l'intérieur de cette limite, qu'il s'agisse d'un album de famille envoyé aux grands-parents, de photos de vacances partagées avec des amis ou d'une galerie client remise à un réviseur non technique. Chaque album reste chiffré avec AES-256, et la clé de chiffrement ne quitte jamais votre appareil. Les cinq blocs ci-dessous couvrent l'architecture : le fonctionnement des mots de passe, le parcours des liens de partage, la gestion d'une bibliothèque de 3 To par les dossiers partagés, l'emplacement des fichiers et l'évolution du forfait.",
     "cta": "Get Internxt",
     "cards": {
       "element1": {
@@ -153,8 +153,8 @@
       "element3": {
         "title": "Dossiers partagés",
         "description": [
-          "Le meilleur stockage cloud pour photos gère une bibliothèque RAW de 5 To, une galerie client ponctuelle ou un album de famille partagé avec la même surface de contrôle. Créez un dossier partagé, définissez un accès en modification ou en lecture seule par personne, et les contributions arrivent au même endroit. Cela fonctionne pour un photographe de mariage collectant les livrables d'un second photographe, une famille regroupant des photos de vacances ou un freelance remettant une séance non éditée à un éditeur.",
-          "Pour les photographes travaillant avec des fichiers RAW, Internxt propose jusqu'à 5 To sur un seul forfait, et les options à vie se cumulent pour les bibliothèques dépassant ce seuil. Chaque photo du dossier est chiffrée sur votre appareil avant le téléchargement, de sorte que les collaborateurs voient exactement ce que vous leur donnez et Internxt ne voit que du texte chiffré. Les clés restent sur votre matériel. Les personnes que vous invitez voient les photos. Nous ne pouvons pas."
+          "Le meilleur stockage cloud pour photos gère une bibliothèque RAW de 3 To, une galerie client ponctuelle ou un album de famille partagé avec la même surface de contrôle. Créez un dossier partagé, définissez un accès en modification ou en lecture seule par personne, et les contributions arrivent au même endroit. Cela fonctionne pour un photographe de mariage collectant les livrables d'un second photographe, une famille regroupant des photos de vacances ou un freelance remettant une séance non éditée à un éditeur.",
+          "Pour les photographes travaillant avec des fichiers RAW, Internxt propose jusqu'à 3 To sur un seul forfait, et les options à vie se cumulent pour les bibliothèques dépassant ce seuil. Chaque photo du dossier est chiffrée sur votre appareil avant le téléchargement, de sorte que les collaborateurs voient exactement ce que vous leur donnez et Internxt ne voit que du texte chiffré. Les clés restent sur votre matériel. Les personnes que vous invitez voient les photos. Nous ne pouvons pas."
         ]
       },
       "element4": {
@@ -167,7 +167,7 @@
       "element5": {
         "title": "Le stockage cloud pour photos qui évolue avec vous",
         "description": [
-          "Le stockage cloud pour photos qui évolue avec vous signifie un forfait qui grandit avec la bibliothèque, pas contre elle. Un nouveau téléphone avec un capteur de 48 MP, une année de prises de vue RAW, une décennie d'albums de famille : le stockage que vous avez acheté en 2020 est rarement celui dont vous aurez besoin en 2030. Les forfaits d'Internxt vont de 1 To à 5 To avec une facturation mensuelle ou annuelle, avec des options de <a href=\"/fr/lifetime\" class=\"text-primary underline\">stockage cloud à vie</a> qui se payent une seule fois et se cumulent sur plusieurs forfaits pour les bibliothèques dépassant n'importe quel niveau.",
+          "Le stockage cloud pour photos qui évolue avec vous signifie un forfait qui grandit avec la bibliothèque, pas contre elle. Un nouveau téléphone avec un capteur de 48 MP, une année de prises de vue RAW, une décennie d'albums de famille : le stockage que vous avez acheté en 2020 est rarement celui dont vous aurez besoin en 2030. Les forfaits d'Internxt vont de 1 To à 3 To avec une facturation mensuelle ou annuelle, avec des options de <a href=\"/fr/lifetime\" class=\"text-primary underline\">stockage cloud à vie</a> qui se payent une seule fois et se cumulent sur plusieurs forfaits pour les bibliothèques dépassant n'importe quel niveau.",
           "Le stockage à vie est structuré pour les photographes et les archivistes à long terme. Au lieu de frais récurrents qui augmentent avec l'inflation, le coût du stockage est fixé au moment de l'achat. Chaque forfait inclut le même chiffrement, la même juridiction européenne et la même architecture zéro connaissance. La seule chose qui change est la quantité de données qui rentre dans le cercle de confiance."
         ]
       }

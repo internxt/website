@@ -24,7 +24,7 @@
         "开源 (Open-source)",
         "在您的设备上加密",
         "是",
-        "极具竞争力，无隐藏费用，最高 5TB",
+        "极具竞争力，无隐藏费用，最高 3TB",
         "私密视频通话、云盘、邮件、VPN、杀毒软件等",
         "定期安全审计",
         "是",
@@ -90,7 +90,7 @@
           },
           {
             "title": "终身方案",
-            "description": "通过一次性支付最高 5TB 的方案来避免重复订阅。以 {{discount}}% 的折扣永久享受服务。"
+            "description": "通过一次性支付最高 3TB 的方案来避免重复订阅。以 {{discount}}% 的折扣永久享受服务。"
           }
         ]
       },
@@ -160,7 +160,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "FaqSection": {

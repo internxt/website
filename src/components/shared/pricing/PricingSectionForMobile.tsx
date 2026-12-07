@@ -39,7 +39,7 @@ interface PriceTableProps {
 const STORAGE_BY_PLAN: Record<SwitchStorageOptions, string> = {
   Essential: '1TB',
   Premium: '2TB',
-  Ultimate: '5TB',
+  Ultimate: '3TB',
 };
 
 export const PricingSectionForMobile = ({

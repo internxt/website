@@ -24,7 +24,7 @@
         "Open-source",
         "Oui, crypté sur votre appareil",
         "Jamais",
-        "Gratuit, stockage à vie jusqu'à 5 To",
+        "Gratuit, stockage à vie jusqu'à 3 To",
         "Internxt AI, Drive, VPN, Antivirus, Cleaner, Meet, Mail et Send",
         "Audits de sécurité réguliers",
         "Les chats ne sont jamais utilisés pour entraîner notre IA",
@@ -99,7 +99,7 @@
           },
           {
             "title": "Forfaits gratuits et abordables",
-            "description": "Internxt AI est gratuit et peut être combiné avec les forfaits à vie Internxt Drive jusqu'à 5 To. Accédez à nos services avec {{percentage}} % de réduction."
+            "description": "Internxt AI est gratuit et peut être combiné avec les forfaits à vie Internxt Drive jusqu'à 3 To. Accédez à nos services avec {{percentage}} % de réduction."
           }
         ]
       },
@@ -184,7 +184,7 @@
     "planStorage": {
       "essential": "1 To",
       "premium": "2 To",
-      "ultimate": "5 To"
+      "ultimate": "3 To"
     }
   },
   "FaqSection": {

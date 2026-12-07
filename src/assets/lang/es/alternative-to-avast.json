@@ -24,7 +24,7 @@
         "Código abierto",
         "Cifrado en tu dispositivo",
         "Sí",
-        "Competitivo, sin costes ocultos, hasta 5TB",
+        "Competitivo, sin costes ocultos, hasta 3TB",
         "Drive, VPN, Antivirus, Cleaner, Meet, Mail y más",
         "Auditorías de seguridad periódicas",
         "Sí",
@@ -95,7 +95,7 @@
           },
           {
             "title": "Planes de por vida",
-            "description": "Evita suscripciones repetidas con un pago único por planes de hasta 5TB. Consigue todo lo que necesitas para la privacidad online con un {{percentage}}% de descuento."
+            "description": "Evita suscripciones repetidas con un pago único por planes de hasta 3TB. Consigue todo lo que necesitas para la privacidad online con un {{percentage}}% de descuento."
           }
         ]
       },
@@ -165,7 +165,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "FaqSection": {

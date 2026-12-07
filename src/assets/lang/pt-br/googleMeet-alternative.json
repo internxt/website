@@ -24,7 +24,7 @@
         "Código aberto",
         "Vídeos criptografados no seu dispositivo",
         "Sim",
-        "Competitivo, sem custos ocultos, até 5TB",
+        "Competitivo, sem custos ocultos, até 3TB",
         "Drive, VPN, Antivirus, Cleaner, Meet, Mail e mais",
         "Auditorias de segurança regulares",
         "Sim",
@@ -95,7 +95,7 @@
           },
           {
             "title": "Planos vitalícios",
-            "description": "Fuja das assinaturas recorrentes com um pagamento único em planos de até 5TB. Acesse nossos serviços para sempre com {{discount}}% de desconto."
+            "description": "Fuja das assinaturas recorrentes com um pagamento único em planos de até 3TB. Acesse nossos serviços para sempre com {{discount}}% de desconto."
           }
         ]
       },
@@ -165,7 +165,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "FaqSection": {

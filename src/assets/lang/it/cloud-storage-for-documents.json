@@ -20,9 +20,9 @@
         ]
       },
       "feature2": {
-        "title": "Fino a 5 TB di archiviazione",
+        "title": "Fino a 3 TB di archiviazione",
         "description": [
-          "Non preoccuparti mai più dei limiti di spazio. Goditi fino a 5 TB per tutti i tuoi contratti, fogli di calcolo, presentazioni e altro ancora. Aggiorna facilmente il tuo piano ogni volta che hai bisogno di più spazio."
+          "Non preoccuparti mai più dei limiti di spazio. Goditi fino a 3 TB per tutti i tuoi contratti, fogli di calcolo, presentazioni e altro ancora. Aggiorna facilmente il tuo piano ogni volta che hai bisogno di più spazio."
         ]
       },
       "feature3": {
@@ -151,7 +151,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "SemanticAccordion": {

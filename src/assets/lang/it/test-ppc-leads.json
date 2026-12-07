@@ -79,10 +79,10 @@
     "premiumCard": {
       "label": "Premium",
       "badge": "Sconto esclusivo",
-      "storage": "1-5 TB",
+      "storage": "1-3 TB",
       "price": "da {{currency}}{{minimumPrice}}/mese",
       "features": [
-        "1 TB, 2 TB o 5 TB di spazio",
+        "1 TB, 2 TB o 3 TB di spazio",
         "Suite completa per la privacy: VPN, Antivirus, Cleaner e altro",
         "Supporto clienti premium",
         "Garanzia soddisfatti o rimborsati 30 giorni"
@@ -119,7 +119,7 @@
       {
         "question": "E se mi servisse più di 1 GB?",
         "answer": [
-          "Puoi passare a un piano a pagamento quando vuoi mantenendo lo stesso account, gli stessi file e la stessa crittografia. I piani Premium di Internxt partono da 1 TB e arrivano a 5 TB e includono la suite completa per la privacy con VPN, Antivirus, Cleaner e altro."
+          "Puoi passare a un piano a pagamento quando vuoi mantenendo lo stesso account, gli stessi file e la stessa crittografia. I piani Premium di Internxt partono da 1 TB e arrivano a 3 TB e includono la suite completa per la privacy con VPN, Antivirus, Cleaner e altro."
         ]
       },
       {

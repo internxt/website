@@ -24,7 +24,7 @@
         "開源",
         "在您的裝置上加密",
         "是",
-        "具競爭力，無隱藏費用，最高 5TB",
+        "具競爭力，無隱藏費用，最高 3TB",
         "Drive、VPN、Antivirus、Cleaner、Meet、Mail 等",
         "定期安全審計",
         "是",
@@ -90,7 +90,7 @@
           },
           {
             "title": "終身方案",
-            "description": "透過一次性付款獲得最高 5TB 的方案，避免重複訂閱。以 {{percentage}}% 的折扣獲得線上隱私所需的一切。"
+            "description": "透過一次性付款獲得最高 3TB 的方案，避免重複訂閱。以 {{percentage}}% 的折扣獲得線上隱私所需的一切。"
           }
         ]
       },
@@ -160,7 +160,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "FaqSection": {

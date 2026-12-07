@@ -24,7 +24,7 @@
         "Código aberto",
         "AES-256 e Kyber-512",
         "Sim",
-        "Competitivo, sem custos ocultos, até 5 TB",
+        "Competitivo, sem custos ocultos, até 3 TB",
         "Drive, VPN, Antivirus, Cleaner, Meet, Mail e mais",
         "Auditorias de segurança regulares",
         "Sim",
@@ -90,7 +90,7 @@
           },
           {
             "title": "Planos vitalícios",
-            "description": "Evite assinaturas recorrentes com um pagamento único em planos de até 5 TB. Acesse nossos serviços para sempre com {{percentage}}% de desconto."
+            "description": "Evite assinaturas recorrentes com um pagamento único em planos de até 3 TB. Acesse nossos serviços para sempre com {{percentage}}% de desconto."
           }
         ]
       },
@@ -161,7 +161,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "FaqSection": {
@@ -190,7 +190,7 @@
       {
         "question": "O ElephantDrive é mais caro que a Internxt?",
         "answer": [
-          "O ElephantDrive custa até € 400 por ano para 1 TB de armazenamento na nuvem. Com a Internxt, você tem 5 TB de armazenamento com criptografia pós-quântica, além de VPN, Antivirus, Meet, Mail e muito mais por € 56,62 no primeiro ano. Você também pode evitar custos de assinatura escolhendo um plano vitalício da Internxt e ter privacidade completa para sempre.",
+          "O ElephantDrive custa até € 400 por ano para 1 TB de armazenamento na nuvem. Com a Internxt, você tem 3 TB de armazenamento com criptografia pós-quântica, além de VPN, Antivirus, Meet, Mail e muito mais por € 56,62 no primeiro ano. Você também pode evitar custos de assinatura escolhendo um plano vitalício da Internxt e ter privacidade completa para sempre.",
           "Com seu desconto exclusivo de {{percentage}}%, a Internxt oferece armazenamento na nuvem e uma ampla gama de recursos indisponíveis em qualquer outro provedor, incluindo o ElephantDrive."
         ]
       },

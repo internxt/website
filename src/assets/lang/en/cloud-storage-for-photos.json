@@ -52,7 +52,7 @@
         "title": "Cloud storage for RAW photos",
         "description": [
           "For photographers working with large, high-quality images, it can be challenging to find cloud storage for RAW photos with adequate storage plans to meet the demands of these image types.  ",
-          "RAW photos are unprocessed and contain more data than standard image formats, making them ideal for editing, but they have the disadvantage of being much larger. Internxt offers up to 5TB of online storage for photos to meet your needs."
+          "RAW photos are unprocessed and contain more data than standard image formats, making them ideal for editing, but they have the disadvantage of being much larger. Internxt offers up to 3TB of online storage for photos to meet your needs."
         ]
       },
       {
@@ -107,7 +107,7 @@
       {
         "question": "How much cloud storage do I need for photos?",
         "answer": [
-          "A rough rule: 1 TB stores around 250,000 photos at 12 MP (smartphone-quality JPEG averaging ~4 MB each), or about 12,500 RAW files at 80 MB each. For a casual phone photographer, 1 TB lasts five to ten years of normal shooting. For a working photographer with RAW workflows, 5 TB stores roughly 60,000 RAW files, enough for several years of professional work. Internxt offers plans from 1 TB to 5 TB; lifetime stacking handles libraries beyond that."
+          "A rough rule: 1 TB stores around 250,000 photos at 12 MP (smartphone-quality JPEG averaging ~4 MB each), or about 12,500 RAW files at 80 MB each. For a casual phone photographer, 1 TB lasts five to ten years of normal shooting. For a working photographer with RAW workflows, 3 TB stores roughly 60,000 RAW files, enough for several years of professional work. Internxt offers plans from 1 TB to 3 TB; lifetime stacking handles libraries beyond that."
         ]
       },
       {
@@ -133,7 +133,7 @@
   "FeatureSection": {
     "title": "Get the most secure cloud storage for photos to keep your albums and memories safe forever",
     "titleLine2": "",
-    "description": "Cloud storage for photos is online storage where image files are encrypted on your device before upload, so the provider can store the data but cannot view, scan, or hand over the contents. With Google Photos, Dropbox, or OneDrive, the provider holds the keys and reserves the right under terms of service to scan album contents for content moderation, ad targeting, or AI training. Internxt holds only ciphertext.\n\nA private photo cloud keeps every share inside that boundary, whether it is a family album sent to grandparents, vacation shots shared with friends, or a client gallery handed to a non-technical reviewer. Every album stays encrypted with AES-256, and the encryption key never leaves your device. The five blocks below cover the architecture: how passwords work, how share links travel, how shared folders handle a 5 TB library, where files live, and how the plan scales.",
+    "description": "Cloud storage for photos is online storage where image files are encrypted on your device before upload, so the provider can store the data but cannot view, scan, or hand over the contents. With Google Photos, Dropbox, or OneDrive, the provider holds the keys and reserves the right under terms of service to scan album contents for content moderation, ad targeting, or AI training. Internxt holds only ciphertext.\n\nA private photo cloud keeps every share inside that boundary, whether it is a family album sent to grandparents, vacation shots shared with friends, or a client gallery handed to a non-technical reviewer. Every album stays encrypted with AES-256, and the encryption key never leaves your device. The five blocks below cover the architecture: how passwords work, how share links travel, how shared folders handle a 3 TB library, where files live, and how the plan scales.",
     "cta": "Get Internxt",
     "cards": {
       "element1": {
@@ -153,8 +153,8 @@
       "element3": {
         "title": "Share folders",
         "description": [
-          "The best cloud storage for photos handles a 5 TB RAW library, a one-off client gallery, or a shared family album with the same control surface. Create a shared folder, set edit or view-only access per person, and contributions land in one place. This works for a wedding photographer collecting deliverables from a second shooter, a family pooling holiday photos, or a freelancer handing over an unedited shoot to an editor.",
-          "For photographers working with RAW files, Internxt offers up to 5 TB on a single plan, and lifetime options stack for libraries beyond that. Every photo in the folder is encrypted on your device before upload, so collaborators see exactly what you give them and Internxt sees only ciphertext. Keys stay on your hardware. People you invite see the photos. We cannot."
+          "The best cloud storage for photos handles a 3 TB RAW library, a one-off client gallery, or a shared family album with the same control surface. Create a shared folder, set edit or view-only access per person, and contributions land in one place. This works for a wedding photographer collecting deliverables from a second shooter, a family pooling holiday photos, or a freelancer handing over an unedited shoot to an editor.",
+          "For photographers working with RAW files, Internxt offers up to 3 TB on a single plan, and lifetime options stack for libraries beyond that. Every photo in the folder is encrypted on your device before upload, so collaborators see exactly what you give them and Internxt sees only ciphertext. Keys stay on your hardware. People you invite see the photos. We cannot."
         ]
       },
       "element4": {
@@ -167,7 +167,7 @@
       "element5": {
         "title": "Cloud storage for photos that scales with you",
         "description": [
-          "Cloud storage for photos that scales with you means a plan that grows with the library, not against it. A new phone with a 48 MP sensor, a year of RAW shoots, a decade of family albums: the storage you bought in 2020 is rarely the storage you need in 2030. Internxt's plans range from 1 TB to 5 TB on monthly or annual billing, with <a href=\"/lifetime\" class=\"text-primary underline\">lifetime cloud storage</a> options that pay once and stack across multiple plans for libraries that exceed any single tier.",
+          "Cloud storage for photos that scales with you means a plan that grows with the library, not against it. A new phone with a 48 MP sensor, a year of RAW shoots, a decade of family albums: the storage you bought in 2020 is rarely the storage you need in 2030. Internxt's plans range from 1 TB to 3 TB on monthly or annual billing, with <a href=\"/lifetime\" class=\"text-primary underline\">lifetime cloud storage</a> options that pay once and stack across multiple plans for libraries that exceed any single tier.",
           "Lifetime is structured for photographers and long-term archivists. Instead of a recurring fee that grows with inflation, the storage cost is fixed at the moment of purchase. Every plan includes the same encryption, the same EU jurisdiction, and the same zero-knowledge architecture. The only thing that changes is how much fits inside the trust circle."
         ]
       }

@@ -20,9 +20,9 @@
         ]
       },
       "feature2": {
-        "title": "Até 5 TB de armazenamento",
+        "title": "Até 3 TB de armazenamento",
         "description": [
-          "Nunca mais se preocupe com limites de armazenamento. Aproveite até 5 TB para todos os seus contratos, planilhas, apresentações e muito mais. Faça upgrade do seu plano com facilidade sempre que precisar de mais espaço."
+          "Nunca mais se preocupe com limites de armazenamento. Aproveite até 3 TB para todos os seus contratos, planilhas, apresentações e muito mais. Faça upgrade do seu plano com facilidade sempre que precisar de mais espaço."
         ]
       },
       "feature3": {
@@ -151,7 +151,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "SemanticAccordion": {

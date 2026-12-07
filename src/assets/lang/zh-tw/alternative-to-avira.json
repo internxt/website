@@ -24,7 +24,7 @@
         "開源",
         "預設全面隱私保護",
         "定期安全審計",
-        "免費，高達 5TB 的終身儲存空間",
+        "免費，高達 3TB 的終身儲存空間",
         "總部位於歐洲（西班牙）",
         "不收集或出售數據",
         "絕無權限存取您的檔案",
@@ -90,7 +90,7 @@
           },
           {
             "title": "終身方案",
-            "description": "憑一次性付款和 {{percentage}}% 的折扣即可獲得高達 5TB 的儲存空間。"
+            "description": "憑一次性付款和 {{percentage}}% 的折扣即可獲得高達 3TB 的儲存空間。"
           }
         ]
       },
@@ -161,7 +161,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "FaqSection": {

@@ -24,7 +24,7 @@
         "Código aberto",
         "AES-256 e Kyber-512",
         "Sim",
-        "Competitivo, inclui o conjunto completo de produtos, até 5TB",
+        "Competitivo, inclui o conjunto completo de produtos, até 3TB",
         "Drive, VPN, Antivirus, Cleaner, Meet, Mail e mais",
         "Auditorias de segurança regulares",
         "Sim",
@@ -56,7 +56,7 @@
       ],
       "descriptions": [
         "Nem todos os arquivos que você armazena no Koofr são protegidos com criptografia de conhecimento zero. Somente os arquivos que você move manualmente para o cofre do Koofr são criptografados de ponta a ponta, enquanto todo o resto do seu armazenamento na nuvem comum continua acessível ao provedor por meio da criptografia do lado do servidor.",
-        "Os planos vitalícios do Koofr são limitados a 1TB e não podem ser acumulados, ou há planos anuais de até 20TB por € 1.428,20 /ano. Pelo mesmo custo do plano anual de 5TB do Koofr, você pode ter 5TB de armazenamento vitalício com a Internxt, além de acesso a Meet, Mail, versionamento de arquivos, VPN e muito mais. Para privacidade total online, combine a criptografia completa da Internxt com sua suíte abrangente de produtos.",
+        "Os planos vitalícios do Koofr são limitados a 1TB e não podem ser acumulados, ou há planos anuais de até 20TB por € 1.428,20 /ano. Pelo mesmo custo do plano anual de 5TB do Koofr, você pode ter 3TB de armazenamento vitalício com a Internxt, além de acesso a Meet, Mail, versionamento de arquivos, VPN e muito mais. Para privacidade total online, combine a criptografia completa da Internxt com sua suíte abrangente de produtos.",
         "O Koofr usa a criptografia AES-256, padrão do setor. Esse modelo de criptografia pode logo ficar desatualizado, já que o surgimento dos computadores pós-quânticos pode quebrar os modelos de criptografia atuais usados pelo Koofr e por outros. A Internxt usa criptografia pós-quântica (Kyber-512).",
         "O Koofr oferece armazenamento na nuvem de até 20TB, que inclui 10 cofres Koofr, versionamento e proteção por senha. No entanto, se você quer criptografia de conhecimento zero para todos os arquivos na nuvem, além de uma suíte completa de privacidade para proteger seu dispositivo, sua conexão de internet e muito mais, a Internxt é uma alternativa mais abrangente ao Koofr."
       ]
@@ -83,7 +83,7 @@
           },
           {
             "title": "Planos vitalícios",
-            "description": "Vários planos vitalícios de até 5TB, com acesso a VPN, Meet, Cleaner e muito mais. Acesse esses serviços para sempre com 85% de desconto."
+            "description": "Vários planos vitalícios de até 3TB, com acesso a VPN, Meet, Cleaner e muito mais. Acesse esses serviços para sempre com 85% de desconto."
           }
         ]
       },
@@ -153,7 +153,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "FaqSection": {
