@@ -123,7 +123,7 @@ function PrivacyTutor({
         products={products}
         loadingCards={false}
         onCheckoutButtonClicked={onCheckoutButtonClicked}
-        popularPlanBySize="5TB"
+        popularPlanBySize="3TB"
         sectionDetails={`lg:py-20`}
         hideFreeCard
         backgroundGradientColor='linear-gradient(180deg, #F4F8FF 0%, #FFFFFF 100%)'

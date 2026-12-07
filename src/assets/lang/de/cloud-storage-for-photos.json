@@ -52,7 +52,7 @@
         "title": "Cloud-Speicher für RAW-Fotos",
         "description": [
           "Für Fotografen, die mit großen, hochwertigen Bildern arbeiten, kann es schwierig sein, Cloud-Speicher für RAW-Fotos mit geeigneten Speicherplänen zu finden.",
-          "RAW-Fotos sind unbearbeitet und enthalten mehr Daten als Standardbildformate, ideal zur Bearbeitung, aber auch deutlich größer. Internxt bietet Pläne bis zu 5 TB Cloud-Speicher für Fotos. Bei Bedarf kannst du zusätzliche Pläne erwerben, um deinen Speicher zu erweitern."
+          "RAW-Fotos sind unbearbeitet und enthalten mehr Daten als Standardbildformate, ideal zur Bearbeitung, aber auch deutlich größer. Internxt bietet Pläne bis zu 3 TB Cloud-Speicher für Fotos. Bei Bedarf kannst du zusätzliche Pläne erwerben, um deinen Speicher zu erweitern."
         ]
       },
       {
@@ -107,7 +107,7 @@
       {
         "question": "Wie viel Cloud-Speicher benötige ich für Fotos?",
         "answer": [
-          "Eine grobe Regel: 1 TB speichert etwa 250.000 Fotos bei 12 MP (Smartphone-Qualität, JPEG mit durchschnittlich ~4 MB), oder etwa 12.500 RAW-Dateien mit jeweils 80 MB. Für einen Gelegenheitsfotografen reicht 1 TB für fünf bis zehn Jahre normales Fotografieren. Für einen professionellen Fotografen mit RAW-Workflows speichert 5 TB etwa 60.000 RAW-Dateien, genug für mehrere Jahre professioneller Arbeit. Internxt bietet Pläne von 1 TB bis 5 TB an; Lifetime-Stapelung verwaltet Bibliotheken darüber hinaus."
+          "Eine grobe Regel: 1 TB speichert etwa 250.000 Fotos bei 12 MP (Smartphone-Qualität, JPEG mit durchschnittlich ~4 MB), oder etwa 12.500 RAW-Dateien mit jeweils 80 MB. Für einen Gelegenheitsfotografen reicht 1 TB für fünf bis zehn Jahre normales Fotografieren. Für einen professionellen Fotografen mit RAW-Workflows speichert 3 TB etwa 60.000 RAW-Dateien, genug für mehrere Jahre professioneller Arbeit. Internxt bietet Pläne von 1 TB bis 3 TB an; Lifetime-Stapelung verwaltet Bibliotheken darüber hinaus."
         ]
       },
       {
@@ -133,7 +133,7 @@
   "FeatureSection": {
     "title": "Holen Sie sich den sichersten Cloud-Speicher für Fotos, um Ihre Alben und Erinnerungen für immer sicher aufzubewahren",
     "titleLine2": "",
-    "description": "Cloud-Speicher für Fotos ist Online-Speicher, bei dem Bilddateien vor dem Hochladen auf Ihrem Gerät verschlüsselt werden, sodass der Anbieter die Daten speichern, aber den Inhalt nicht ansehen, scannen oder aushändigen kann. Bei Google Fotos, Dropbox oder OneDrive hält der Anbieter die Schlüssel und behält sich das Recht vor, Albeninhalte zur Inhaltsmoderation, Anzeigenbereitstellung oder zum KI-Training zu scannen. Internxt speichert nur Chiffretext.\n\nEine private Foto-Cloud hält jede Freigabe innerhalb dieser Grenze, egal ob es sich um ein Familienalbum handelt, das an die Großeltern gesendet wird, Urlaubsfotos, die mit Freunden geteilt werden, oder eine Kundengalerie, die an einen nicht-technischen Prüfer übergeben wird. Jedes Album bleibt mit AES-256 verschlüsselt, und der Verschlüsselungsschlüssel verlässt niemals Ihr Gerät. Die fünf Blöcke unten decken die Architektur ab: wie Passwörter funktionieren, wie Freigabelinks übertragen werden, wie geteilte Ordner eine 5 TB-Bibliothek verwalten, wo Dateien liegen und wie der Plan skaliert.",
+    "description": "Cloud-Speicher für Fotos ist Online-Speicher, bei dem Bilddateien vor dem Hochladen auf Ihrem Gerät verschlüsselt werden, sodass der Anbieter die Daten speichern, aber den Inhalt nicht ansehen, scannen oder aushändigen kann. Bei Google Fotos, Dropbox oder OneDrive hält der Anbieter die Schlüssel und behält sich das Recht vor, Albeninhalte zur Inhaltsmoderation, Anzeigenbereitstellung oder zum KI-Training zu scannen. Internxt speichert nur Chiffretext.\n\nEine private Foto-Cloud hält jede Freigabe innerhalb dieser Grenze, egal ob es sich um ein Familienalbum handelt, das an die Großeltern gesendet wird, Urlaubsfotos, die mit Freunden geteilt werden, oder eine Kundengalerie, die an einen nicht-technischen Prüfer übergeben wird. Jedes Album bleibt mit AES-256 verschlüsselt, und der Verschlüsselungsschlüssel verlässt niemals Ihr Gerät. Die fünf Blöcke unten decken die Architektur ab: wie Passwörter funktionieren, wie Freigabelinks übertragen werden, wie geteilte Ordner eine 3 TB-Bibliothek verwalten, wo Dateien liegen und wie der Plan skaliert.",
     "cta": "Get Internxt",
     "cards": {
       "element1": {
@@ -153,8 +153,8 @@
       "element3": {
         "title": "Geteilte Ordner",
         "description": [
-          "Der beste Cloud-Speicher für Fotos verarbeitet eine 5 TB RAW-Bibliothek, eine einmalige Kundengalerie oder ein gemeinsames Familienalbum mit derselben Bedienoberfläche. Erstellen Sie einen geteilten Ordner, legen Sie den Bearbeitungs- oder Lesezugriff pro Person fest, und Beiträge landen an einem Ort. Dies eignet sich für einen Hochzeitsfotografen, der Dateien von einem zweiten Fotografen sammelt, eine Familie, die Urlaubsfotos zusammenlegt, oder einen Freelancer, der ein unbearbeitetes Shooting an einen Editor übergibt.",
-          "Für Fotografen, die mit RAW-Dateien arbeiten, bietet Internxt bis zu 5 TB in einem einzigen Plan an, und Lifetime-Optionen können für Bibliotheken darüber hinaus gestapelt werden. Jedes Foto im Ordner wird vor dem Hochladen auf Ihrem Gerät verschlüsselt, sodass Mitarbeiter genau das sehen, was Sie ihnen geben, und Internxt nur Chiffretext sieht. Die Schlüssel bleiben auf Ihrer Hardware. Personen, die Sie einladen, sehen die Fotos. Wir können es nicht."
+          "Der beste Cloud-Speicher für Fotos verarbeitet eine 3 TB RAW-Bibliothek, eine einmalige Kundengalerie oder ein gemeinsames Familienalbum mit derselben Bedienoberfläche. Erstellen Sie einen geteilten Ordner, legen Sie den Bearbeitungs- oder Lesezugriff pro Person fest, und Beiträge landen an einem Ort. Dies eignet sich für einen Hochzeitsfotografen, der Dateien von einem zweiten Fotografen sammelt, eine Familie, die Urlaubsfotos zusammenlegt, oder einen Freelancer, der ein unbearbeitetes Shooting an einen Editor übergibt.",
+          "Für Fotografen, die mit RAW-Dateien arbeiten, bietet Internxt bis zu 3 TB in einem einzigen Plan an, und Lifetime-Optionen können für Bibliotheken darüber hinaus gestapelt werden. Jedes Foto im Ordner wird vor dem Hochladen auf Ihrem Gerät verschlüsselt, sodass Mitarbeiter genau das sehen, was Sie ihnen geben, und Internxt nur Chiffretext sieht. Die Schlüssel bleiben auf Ihrer Hardware. Personen, die Sie einladen, sehen die Fotos. Wir können es nicht."
         ]
       },
       "element4": {
@@ -167,7 +167,7 @@
       "element5": {
         "title": "Cloud-Fotospeicher, der mit Ihnen wächst",
         "description": [
-          "Cloud-Speicher für Fotos, der mit Ihnen skaliert, bedeutet einen Plan, der mit der Bibliothek wächst, nicht gegen sie. Ein neues Handy mit einem 48 MP-Sensor, ein Jahr RAW-Shootings, ein Jahrzehnt Familienalben: Der Speicher, den Sie 2020 gekauft haben, ist selten der Speicher, den Sie 2030 benötigen. Die Pläne von Internxt reichen von 1 TB bis 5 TB bei monatlicher oder jährlicher Abrechnung, mit <a href=\"/de/lifetime\" class=\"text-primary underline\">Lifetime-Cloud-Speicher</a>-Optionen, die einmal bezahlt werden und über mehrere Pläne gestapelt werden können für Bibliotheken, die jede einzelne Stufe überschreiten.",
+          "Cloud-Speicher für Fotos, der mit Ihnen skaliert, bedeutet einen Plan, der mit der Bibliothek wächst, nicht gegen sie. Ein neues Handy mit einem 48 MP-Sensor, ein Jahr RAW-Shootings, ein Jahrzehnt Familienalben: Der Speicher, den Sie 2020 gekauft haben, ist selten der Speicher, den Sie 2030 benötigen. Die Pläne von Internxt reichen von 1 TB bis 3 TB bei monatlicher oder jährlicher Abrechnung, mit <a href=\"/de/lifetime\" class=\"text-primary underline\">Lifetime-Cloud-Speicher</a>-Optionen, die einmal bezahlt werden und über mehrere Pläne gestapelt werden können für Bibliotheken, die jede einzelne Stufe überschreiten.",
           "Lifetime ist für Fotografen und Langzeitarchivare strukturiert. Anstatt einer wiederkehrenden Gebühr, die mit der Inflation wächst, werden die Speicherkosten zum Zeitpunkt des Kaufs festgelegt. Jeder Plan beinhaltet dieselbe Verschlüsselung, dieselbe EU-Gerichtsbarkeit und dieselbe Zero-Knowledge-Architektur. Das einzige, was sich ändert, ist, wie viel in den Vertrauenskreis passt."
         ]
       }

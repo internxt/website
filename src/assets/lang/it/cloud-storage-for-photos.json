@@ -52,7 +52,7 @@
         "title": "Archiviazione nel cloud per foto RAW",
         "description": [
           "Per i fotografi che lavorano con immagini di grandi dimensioni e alta qualità, può essere difficile trovare uno spazio di archiviazione nel cloud per le foto RAW con piani di archiviazione adatti alle esigenze di questo tipo di immagine.",
-          "Le foto RAW non sono trattate e contengono più dati rispetto ai formati immagine standard, il che le rende ideali per la modifica, ma sono molto più grandi. Internxt offre piani fino a 5 TB di archiviazione nel cloud per le foto, per soddisfare le tue esigenze. Se hai bisogno di più spazio, puoi acquistare altri piani e aumentare la tua capacità di archiviazione."
+          "Le foto RAW non sono trattate e contengono più dati rispetto ai formati immagine standard, il che le rende ideali per la modifica, ma sono molto più grandi. Internxt offre piani fino a 3 TB di archiviazione nel cloud per le foto, per soddisfare le tue esigenze. Se hai bisogno di più spazio, puoi acquistare altri piani e aumentare la tua capacità di archiviazione."
         ]
       },
       {
@@ -107,7 +107,7 @@
       {
         "question": "Di quanto cloud storage ho bisogno per le foto?",
         "answer": [
-          "Una regola approssimativa: 1 TB memorizza circa 250.000 foto a 12 MP (JPEG di qualità smartphone con una media di circa 4 MB l'una), o circa 12.500 file RAW a 80 MB l'uno. Per un fotografo amatoriale, 1 TB dura dai cinque ai dieci anni di scatti normali. Per un fotografo professionista con flussi di lavoro RAW, 5 TB memorizzano circa 60.000 file RAW, sufficienti per diversi anni di lavoro professionale. Internxt offre piani da 1 TB a 5 TB; l'accumulo dei piani a vita gestisce le librerie che superano queste soglie."
+          "Una regola approssimativa: 1 TB memorizza circa 250.000 foto a 12 MP (JPEG di qualità smartphone con una media di circa 4 MB l'una), o circa 12.500 file RAW a 80 MB l'uno. Per un fotografo amatoriale, 1 TB dura dai cinque ai dieci anni di scatti normali. Per un fotografo professionista con flussi di lavoro RAW, 3 TB memorizzano circa 60.000 file RAW, sufficienti per diversi anni di lavoro professionale. Internxt offre piani da 1 TB a 3 TB; l'accumulo dei piani a vita gestisce le librerie che superano queste soglie."
         ]
       },
       {
@@ -133,7 +133,7 @@
   "FeatureSection": {
     "title": "Ottieni il cloud storage per foto più sicuro per conservare i tuoi album e i tuoi ricordi per sempre",
     "titleLine2": "",
-    "description": "Il cloud storage per le foto è uno spazio di archiviazione online in cui le immagini vengono crittografate sul dispositivo prima del caricamento, in modo che il provider possa archiviare i dati ma non possa visualizzare, scansionare o consegnare i contenuti. Con Google Foto, Dropbox o OneDrive, il provider detiene le chiavi e si riserva il diritto, in base ai termini di servizio, di scansionare i contenuti degli album per la moderazione, il targeting pubblicitario o l'addestramento dell'IA. Internxt detiene solo testo cifrato.\n\nUn cloud fotografico privato mantiene ogni condivisione all'interno di quel confine, che si tratti di un album di famiglia inviato ai nonni, di scatti di vacanze condivisi con gli amici o di una galleria di clienti consegnata a un revisore non tecnico. Ogni album rimane crittografato con AES-256 e la chiave di crittografia non lascia mai il dispositivo. I cinque blocchi sottostanti coprono l'architettura: come funzionano le password, come viaggiano i link di condivisione, come le cartelle condivise gestiscono una libreria da 5 TB, dove vivono i file e come si scala il piano.",
+    "description": "Il cloud storage per le foto è uno spazio di archiviazione online in cui le immagini vengono crittografate sul dispositivo prima del caricamento, in modo che il provider possa archiviare i dati ma non possa visualizzare, scansionare o consegnare i contenuti. Con Google Foto, Dropbox o OneDrive, il provider detiene le chiavi e si riserva il diritto, in base ai termini di servizio, di scansionare i contenuti degli album per la moderazione, il targeting pubblicitario o l'addestramento dell'IA. Internxt detiene solo testo cifrato.\n\nUn cloud fotografico privato mantiene ogni condivisione all'interno di quel confine, che si tratti di un album di famiglia inviato ai nonni, di scatti di vacanze condivisi con gli amici o di una galleria di clienti consegnata a un revisore non tecnico. Ogni album rimane crittografato con AES-256 e la chiave di crittografia non lascia mai il dispositivo. I cinque blocchi sottostanti coprono l'architettura: come funzionano le password, come viaggiano i link di condivisione, come le cartelle condivise gestiscono una libreria da 3 TB, dove vivono i file e come si scala il piano.",
     "cta": "Get Internxt",
     "cards": {
       "element1": {
@@ -153,8 +153,8 @@
       "element3": {
         "title": "Cartelle condivise",
         "description": [
-          "Il miglior cloud storage per le foto gestisce una libreria RAW da 5 TB, una galleria di clienti una tantum o un album di famiglia condiviso con la stessa superficie di controllo. Crea una cartella condivisa, imposta l'accesso in modifica o in sola lettura per persona e i contributi arriveranno in un unico posto. Questo funziona per un fotografo di matrimoni che raccoglie i risultati di un secondo fotografo, per una famiglia che mette insieme le foto delle vacanze o per un freelance che consegna un servizio non editato a un editor.",
-          "Per i fotografi che lavorano con file RAW, Internxt offre fino a 5 TB in un unico piano e le opzioni a vita si sommano per le librerie che superano tale soglia. Ogni foto nella cartella viene crittografata sul dispositivo prima del caricamento, così i collaboratori vedono esattamente ciò che date loro e Internxt vede solo il testo cifrato. Le chiavi rimangono sul tuo hardware. Le persone che inviti vedono le foto. Noi non possiamo."
+          "Il miglior cloud storage per le foto gestisce una libreria RAW da 3 TB, una galleria di clienti una tantum o un album di famiglia condiviso con la stessa superficie di controllo. Crea una cartella condivisa, imposta l'accesso in modifica o in sola lettura per persona e i contributi arriveranno in un unico posto. Questo funziona per un fotografo di matrimoni che raccoglie i risultati di un secondo fotografo, per una famiglia che mette insieme le foto delle vacanze o per un freelance che consegna un servizio non editato a un editor.",
+          "Per i fotografi che lavorano con file RAW, Internxt offre fino a 3 TB in un unico piano e le opzioni a vita si sommano per le librerie che superano tale soglia. Ogni foto nella cartella viene crittografata sul dispositivo prima del caricamento, così i collaboratori vedono esattamente ciò che date loro e Internxt vede solo il testo cifrato. Le chiavi rimangono sul tuo hardware. Le persone che inviti vedono le foto. Noi non possiamo."
         ]
       },
       "element4": {
@@ -167,7 +167,7 @@
       "element5": {
         "title": "Cloud storage per foto che cresce con te",
         "description": [
-          "Il cloud storage per le foto che scala con te significa un piano che cresce con la libreria, non contro di essa. Un nuovo telefono con un sensore da 48 MP, un anno di scatti RAW, un decennio di album di famiglia: lo spazio di archiviazione acquistato nel 2020 è raramente quello necessario nel 2030. I piani di Internxt vanno da 1 TB a 5 TB con fatturazione mensile o annuale, con opzioni di <a href=\"/it/lifetime\" class=\"text-primary underline\">cloud storage a vita</a> che si pagano una volta sola e si sommano su più piani per le librerie che superano ogni singolo livello.",
+          "Il cloud storage per le foto che scala con te significa un piano che cresce con la libreria, non contro di essa. Un nuovo telefono con un sensore da 48 MP, un anno di scatti RAW, un decennio di album di famiglia: lo spazio di archiviazione acquistato nel 2020 è raramente quello necessario nel 2030. I piani di Internxt vanno da 1 TB a 3 TB con fatturazione mensile o annuale, con opzioni di <a href=\"/it/lifetime\" class=\"text-primary underline\">cloud storage a vita</a> che si pagano una volta sola e si sommano su più piani per le librerie che superano ogni singolo livello.",
           "Il piano a vita è strutturato per i fotografi e gli archivisti a lungo termine. Invece di un canone ricorrente che cresce con l'inflazione, il costo dell'archiviazione è fisso al momento dell'acquisto. Ogni piano include la stessa crittografia, la stessa giurisdizione UE e la stessa architettura zero-knowledge. L'unica cosa che cambia è quanto spazio entra nel cerchio della fiducia."
         ]
       }

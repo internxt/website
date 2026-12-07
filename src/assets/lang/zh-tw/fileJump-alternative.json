@@ -24,7 +24,7 @@
         "開源",
         "AES-256 和 Kyber-512",
         "是",
-        "具競爭力，無隱藏費用，高達 5TB",
+        "具競爭力，無隱藏費用，高達 3TB",
         "雲端硬碟 (Drive), VPN, 防毒軟體 (Antivirus), 清理工具 (Cleaner), 會議 (Meet), 郵件 (Mail) 等",
         "定期安全審計",
         "是",
@@ -90,7 +90,7 @@
           },
           {
             "title": "終身計劃",
-            "description": "透過一次性付款獲得高達 5TB 的計劃，避免重複訂閱。享有 {{percentage}}% 折扣，永久使用我們的服務。"
+            "description": "透過一次性付款獲得高達 3TB 的計劃，避免重複訂閱。享有 {{percentage}}% 折扣，永久使用我們的服務。"
           }
         ]
       },
@@ -161,7 +161,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "FaqSection": {
@@ -190,7 +190,7 @@
       {
         "question": "FileJump 比 Internxt 更貴嗎？",
         "answer": [
-          "FileJump 2TB 雲端儲存的年費為 99.99 歐元。使用 Internxt，您可以在第一年以 56.62 歐元的價格獲得 5TB 後量子加密儲存空間，外加 VPN、Antivirus、會議、郵件等。您還可以選擇 Internxt 終身方案，以永久獲得完全隱私，從而避免訂閱費用。",
+          "FileJump 2TB 雲端儲存的年費為 99.99 歐元。使用 Internxt，您可以在第一年以 56.62 歐元的價格獲得 3TB 後量子加密儲存空間，外加 VPN、Antivirus、會議、郵件等。您還可以選擇 Internxt 終身方案，以永久獲得完全隱私，從而避免訂閱費用。",
           "憑藉您的 {{percentage}}% 獨家折扣，Internxt 提供了雲端儲存空間和一系列廣泛的功能，這些功能是包括 FileJump 在內的任何其他雲端提供商所不具備的。"
         ]
       },

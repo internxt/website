@@ -29,7 +29,7 @@
         "title": "Compatibilidad con archivos 4K y 8K",
         "description": [
           "Para almacenar videos en la nube, es importante encontrar un servicio de almacenamiento en la nube que admita la subida de archivos de vídeo grandes, especialmente para archivos 4K y 8K. Con Internxt Drive, puedes subir archivos de vídeo grandes a la nube para compartirlos de forma segura o crear copias de seguridad.",
-          "Ofrecemos hasta 5 TB de almacenamiento en la nube para archivos de vídeo grandes, suficiente para unas 444 horas de vídeo 4K o 139 horas de vídeo 8K. Puedes ampliar tu plan en cualquier momento para que nunca te quedes sin almacenamiento."
+          "Ofrecemos hasta 3 TB de almacenamiento en la nube para archivos de vídeo grandes, suficiente para unas 267 horas de vídeo 4K o 84 horas de vídeo 8K. Puedes ampliar tu plan en cualquier momento para que nunca te quedes sin almacenamiento."
         ]
       },
       "feature2": {
@@ -146,7 +146,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "FaqSection": {
@@ -173,7 +173,7 @@
         "question": "¿Puedo subir archivos de vídeo grandes a Internxt Drive?",
         "answer": [
           "Sí, puedes cargar hasta 40 GB de archivos de vídeo con Internxt Drive a través de la aplicación web.",
-          "Internxt Drive también ofrece planes de hasta 5 TB, suficiente para cargar y enviar vídeos de gran tamaño a través de la nube.",
+          "Internxt Drive también ofrece planes de hasta 3 TB, suficiente para cargar y enviar vídeos de gran tamaño a través de la nube.",
           "Si necesitas más almacenamiento, puedes comprar uno de nuestros planes de por vida y acumular tu almacenamiento para evitar quedarte sin almacenamiento."
         ]
       },

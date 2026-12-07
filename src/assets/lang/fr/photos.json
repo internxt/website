@@ -133,7 +133,7 @@
     "planStorage": {
       "essential": "1 To",
       "premium": "2 To",
-      "ultimate": "5 To"
+      "ultimate": "3 To"
     }
   },
   "SemanticAccordion": {
@@ -148,7 +148,7 @@
       {
         "question": "Quel forfait inclut Internxt Photos ?",
         "answer": [
-          "Internxt Photos est inclus dans tous les forfaits Ultimate annuels et à vie. Cela vous donne également accès à 5 To de stockage cloud et à l'ensemble de notre suite de confidentialité."
+          "Internxt Photos est inclus dans tous les forfaits Ultimate annuels et à vie. Cela vous donne également accès à 3 To de stockage cloud et à l'ensemble de notre suite de confidentialité."
         ]
       },
       {

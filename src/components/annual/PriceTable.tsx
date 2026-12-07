@@ -42,7 +42,7 @@ export default function PriceTable({ lang }: Readonly<{ lang: string }>) {
                       storage={product.storage}
                       price={product.price}
                       billingFrequency={Interval.Month}
-                      popular={product.storage === '5TB'}
+                      popular={product.storage === '3TB'}
                       cta={['checkout', product.priceId]}
                       lang={lang}
                       currency={currency}

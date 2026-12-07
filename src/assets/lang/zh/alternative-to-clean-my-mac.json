@@ -24,7 +24,7 @@
         "开源",
         "端到端加密",
         "极简数据采集",
-        "免费，高达 5TB 的终身存储空间",
+        "免费，高达 3TB 的终身存储空间",
         "Internxt AI、Drive、VPN、Antivirus、Cleaner、Meet、Mail 和 Send",
         "定期安全审计",
         "智能清理，不丢失关键数据",
@@ -161,7 +161,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "FaqSection": {

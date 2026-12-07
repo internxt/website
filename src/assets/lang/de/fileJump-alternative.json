@@ -24,7 +24,7 @@
         "Quelloffen",
         "AES-256 und Kyber-512",
         "Ja",
-        "Wettbewerbsfähig, keine versteckten Kosten, bis zu 5TB",
+        "Wettbewerbsfähig, keine versteckten Kosten, bis zu 3TB",
         "Drive, VPN, Antivirus, Cleaner, Meet, Mail und mehr",
         "Regelmäßige Sicherheitsaudits",
         "Ja",
@@ -95,7 +95,7 @@
           },
           {
             "title": "Lebenslange Pläne",
-            "description": "Vermeiden Sie wiederholte Abonnements mit einer einmaligen Zahlung für Pläne bis zu 5TB. Erhalten Sie dauerhaften Zugriff auf unsere Dienste mit einem {{percentage}}% Rabatt."
+            "description": "Vermeiden Sie wiederholte Abonnements mit einer einmaligen Zahlung für Pläne bis zu 3TB. Erhalten Sie dauerhaften Zugriff auf unsere Dienste mit einem {{percentage}}% Rabatt."
           }
         ]
       },
@@ -166,7 +166,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "FaqSection": {
@@ -195,7 +195,7 @@
       {
         "question": "Ist FileJump teurer als Internxt?",
         "answer": [
-          "FileJump kostet 99,99€ jährlich für 2TB Cloud-Speicher. Mit Internxt erhalten Sie 5TB Post-Quanten-verschlüsselten Speicher plus VPN, Antivirus, Meet, Mail und mehr für 56,62€ im ersten Jahr. Sie können auch Abonnementkosten vermeiden, indem Sie einen lebenslangen Internxt-Plan wählen, um dauerhaft vollständige Privatsphäre zu erhalten.",
+          "FileJump kostet 99,99€ jährlich für 2TB Cloud-Speicher. Mit Internxt erhalten Sie 3TB Post-Quanten-verschlüsselten Speicher plus VPN, Antivirus, Meet, Mail und mehr für 56,62€ im ersten Jahr. Sie können auch Abonnementkosten vermeiden, indem Sie einen lebenslangen Internxt-Plan wählen, um dauerhaft vollständige Privatsphäre zu erhalten.",
           "Mit Ihrem exklusiven {{percentage}}% Rabatt bietet Internxt Cloud-Speicher und eine umfangreiche Palette von Funktionen, die bei keinem anderen Cloud-Anbieter, einschließlich FileJump, verfügbar sind."
         ]
       },

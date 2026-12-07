@@ -163,7 +163,7 @@ export const ALLOWED_PATHS = Object.keys(CAMPAIGN_BY_PATH);
 
 export const HERO_IMAGE = '/images/black-friday/bf-cloud-storage.webp';
 
-export const POPULAR_PLAN_SIZE = '5TB';
+export const POPULAR_PLAN_SIZE = '3TB';
 
 interface AffiliatesCampaignOfferConfig {
   selectedPathname: string | null;

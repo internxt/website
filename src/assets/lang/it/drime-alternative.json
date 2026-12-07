@@ -24,7 +24,7 @@
         "Open-source",
         "AES-256 e Kyber-512",
         "Sì",
-        "Competitivo, senza costi nascosti, fino a 5 TB",
+        "Competitivo, senza costi nascosti, fino a 3 TB",
         "Drive, VPN, Antivirus, Cleaner, Meet, Mail e altro",
         "Audit di sicurezza regolari",
         "Sì",
@@ -95,7 +95,7 @@
           },
           {
             "title": "Piani a vita",
-            "description": "Evita abbonamenti ripetuti con un pagamento una tantum per piani fino a 5 TB. Accedi ai nostri servizi per sempre con il {{percentage}}% di sconto."
+            "description": "Evita abbonamenti ripetuti con un pagamento una tantum per piani fino a 3 TB. Accedi ai nostri servizi per sempre con il {{percentage}}% di sconto."
           }
         ]
       },
@@ -166,7 +166,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "FaqSection": {
@@ -195,7 +195,7 @@
       {
         "question": "È Drime più caro di Internxt?",
         "answer": [
-          "Drime costa 105€ all'anno per 1TB di archiviazione cloud. Con Internxt, puoi ottenere 5TB di archiviazione crittografata post-quantistica, più VPN, Antivirus, Meet, Mail e altro per 36€ durante il primo anno. Con il tuo sconto esclusivo del {{percentage}}%, Internxt offre archiviazione cloud e una vasta gamma di funzionalità non disponibili con nessun altro provider cloud, incluso Drime."
+          "Drime costa 105€ all'anno per 1TB di archiviazione cloud. Con Internxt, puoi ottenere 3TB di archiviazione crittografata post-quantistica, più VPN, Antivirus, Meet, Mail e altro per 36€ durante il primo anno. Con il tuo sconto esclusivo del {{percentage}}%, Internxt offre archiviazione cloud e una vasta gamma di funzionalità non disponibili con nessun altro provider cloud, incluso Drime."
         ]
       },
       {

@@ -70,7 +70,7 @@
       "descriptions": [
         "Internxt ist die erste Cloud, die Post-Quanten-Verschlüsselung (Kyber-512) implementiert und Ihre Daten zukunftssicher gegen Angriffe von Quantencomputern macht.",
         "Internxt geht über reinen Speicher hinaus und bietet ein gesamtes Ökosystem (VPN, Antivirus, Meet), um Ihr Gerät und Ihre Online-Identität in einem einzigen sicheren Abo zu schützen.",
-        "Im Gegensatz zu Filen, das die meisten Pro-Lifetime-Pläne eingestellt hat, bietet Internxt weiterhin erschwinglichen lebenslangen Zugang bis zu 5 TB mit einer 30-Tage-Geld-zurück-Garantie."
+        "Im Gegensatz zu Filen, das die meisten Pro-Lifetime-Pläne eingestellt hat, bietet Internxt weiterhin erschwinglichen lebenslangen Zugang bis zu 3 TB mit einer 30-Tage-Geld-zurück-Garantie."
       ]
     }
   },
@@ -95,7 +95,7 @@
           },
           {
             "title": "Flexible lebenslange Pläne",
-            "description": "Einmalzahlung für lebenslangen Zugriff bis zu 5 TB. Pläne sind kombinierbar, um den Speicher jederzeit mit {{percentage}}% Rabatt zu erweitern."
+            "description": "Einmalzahlung für lebenslangen Zugriff bis zu 3 TB. Pläne sind kombinierbar, um den Speicher jederzeit mit {{percentage}}% Rabatt zu erweitern."
           }
         ]
       },
@@ -165,7 +165,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "FaqSection": {

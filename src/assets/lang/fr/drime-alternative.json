@@ -24,7 +24,7 @@
         "Open source",
         "AES-256 et Kyber-512",
         "Oui",
-        "Compétitif, pas de coûts cachés, jusqu'à 5 To",
+        "Compétitif, pas de coûts cachés, jusqu'à 3 To",
         "Drive, VPN, Antivirus, Cleaner, Meet, Mail et plus",
         "Audits de sécurité réguliers",
         "Oui",
@@ -95,7 +95,7 @@
           },
           {
             "title": "Plans à vie",
-            "description": "Évitez les abonnements répétés avec un paiement unique pour des plans allant jusqu'à 5 To. Accédez à nos services pour toujours avec {{percentage}} % de réduction."
+            "description": "Évitez les abonnements répétés avec un paiement unique pour des plans allant jusqu'à 3 To. Accédez à nos services pour toujours avec {{percentage}} % de réduction."
           }
         ]
       },
@@ -166,7 +166,7 @@
     "planStorage": {
       "essential": "1 To",
       "premium": "2 To",
-      "ultimate": "5 To"
+      "ultimate": "3 To"
     }
   },
   "FaqSection": {
@@ -195,7 +195,7 @@
       {
         "question": "Drime est-il plus cher qu'Internxt ?",
         "answer": [
-          "Drime coûte 105 € par an pour 1 To de stockage cloud. Avec Internxt, vous pouvez obtenir 5 To de stockage crypté post-quantique, plus VPN, Antivirus, Meet, Mail et plus pour 36 € la première année. Avec votre réduction exclusive de {{percentage}} %, Internxt offre un stockage cloud et une vaste gamme de fonctionnalités non disponibles chez d'autres fournisseurs de cloud, y compris Drime."
+          "Drime coûte 105 € par an pour 1 To de stockage cloud. Avec Internxt, vous pouvez obtenir 3 To de stockage crypté post-quantique, plus VPN, Antivirus, Meet, Mail et plus pour 36 € la première année. Avec votre réduction exclusive de {{percentage}} %, Internxt offre un stockage cloud et une vaste gamme de fonctionnalités non disponibles chez d'autres fournisseurs de cloud, y compris Drime."
         ]
       },
       {

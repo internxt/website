@@ -5,7 +5,7 @@ import { PriceCard } from '@/components/shared/pricing/PriceCard';
 import { Interval, ProductsDataProps } from '@/services/stripe.service';
 
 const PREMIUM_STORAGE = '2TB';
-const ULTIMATE_STORAGE = '5TB';
+const ULTIMATE_STORAGE = '3TB';
 
 export interface PriceTableText {
   planTitles: {
