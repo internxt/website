@@ -24,7 +24,7 @@
         "Open-source",
         "AES-256 and Kyber-512",
         "Yes",
-        "Competitive, no hidden costs, up to 5TB",
+        "Competitive, no hidden costs, up to 3TB",
         "Drive, VPN, Antivirus, Cleaner, Meet, Mail, and more",
         "Regular security audits",
         "Yes",
@@ -90,7 +90,7 @@
           },
           {
             "title": "Lifetime plans",
-            "description": "Avoid repeated subscriptions with a one-time payment for plans up to 5TB. Access our services forever for {{percentage}}% off."
+            "description": "Avoid repeated subscriptions with a one-time payment for plans up to 3TB. Access our services forever for {{percentage}}% off."
           }
         ]
       },
@@ -161,7 +161,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "FaqSection": {
@@ -190,7 +190,7 @@
       {
         "question": "Is FileJump more expensive than Internxt?",
         "answer": [
-          "FileJump costs €99.99 annually for 2TB of cloud storage. With Internxt, you can get 5TB of post-quantum encrypted storage, plus VPN, Antivirus, Meet, Mail, and more for €56.62 for the first year. You can also avoid subscription costs by choosing a lifetime Internxt plan to get full privacy forever.",
+          "FileJump costs €99.99 annually for 2TB of cloud storage. With Internxt, you can get 3TB of post-quantum encrypted storage, plus VPN, Antivirus, Meet, Mail, and more for €56.62 for the first year. You can also avoid subscription costs by choosing a lifetime Internxt plan to get full privacy forever.",
           "With your exclusive {{percentage}}% discount, Internxt offers cloud storage and an extensive range of features not available with any other cloud provider, including FileJump."
         ]
       },

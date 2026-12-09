@@ -32,7 +32,7 @@ export async function getServerSideProps(ctx: GetServerSidePropsContext) {
       metatagsId: 'black-friday',
       couponCode: PromoCodeName.blackmonth87,
       couponCodeForLifetime: PromoCodeName.blackmonth87,
-      popularPlanSize: '5TB',
+      popularPlanSize: '3TB',
       moreDealsUrls: {
         card1: 'bf-cloud-storage-deals',
         card2: 'bf-personal-cloud-storage-deals',

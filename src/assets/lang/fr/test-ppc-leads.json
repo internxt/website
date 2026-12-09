@@ -79,10 +79,10 @@
     "premiumCard": {
       "label": "Premium",
       "badge": "Remise exclusive",
-      "storage": "1-5 To",
+      "storage": "1-3 To",
       "price": "à partir de {{currency}}{{minimumPrice}}/mois",
       "features": [
-        "1 To, 2 To ou 5 To de stockage",
+        "1 To, 2 To ou 3 To de stockage",
         "Suite de confidentialité complète : VPN, Antivirus, Cleaner et plus",
         "Support client premium",
         "Garantie satisfait ou remboursé 30 jours"
@@ -119,7 +119,7 @@
       {
         "question": "Et si j'ai besoin de plus de 1 Go ?",
         "answer": [
-          "Vous pouvez passer à une offre payante quand vous le souhaitez en conservant le même compte, les mêmes fichiers et le même chiffrement. Les offres Premium d'Internxt vont de 1 To à 5 To et incluent la suite de confidentialité complète avec VPN, Antivirus, Cleaner et plus encore."
+          "Vous pouvez passer à une offre payante quand vous le souhaitez en conservant le même compte, les mêmes fichiers et le même chiffrement. Les offres Premium d'Internxt vont de 1 To à 3 To et incluent la suite de confidentialité complète avec VPN, Antivirus, Cleaner et plus encore."
         ]
       },
       {

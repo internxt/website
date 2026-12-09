@@ -43,7 +43,7 @@
     "cta": "接受邀請"
   },
   "ctaSection2": {
-    "title": "在 Internxt 的年度方案中：我應該選擇哪一個？1TB、2TB，還是 5TB？",
+    "title": "在 Internxt 的年度方案中：我應該選擇哪一個？1TB、2TB，還是 3TB？",
     "description": "領取您的獨家{{discount}}%折扣，享用Internxt隱私套件一整年",
     "descriptionWithoutDisocunt": "使用Internxt體驗完整的數位隱私",
     "cta": "選擇方案"
@@ -89,7 +89,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "FeaturesSection": {

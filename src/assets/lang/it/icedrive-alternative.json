@@ -24,7 +24,7 @@
         "Open-source",
         "AES-256 e Kyber-512",
         "Sì",
-        "Competitivo, include la suite completa di prodotti, fino a 5TB",
+        "Competitivo, include la suite completa di prodotti, fino a 3TB",
         "Drive, VPN, Antivirus, Cleaner, Meet, Mail e altro",
         "Audit di sicurezza regolari",
         "Sì",
@@ -95,7 +95,7 @@
           },
           {
             "title": "Piani a vita",
-            "description": "Piani a vita fino a 5TB, incluso l'accesso a VPN, Meet, Cleaner e altro. Accedi a questi servizi per sempre con uno sconto del {{discount}}%."
+            "description": "Piani a vita fino a 3TB, incluso l'accesso a VPN, Meet, Cleaner e altro. Accedi a questi servizi per sempre con uno sconto del {{discount}}%."
           }
         ]
       },
@@ -165,7 +165,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "FaqSection": {

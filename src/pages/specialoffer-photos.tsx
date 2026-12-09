@@ -120,7 +120,7 @@ function SpecialOffer({
         products={products}
         loadingCards={loadingCards}
         onCheckoutButtonClicked={onCheckoutButtonClicked}
-        popularPlanBySize="5TB"
+        popularPlanBySize="3TB"
         startFromStorage='Ultimate'
         sectionDetails="bg-white lg:py-20"
         hideFreeCard

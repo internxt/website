@@ -106,7 +106,7 @@ function CombinedSpecialOffer({
   });
 
 
-  const ultimatePlan = products?.individuals?.[Interval.Year]?.find((plan: any) => plan.storage === '5TB');
+  const ultimatePlan = products?.individuals?.[Interval.Year]?.find((plan: any) => plan.storage === '3TB');
 
   usePathRedirect(selectedPathname);
 
@@ -224,7 +224,7 @@ function CombinedSpecialOffer({
           products={products}
           loadingCards={false}
           onCheckoutButtonClicked={onCheckoutButtonClicked}
-          popularPlanBySize="5TB"
+          popularPlanBySize="3TB"
           sectionDetails={`${themeClasses.sectionBg} lg:py-20`}
           hideFreeCard
           darkMode={isDarkMode}

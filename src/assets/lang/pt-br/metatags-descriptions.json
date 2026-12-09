@@ -87,7 +87,7 @@
   {
     "id": "lifetime",
     "title": "Planos Vitalícios da Internxt – Armazenamento na Nuvem Seguro para a Vida!",
-    "description": "Oferta Vitalícia da Internxt: Pague uma vez e obtenha 2TB, 5TB ou 10TB de armazenamento na nuvem seguro para sempre. Inscreva-se ou atualize para um plano vitalício da Internxt para privacidade vitalícia! Apenas por tempo limitado."
+    "description": "Oferta Vitalícia da Internxt: Pague uma vez e obtenha 1TB, 2TB ou 3TB de armazenamento na nuvem seguro para sempre. Inscreva-se ou atualize para um plano vitalício da Internxt para privacidade vitalícia! Apenas por tempo limitado."
   },
   {
     "id": "partner-discount",
@@ -97,7 +97,7 @@
   {
     "id": "special-offer",
     "title": "Internxt — Oferta Especial",
-    "description": "Adquira os planos anuais e vitalícios da Internxt com 80% de desconto exclusivo. Aproveite privacidade e segurança com até 10 TB de armazenamento."
+    "description": "Adquira os planos anuais e vitalícios da Internxt com 80% de desconto exclusivo. Aproveite privacidade e segurança com até 3 TB de armazenamento."
   },
   {
     "id": "affiliates",
@@ -111,8 +111,8 @@
   },
   {
     "id": "oneplan",
-    "title": "Internxt — Plano de Armazenamento na Nuvem Vitalício de 5TB",
-    "description": "Obtenha um Plano Vitalício de 5TB da Internxt para manter seus arquivos privados e nunca mais se preocupar com espaço novamente."
+    "title": "Internxt — Plano de Armazenamento na Nuvem Vitalício de 3TB",
+    "description": "Obtenha um Plano Vitalício de 3TB da Internxt para manter seus arquivos privados e nunca mais se preocupar com espaço novamente."
   },
   {
     "id": "techradar-discount",
@@ -498,11 +498,6 @@
     "id": "green-cloud-computing",
     "title": "Armazenamento em nuvem verde e sustentável",
     "description": "Os data centers ecológicos da Internxt promovem nosso compromisso com a sustentabilidade e a computação em nuvem ecológica, apoiando um ambiente mais verde e sustentável."
-  },
-  {
-    "id": "internxt-brave",
-    "title": "Internxt x Brave – Oferta especial para usuários do navegador Brave Private Browser",
-    "description": "A Internxt fez parceria com o Brave Private Browser para oferecer armazenamento na nuvem seguro, privado e criptografado."
   },
   {
     "id": "internxt-antivirus",

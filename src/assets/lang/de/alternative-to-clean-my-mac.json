@@ -24,7 +24,7 @@
         "Open-Source",
         "Ende-zu-Ende-Verschlüsselung",
         "Minimale Datenerfassung",
-        "Kostenlos, lebenslanger Speicher bis zu 5TB",
+        "Kostenlos, lebenslanger Speicher bis zu 3TB",
         "Internxt AI, Drive, VPN, Antivirus, Cleaner, Meet, Mail und Send",
         "Regelmäßige Sicherheitsaudits",
         "Sichere, intelligente Reinigung ohne Datenverlust",
@@ -166,7 +166,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "FaqSection": {

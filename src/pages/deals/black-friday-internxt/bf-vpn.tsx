@@ -15,7 +15,7 @@ export async function getStaticProps(ctx: GetStaticPropsContext) {
       metatagsId: 'black-friday-vpn',
       couponCode: PromoCodeName.seolp,
       couponCodeForLifetime: PromoCodeName.seolp,
-      popularPlanSize: '5TB',
+      popularPlanSize: '3TB',
 
       moreDealsUrls: {
         card1: '/deals/black-friday-internxt',
