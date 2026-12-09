@@ -1,7 +1,9 @@
+import { useEffect } from 'react';
 /* eslint-disable @typescript-eslint/no-non-null-assertion */
 import Layout from '@/components/layout/Layout';
 import Footer from '@/components/layout/footers/Footer';
 import usePricing from '@/hooks/usePricing';
+import { currencyService } from '@/services/currency.service';
 import Navbar from '@/components/layout/navbars/Navbar';
 import { FooterText, MetatagsDescription, NavigationBarText } from '@/assets/types/layout/types';
 import HeroSection from '@/components/partnersTemplate/HeroSection';
@@ -84,7 +86,12 @@ function CombinedSpecialOffer({
     isPriorityHero,
     requireAnnualDiscount,
     redirectToUrgentCheckout,
+    countryFallback,
   } = useOfferConfig(pathname);
+
+  useEffect(() => {
+    if (countryFallback) void currencyService.getCountry(true);
+  }, [countryFallback]);
 
   const {
     products,
