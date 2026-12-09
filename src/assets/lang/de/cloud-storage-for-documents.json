@@ -20,9 +20,9 @@
         ]
       },
       "feature2": {
-        "title": "Bis zu 5 TB Speicherplatz",
+        "title": "Bis zu 3 TB Speicherplatz",
         "description": [
-          "Machen Sie sich nie wieder Sorgen über Speicherlimits. Genießen Sie bis zu 5 TB für all Ihre Verträge, Tabellenkalkulationen, Präsentationen und mehr. Aktualisieren Sie Ihren Tarif ganz einfach, wann immer Sie mehr Platz benötigen."
+          "Machen Sie sich nie wieder Sorgen über Speicherlimits. Genießen Sie bis zu 3 TB für all Ihre Verträge, Tabellenkalkulationen, Präsentationen und mehr. Aktualisieren Sie Ihren Tarif ganz einfach, wann immer Sie mehr Platz benötigen."
         ]
       },
       "feature3": {
@@ -151,7 +151,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "SemanticAccordion": {

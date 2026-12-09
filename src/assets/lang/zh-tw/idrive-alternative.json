@@ -24,7 +24,7 @@
         "開源 (Open-source)",
         "AES-256 和 Kyber-512",
         "是",
-        "極具競爭力，無隱藏費用，最高 5TB",
+        "極具競爭力，無隱藏費用，最高 3TB",
         "雲碟、VPN、防毒、清理器、會議、郵件等",
         "是",
         "是",
@@ -35,7 +35,7 @@
         "閉源",
         "AES-256",
         "否",
-        "年度方案較貴且儲存空間較小，最高 5TB",
+        "年度方案較貴，最高 5TB",
         "雲端儲存，側重於備份",
         "未發佈安全審計報告",
         "是",
@@ -90,7 +90,7 @@
           },
           {
             "title": "終身方案",
-            "description": "提供多種最高 5TB 的終身方案，包括 VPN、會議、清理器等存取權限。以 {{discount}}% 的折扣永久享受這些服務。"
+            "description": "提供多種最高 3TB 的終身方案，包括 VPN、會議、清理器等存取權限。以 {{discount}}% 的折扣永久享受這些服務。"
           }
         ]
       },
@@ -160,7 +160,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "FaqSection": {
@@ -189,7 +189,7 @@
       {
         "question": "IDrive 比 Internxt 更貴吗？",
         "answer": [
-          "IDrive 5TB 的年度費用高達 69.95 歐元。而 Internxt 首年可以 {{percentage}}% 的折扣獲得 5TB 後量子加密儲存及全套隱私工具。",
+          "IDrive 5TB 的年度費用高達 69.95 歐元。而 Internxt 首年可以 {{percentage}}% 的折扣獲得 3TB 後量子加密儲存及全套隱私工具。",
           "您還可以選擇 Internxt 的終身方案來避免後續訂閱費用，這是 IDrive 所不提供的選項。"
         ]
       },

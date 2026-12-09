@@ -29,7 +29,7 @@ export function getStaticProps(ctx: GetStaticPropsContext) {
         metatagsId: 'black-friday',
         couponCode: PromoCodeName.META85BF90,
         couponCodeForLifetime: PromoCodeName.META85BF90,
-        popularPlanSize: '5TB',
+        popularPlanSize: '3TB',
       },
     },
   };

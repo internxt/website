@@ -70,7 +70,7 @@
       "descriptions": [
         "A Internxt é a primeira nuvem a implementar a criptografia pós-quântica (Kyber-512), preparando seus dados para o futuro contra ataques de computadores quânticos que vão quebrar o padrão AES-256.",
         "A Internxt vai além do armazenamento, oferecendo um ecossistema completo (VPN, Antivirus, Meet) para proteger seu dispositivo e sua identidade online em uma única assinatura segura.",
-        "Diferentemente do Filen, que descontinuou a maioria dos planos Pro Lifetime, a Internxt continua oferecendo acesso vitalício acessível de até 5TB com garantia de reembolso de 30 dias."
+        "Diferentemente do Filen, que descontinuou a maioria dos planos Pro Lifetime, a Internxt continua oferecendo acesso vitalício acessível de até 3TB com garantia de reembolso de 30 dias."
       ]
     }
   },
@@ -95,7 +95,7 @@
           },
           {
             "title": "Planos vitalícios flexíveis",
-            "description": "Pagamento único para acesso vitalício de até 5TB. Planos acumuláveis para ampliar o armazenamento conforme necessário, com {{percentage}}% de desconto."
+            "description": "Pagamento único para acesso vitalício de até 3TB. Planos acumuláveis para ampliar o armazenamento conforme necessário, com {{percentage}}% de desconto."
           }
         ]
       },
@@ -165,7 +165,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "FaqSection": {

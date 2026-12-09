@@ -121,7 +121,7 @@ const BlackFridayCampaignTemplate = ({
         products={products}
         loadingCards={loadingCards}
         onCheckoutButtonClicked={onCheckoutButtonClicked}
-        popularPlanBySize={config.popularPlanSize ?? '5TB'}
+        popularPlanBySize={config.popularPlanSize ?? '3TB'}
         sectionDetails="bg-[#1C1C1C] lg:py-20"
         darkMode
         hideFreeCard

@@ -24,7 +24,7 @@
         "Open-source",
         "Chiffré sur votre appareil",
         "Oui",
-        "Compétitif, sans frais cachés, jusqu'à 5 To",
+        "Compétitif, sans frais cachés, jusqu'à 3 To",
         "Drive, VPN, Antivirus, Cleaner, Meet, Mail et plus",
         "Audits de sécurité réguliers",
         "Oui",
@@ -95,7 +95,7 @@
           },
           {
             "title": "Plans à vie",
-            "description": "Évitez les abonnements avec un paiement unique pour des plans jusqu'à 5 To. Accès permanent avec {{percentage}} % de réduction."
+            "description": "Évitez les abonnements avec un paiement unique pour des plans jusqu'à 3 To. Accès permanent avec {{percentage}} % de réduction."
           }
         ]
       },
@@ -165,7 +165,7 @@
     "planStorage": {
       "essential": "1 To",
       "premium": "2 To",
-      "ultimate": "5 To"
+      "ultimate": "3 To"
     }
   },
   "FaqSection": {

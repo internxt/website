@@ -138,7 +138,7 @@ const CloudStorageForVideos = ({
                 products={products}
                 loadingCards={loadingCards}
                 onCheckoutButtonClicked={onCheckoutButtonClicked}
-                popularPlanBySize="5TB"
+                popularPlanBySize="3TB"
                 sectionDetails="lg:py-20"
                 backgroundGradientColor='linear-gradient(180deg, #F4F8FF 0%, #FFFFFF 100%)'
                 hideFreeCard

@@ -24,7 +24,7 @@
         "开源",
         "AES-256 和 Kyber-512",
         "是",
-        "具竞争力，无隐藏费用，最高 5TB",
+        "具竞争力，无隐藏费用，最高 3TB",
         "Drive, VPN, Antivirus, Cleaner, Meet, Mail 等",
         "定期安全审计",
         "是",
@@ -90,7 +90,7 @@
           },
           {
             "title": "终身计划",
-            "description": "通过一次性付款获得高达 5TB 的计划，避免重复订阅。享受 {{percentage}}% 折扣，永久使用我们的服务。"
+            "description": "通过一次性付款获得高达 3TB 的计划，避免重复订阅。享受 {{percentage}}% 折扣，永久使用我们的服务。"
           }
         ]
       },
@@ -161,7 +161,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "FaqSection": {
@@ -190,7 +190,7 @@
       {
         "question": "FileJump 比 Internxt 更贵吗？",
         "answer": [
-          "FileJump 2TB 云存储的年费为 99.99 欧元。使用 Internxt，您可以在第一年以 56.62 欧元的价格获得 5TB 后量子加密存储，外加 VPN、Antivirus、会议、邮件等。您还可以选择 Internxt 终身计划，以永久获得完全隐私，从而避免订阅费用。",
+          "FileJump 2TB 云存储的年费为 99.99 欧元。使用 Internxt，您可以在第一年以 56.62 欧元的价格获得 3TB 后量子加密存储，外加 VPN、Antivirus、会议、邮件等。您还可以选择 Internxt 终身计划，以永久获得完全隐私，从而避免订阅费用。",
           "凭借您的 {{percentage}}% 独家折扣，Internxt 提供了云存储和一系列广泛的功能，这些功能是包括 FileJump 在内的任何其他云提供商所不具备的。"
         ]
       },

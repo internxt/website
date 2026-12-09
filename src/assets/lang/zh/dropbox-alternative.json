@@ -118,7 +118,7 @@
           },
           {
             "title": "基于订阅",
-            "description": "5TB计划贵14%，只提供月度或年度订阅。"
+            "description": "计划更贵，只提供月度或年度订阅。"
           }
         ]
       }
@@ -152,7 +152,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "HorizontalScrollableSection": {
