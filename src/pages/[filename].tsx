@@ -90,7 +90,7 @@ function CombinedSpecialOffer({
   } = useOfferConfig(pathname);
 
   useEffect(() => {
-    if (countryFallback) currencyService.getCountry(true);
+    if (countryFallback) void currencyService.getCountry(true);
   }, [countryFallback]);
 
   const {
