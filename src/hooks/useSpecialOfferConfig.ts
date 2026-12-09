@@ -257,6 +257,10 @@ export const ALLOWED_PATHS = [
   'entropywse',
   'techdog',
   'havefun',
+  'gui',
+  'draxerdr',
+  'gctech',
+  'techjunkies',
 ];
 
 export const ENFORCED_LOCALE: Record<string, string> = {
@@ -363,6 +367,8 @@ export const ENFORCED_LOCALE: Record<string, string> = {
   xataka85: 'es',
   davidtech: 'es',
   isa: 'es',
+  draxerdr: 'es',
+  gctech: 'es',
 
   // fr
   benjamin: 'fr',
@@ -405,6 +411,8 @@ export const ENFORCED_LOCALE: Record<string, string> = {
   ahui: 'zh-tw',
   kocpc: 'zh-tw',
   pijun: 'zh-tw',
+  techdog: 'zh-tw',
+  havefun: 'zh-tw',
 
   //pt-br
   tdpt85: 'pt-br',
@@ -421,6 +429,7 @@ export const ENFORCED_LOCALE: Record<string, string> = {
   adrenaline: 'pt-br',
   labs: 'pt-br',
   slackjeff: 'pt-br',
+  gui: 'pt-br',
 };
 
 export const ALTERNATE_RECOMENDATED_PLAN_PATHS = new Set<string>([]);
@@ -714,6 +723,10 @@ export const ANNUAL_DISCOUNT_PLANS_PATHS = new Set<string>([
   'entropywse',
   'techdog',
   'havefun',
+  'gui',
+  'draxerdr',
+  'gctech',
+  'techjunkies',
 ]);
 
 export const COUPON_CODES = {
@@ -971,6 +984,10 @@ export const COUPON_CODES = {
   entropywse: PromoCodeName.entropywse,
   techdog: PromoCodeName.techdog,
   havefun: PromoCodeName.havefun,
+  gui: PromoCodeName.gui,
+  draxerdr: PromoCodeName.draxerdr,
+  gctech: PromoCodeName.gctech,
+  techjunkies: PromoCodeName.techjunkies,
 };
 
 interface OfferConfig {

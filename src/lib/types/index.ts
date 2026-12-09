@@ -526,6 +526,10 @@ export enum PromoCodeName {
   entropywse = 'ENTROPYWSE',
   techdog = 'TECHDOG',
   havefun = 'HAVEFUN',
+  gui = 'GUI',
+  draxerdr = 'DRAXERDR',
+  gctech = 'GCTECH',
+  techjunkies = 'TECHJUNKIES',
 }
 
 export interface PromoCodeProps {
