@@ -252,6 +252,12 @@ module.exports = {
         destination: '/webdav-rclone',
         permanent: true,
       },
+      {
+        source: '/niklas',
+        destination: 'https://internxt.sjv.io/jR9kP6',
+        permanent: false,
+        missing: [{ type: 'query', key: 'irclickid' }],
+      },
     ];
   },
   images: {
