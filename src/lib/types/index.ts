@@ -530,6 +530,8 @@ export enum PromoCodeName {
   draxerdr = 'DRAXERDR',
   gctech = 'GCTECH',
   techjunkies = 'TECHJUNKIES',
+  gpes87 = 'GPES87',
+  gpit87 = 'GPIT87',
 }
 
 export interface PromoCodeProps {
