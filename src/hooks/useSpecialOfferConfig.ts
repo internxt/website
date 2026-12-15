@@ -268,6 +268,8 @@ export const ALLOWED_PATHS = [
   'ansh',
   'nexgen',
   'mazther',
+  'c4tech',
+  'techiefan',
 ];
 
 export const ENFORCED_LOCALE: Record<string, string> = {
@@ -759,6 +761,8 @@ export const ANNUAL_DISCOUNT_PLANS_PATHS = new Set<string>([
   'ansh',
   'nexgen',
   'mazther',
+  'c4tech',
+  'techiefan',
 ]);
 
 export const COUPON_CODES = {
@@ -1027,6 +1031,8 @@ export const COUPON_CODES = {
   ansh: PromoCodeName.ansh,
   nexgen: PromoCodeName.nexgen,
   mazther: PromoCodeName.mazther,
+  c4tech: PromoCodeName.c4tech,
+  techiefan: PromoCodeName.techiefan,
 };
 
 interface OfferConfig {
