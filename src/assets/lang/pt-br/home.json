@@ -49,7 +49,9 @@
     "campaigns": {
       "campaign2": { "title": "Oferta de **Early Black Friday** da Internxt", "description": "{{discount}}% DE DESCONTO" },
       "blackFriday": { "title": "Oferta de **Black Friday** da Internxt", "description": "{{discount}}% DE DESCONTO — O MELHOR PREÇO DO ANO" },
-      "cyberWeek": { "title": "Oferta de **Cyber Week** da Internxt", "description": "{{discount}}% DE DESCONTO — ÚLTIMA CHANCE DE GARANTIR O MELHOR PREÇO DO ANO" }
+      "cyberWeek": { "title": "Oferta de **Cyber Week** da Internxt", "description": "{{discount}}% DE DESCONTO — ÚLTIMA CHANCE DE GARANTIR O MELHOR PREÇO DO ANO" },
+      "christmas": { "title": "Oferta de **Natal** da Internxt" },
+      "newYear": { "title": "Oferta de **Ano Novo** da Internxt" }
     },
     "features": ["Suíte completa de privacidade", "Criptografia pós-quântica", "Código aberto e auditado"],
     "giftDescription": {
