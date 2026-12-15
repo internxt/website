@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import { CaretDown } from '@phosphor-icons/react';
 import { NavigationBarText } from '@/assets/types/layout/types';
-import { Campaign, isFeaturedCampaign } from '@/lib/helpers/campaigns';
+import { Campaign, getFeaturedCampaign } from '@/lib/helpers/campaigns';
 
 interface NavigationLinkProps {
   href: string;
@@ -123,8 +123,8 @@ export const ItemsNavigation = ({
   if (shouldHideItems) return null;
 
   const currentPath = router.pathname.split('/')[1];
-  const isCyberWeek = campaign === Campaign.CyberWeek;
-  const campaignHref = isCyberWeek ? '/cyber-week' : '/black-friday';
+  const campaignPage = getFeaturedCampaign(campaign)?.page;
+  const campaignText = campaign && textContent.links[campaign];
 
   return (
     <div className="links">
@@ -136,11 +136,11 @@ export const ItemsNavigation = ({
           isDarkMode={darkMode}
           lang={lang}
         />
-        {isFeaturedCampaign(campaign) && (
+        {campaignPage && campaignText && (
           <NavigationLink
-            href={campaignHref}
-            text={isCyberWeek ? textContent.links.cyberWeek : textContent.links.blackFriday}
-            isActive={router.pathname.startsWith(campaignHref)}
+            href={`/${campaignPage}`}
+            text={campaignText}
+            isActive={router.pathname.startsWith(`/${campaignPage}`)}
             isDarkMode={darkMode}
             isHighlighted
             lang={lang}

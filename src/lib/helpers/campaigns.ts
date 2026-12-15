@@ -6,6 +6,8 @@ export enum Campaign {
   BlackFriday = 'blackFriday',
   CyberWeek = 'cyberWeek',
   Extension = 'extension',
+  Christmas = 'christmas',
+  NewYear = 'newYear',
 }
 
 const CAMPAIGN_SUFFIXES = {
@@ -13,6 +15,8 @@ const CAMPAIGN_SUFFIXES = {
   [Campaign.BlackFriday]: 'BF90',
   [Campaign.CyberWeek]: 'CW90',
   [Campaign.Extension]: 'ET90',
+  [Campaign.Christmas]: 'XN87',
+  [Campaign.NewYear]: 'XN87',
 } as const;
 
 type CampaignSuffix = typeof CAMPAIGN_SUFFIXES[Campaign];
@@ -22,6 +26,12 @@ export type ResolvedPromoCode = `${PromoCodeName}` | `${PromoCodeName}${Campaign
 export interface ActiveCampaigns {
   campaign?: Campaign;
   earlyReleaseCampaign?: Campaign;
+}
+
+export interface FeaturedCampaign {
+  page?: string;
+  darkMode?: boolean;
+  earlyReleaseDays?: number;
 }
 
 const CAMPAIGN_EXCEPTIONS: ReadonlySet<PromoCodeName> = new Set([
@@ -70,15 +80,14 @@ const CAMPAIGN_EXCEPTIONS: ReadonlySet<PromoCodeName> = new Set([
   PromoCodeName.META85CW90,
 ]);
 
-export const EARLY_RELEASE_CAMPAIGNS: ReadonlySet<Campaign> = new Set([
-  Campaign.BlackFriday,
-]);
+const FEATURED_CAMPAIGNS: Partial<Record<Campaign, FeaturedCampaign>> = {
+  [Campaign.BlackFriday]: { page: 'black-friday', darkMode: true },
+  [Campaign.CyberWeek]: { page: 'cyber-week', darkMode: true },
+  [Campaign.Christmas]: { page: 'pricing', earlyReleaseDays: 2 },
+  [Campaign.NewYear]: { page: 'pricing' },
+};
 
-export const EARLY_RELEASE_DAYS = 1;
-
-export const FEATURED_CAMPAIGNS: ReadonlySet<Campaign> = new Set([Campaign.BlackFriday, Campaign.CyberWeek]);
-
-const EARLY_RELEASE_CODES: ReadonlySet<PromoCodeName> = new Set([PromoCodeName.simon42]);
+const EARLY_RELEASE_CODES: ReadonlySet<PromoCodeName> = new Set([PromoCodeName.fabio]);
 
 export const isCampaign = (value: unknown): value is Campaign =>
   typeof value === 'string' && (Object.values(Campaign) as string[]).includes(value);
@@ -96,7 +105,10 @@ export const fetchActiveCampaign = (): Promise<Campaign | undefined> => {
 
 export const hasEarlyRelease = (name: PromoCodeName): boolean => EARLY_RELEASE_CODES.has(name);
 
-export const isFeaturedCampaign = (campaign?: Campaign): campaign is Campaign => !!campaign && FEATURED_CAMPAIGNS.has(campaign);
+export const getFeaturedCampaign = (campaign?: Campaign): FeaturedCampaign | undefined =>
+  campaign ? FEATURED_CAMPAIGNS[campaign] : undefined;
+
+export const shouldShowTopBanner = (campaign?: Campaign): campaign is Campaign => !!getFeaturedCampaign(campaign)?.page;
 
 export const isCampaignException = (name: PromoCodeName): boolean => CAMPAIGN_EXCEPTIONS.has(name);
 
