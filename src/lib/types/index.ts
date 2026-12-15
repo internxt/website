@@ -536,6 +536,7 @@ export enum PromoCodeName {
   gadgetsone = 'GADGETSONE',
   ansh = 'ANSH',
   nexgen = 'NEXGEN',
+  mazther = 'MAZTHER',
 }
 
 export interface PromoCodeProps {

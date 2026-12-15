@@ -267,6 +267,7 @@ export const ALLOWED_PATHS = [
   'gadgetsone',
   'ansh',
   'nexgen',
+  'mazther',
 ];
 
 export const ENFORCED_LOCALE: Record<string, string> = {
@@ -376,6 +377,7 @@ export const ENFORCED_LOCALE: Record<string, string> = {
   draxerdr: 'es',
   gctech: 'es',
   gpes87: 'es',
+  mazther: 'es',
 
   // fr
   benjamin: 'fr',
@@ -756,6 +758,7 @@ export const ANNUAL_DISCOUNT_PLANS_PATHS = new Set<string>([
   'gadgetsone',
   'ansh',
   'nexgen',
+  'mazther',
 ]);
 
 export const COUPON_CODES = {
@@ -1023,6 +1026,7 @@ export const COUPON_CODES = {
   gadgetsone: PromoCodeName.gadgetsone,
   ansh: PromoCodeName.ansh,
   nexgen: PromoCodeName.nexgen,
+  mazther: PromoCodeName.mazther,
 };
 
 interface OfferConfig {
