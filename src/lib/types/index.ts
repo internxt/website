@@ -532,6 +532,13 @@ export enum PromoCodeName {
   techjunkies = 'TECHJUNKIES',
   gpes87 = 'GPES87',
   gpit87 = 'GPIT87',
+  ruhez = 'RUHEZ',
+  gadgetsone = 'GADGETSONE',
+  ansh = 'ANSH',
+  nexgen = 'NEXGEN',
+  mazther = 'MAZTHER',
+  c4tech = 'C4TECH',
+  techiefan = 'TECHIEFAN',
 }
 
 export interface PromoCodeProps {
