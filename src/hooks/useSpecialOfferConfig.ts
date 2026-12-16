@@ -263,6 +263,13 @@ export const ALLOWED_PATHS = [
   'techjunkies',
   'gpes87',
   'gpit87',
+  'ruhez',
+  'gadgetsone',
+  'ansh',
+  'nexgen',
+  'mazther',
+  'c4tech',
+  'techiefan',
 ];
 
 export const ENFORCED_LOCALE: Record<string, string> = {
@@ -372,6 +379,7 @@ export const ENFORCED_LOCALE: Record<string, string> = {
   draxerdr: 'es',
   gctech: 'es',
   gpes87: 'es',
+  mazther: 'es',
 
   // fr
   benjamin: 'fr',
@@ -748,6 +756,13 @@ export const ANNUAL_DISCOUNT_PLANS_PATHS = new Set<string>([
   'techjunkies',
   'gpes87',
   'gpit87',
+  'ruhez',
+  'gadgetsone',
+  'ansh',
+  'nexgen',
+  'mazther',
+  'c4tech',
+  'techiefan',
 ]);
 
 export const COUPON_CODES = {
@@ -1011,6 +1026,13 @@ export const COUPON_CODES = {
   techjunkies: PromoCodeName.techjunkies,
   gpes87: PromoCodeName.gpes87,
   gpit87: PromoCodeName.gpit87,
+  ruhez: PromoCodeName.ruhez,
+  gadgetsone: PromoCodeName.gadgetsone,
+  ansh: PromoCodeName.ansh,
+  nexgen: PromoCodeName.nexgen,
+  mazther: PromoCodeName.mazther,
+  c4tech: PromoCodeName.c4tech,
+  techiefan: PromoCodeName.techiefan,
 };
 
 interface OfferConfig {
