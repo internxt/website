@@ -182,6 +182,12 @@
       },
       "cyberWeek": {
         "campaign": "Cyber Week"
+      },
+      "christmas": {
+        "campaign": "Natal"
+      },
+      "newYear": {
+        "campaign": "Ano Novo"
       }
     },
     "title": {

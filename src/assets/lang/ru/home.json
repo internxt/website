@@ -49,7 +49,9 @@
     "campaigns": {
       "campaign2": { "title": "Предложение **Early Black Friday** от Internxt", "description": "СКИДКА {{discount}}%" },
       "blackFriday": { "title": "Предложение **Черной пятницы** от Internxt", "description": "СКИДКА {{discount}}% — ЛУЧШАЯ ЦЕНА ГОДА" },
-      "cyberWeek": { "title": "Предложение **Cyber Week** от Internxt", "description": "СКИДКА {{discount}}% — ПОСЛЕДНИЙ ШАНС ПОЛУЧИТЬ ЛУЧШУЮ ЦЕНУ ГОДА" }
+      "cyberWeek": { "title": "Предложение **Cyber Week** от Internxt", "description": "СКИДКА {{discount}}% — ПОСЛЕДНИЙ ШАНС ПОЛУЧИТЬ ЛУЧШУЮ ЦЕНУ ГОДА" },
+      "christmas": { "title": "**Рождественское** предложение от Internxt" },
+      "newYear": { "title": "**Новогоднее** предложение от Internxt" }
     },
     "giftDescription": {
       "line1": "Выиграйте подарочную карту на 1000 €!",

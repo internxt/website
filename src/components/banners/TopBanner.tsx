@@ -2,7 +2,7 @@ import { useRouter } from 'next/router';
 import { CaretRight } from '@phosphor-icons/react';
 import Link from 'next/link';
 import { ROUTES_WITH_OWN_PAGES } from '@/constants';
-import { Campaign } from '@/lib/helpers/campaigns';
+import { Campaign, getFeaturedCampaign } from '@/lib/helpers/campaigns';
 import { COUPON_CODES } from '@/hooks/useAffiliatesCampaignOfferConfig';
 import { formatText } from '@/components/utils/format-text';
 
@@ -20,8 +20,8 @@ const TopBanner = ({ isBannerFixed, lang: pageLang, campaign }: TopBannerProps) 
   const routeWithOwnPages = ROUTES_WITH_OWN_PAGES.find((route) => router.pathname.startsWith(`/${route}`));
   const promoCode = [router.query.filename, router.query.coupon].find((code) => COUPON_CODES[code as string]);
   const couponQuery = promoCode ? `?coupon=${promoCode}` : '';
-  const page = campaign === Campaign.CyberWeek ? 'cyber-week' : 'black-friday';
-  const bannerUrl = routeWithOwnPages ? `/${routeWithOwnPages}/${page}-deals${couponQuery}` : `/${page}`;
+  const campaignPage = getFeaturedCampaign(campaign)?.page;
+  const bannerUrl = routeWithOwnPages ? `/${routeWithOwnPages}/${campaignPage}${couponQuery}` : `/${campaignPage}`;
 
   return (
     <>

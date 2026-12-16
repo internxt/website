@@ -159,6 +159,12 @@
       },
       "cyberWeek": {
         "campaignOf": "della Cyber Week"
+      },
+      "christmas": {
+        "campaignOf": "di Natale"
+      },
+      "newYear": {
+        "campaignOf": "di Capodanno"
       }
     },
     "title": {

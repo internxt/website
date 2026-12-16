@@ -153,6 +153,12 @@
       },
       "cyberWeek": {
         "campaign": "Cyber-Week"
+      },
+      "christmas": {
+        "campaign": "Weihnachts"
+      },
+      "newYear": {
+        "campaign": "Neujahrs"
       }
     },
     "title": {

@@ -49,7 +49,9 @@
     "campaigns": {
       "campaign2": { "title": "**抢先黑色星期五** Internxt 优惠", "description": "{{discount}}% 折扣" },
       "blackFriday": { "title": "**黑色星期五** Internxt 优惠", "description": "{{discount}}% 折扣 — 全年最低价" },
-      "cyberWeek": { "title": "**网络周** Internxt 优惠", "description": "{{discount}}% 折扣 — 最后机会获得全年最低价" }
+      "cyberWeek": { "title": "**网络周** Internxt 优惠", "description": "{{discount}}% 折扣 — 最后机会获得全年最低价" },
+      "christmas": { "title": "**圣诞节** Internxt 优惠" },
+      "newYear": { "title": "**新年** Internxt 优惠" }
     },
     "giftDescription": {
       "line1": "赢取高达 1000 欧元的礼品卡，随处消费！",

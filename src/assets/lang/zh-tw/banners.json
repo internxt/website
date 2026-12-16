@@ -159,6 +159,12 @@
       },
       "cyberWeek": {
         "campaign": "網路週"
+      },
+      "christmas": {
+        "campaign": "聖誕"
+      },
+      "newYear": {
+        "campaign": "新年"
       }
     },
     "title": {
