@@ -31,7 +31,7 @@ const TopBanner = ({ isBannerFixed, lang: pageLang, campaign }: TopBannerProps) 
         <div className="mx-auto flex flex-row items-center justify-center">
           <div className="flex cursor-default">
             <p className="gap-2 text-base font-semibold">
-              {title.normalText} <span className="pl-3"> {title.boldText}</span>
+              {textContent.title.normalText} <span className="pl-3"> {textContent.title.boldText}</span>
             </p>
           </div>
           <Link
@@ -40,7 +40,7 @@ const TopBanner = ({ isBannerFixed, lang: pageLang, campaign }: TopBannerProps) 
             id={'topBannerActionButton'}
             className="flex cursor-pointer flex-row items-center"
           >
-            <p className="font-semibold hover:underline">{title.cta}</p>
+            <p className="font-semibold hover:underline">{textContent.title.cta}</p>
             <CaretRight size={16} />
           </Link>
         </div>
@@ -54,7 +54,7 @@ const TopBanner = ({ isBannerFixed, lang: pageLang, campaign }: TopBannerProps) 
         <div className=" w-full  overflow-hidden px-3 text-center">
           <div className="flex animate-marquee flex-row whitespace-nowrap">
             <p className="mx-1 flex items-center justify-center gap-1 text-base font-semibold">
-              <span>{title.normalText}</span>
+              <span>{textContent.title.normalText}</span>
             </p>
             <span id={'topBannerActionButton'} className="flex cursor-pointer flex-row items-center ">
               <p className="text-base font-medium underline hover:no-underline">{textContent.title.cta}</p>
