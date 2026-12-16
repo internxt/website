@@ -153,11 +153,22 @@
       },
       "cyberWeek": {
         "campaign": "Cyber-Week"
+      },
+      "christmas": {
+        "campaign": "Weihnachts"
+      },
+      "newYear": {
+        "campaign": "Neujahrs"
       }
     },
     "title": {
       "boldText": "",
       "normalText": "Riesige {{campaign}}-Rabatte — nur für kurze Zeit!",
+      "cta": "Angebot sichern"
+    },
+    "cyberWeekTitle": {
+      "boldText": "",
+      "normalText": "Riesige Cyber-Week-Rabatte — nur für kurze Zeit!",
       "cta": "Angebot sichern"
     }
   },

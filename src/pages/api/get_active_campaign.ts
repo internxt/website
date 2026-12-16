@@ -1,5 +1,5 @@
 import { NextApiRequest, NextApiResponse } from 'next';
-import { Campaign, EARLY_RELEASE_CAMPAIGNS, EARLY_RELEASE_DAYS } from '@/lib/helpers/campaigns';
+import { Campaign, getFeaturedCampaign } from '@/lib/helpers/campaigns';
 
 interface ActiveCampaignResponse {
   campaign: Campaign | null;
@@ -11,6 +11,8 @@ const CAMPAIGN_PERIODS: { campaign: Campaign; from: string; to: string }[] = [
   { campaign: Campaign.BlackFriday, from: '2026-11-23', to: '2026-11-30' },
   { campaign: Campaign.CyberWeek, from: '2026-11-30', to: '2026-12-05' },
   { campaign: Campaign.Extension, from: '2026-12-05', to: '2026-12-07' },
+  { campaign: Campaign.Christmas, from: '2026-12-16', to: '2027-01-01' },
+  { campaign: Campaign.NewYear, from: '2027-01-01', to: '2027-01-25' },
 ];
 
 const DEFAULT_TIME_ZONE = 'UTC';
@@ -43,12 +45,13 @@ const getActiveCampaign = (today: string): Campaign | undefined =>
 const getEarlyReleaseCampaign = (today: string): Campaign | undefined => {
   const active = getActiveCampaign(today);
 
-  if (active && EARLY_RELEASE_CAMPAIGNS.has(active)) return active;
+  if (active && getFeaturedCampaign(active)?.earlyReleaseDays) return active;
 
-  const upcoming = CAMPAIGN_PERIODS.find(
-    ({ campaign, from }) =>
-      EARLY_RELEASE_CAMPAIGNS.has(campaign) && today >= subtractDays(from, EARLY_RELEASE_DAYS) && today < from,
-  )?.campaign;
+  const upcoming = CAMPAIGN_PERIODS.find(({ campaign, from }) => {
+    const earlyReleaseDays = getFeaturedCampaign(campaign)?.earlyReleaseDays;
+
+    return !!earlyReleaseDays && today >= subtractDays(from, earlyReleaseDays) && today < from;
+  })?.campaign;
 
   return upcoming ?? active;
 };

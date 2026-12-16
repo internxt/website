@@ -159,11 +159,22 @@
       },
       "cyberWeek": {
         "campaign": "網路週"
+      },
+      "christmas": {
+        "campaign": "聖誕"
+      },
+      "newYear": {
+        "campaign": "新年"
       }
     },
     "title": {
       "boldText": "",
       "normalText": "{{campaign}}超值優惠——僅限限時搶購！",
+      "cta": "立即領取"
+    },
+    "cyberWeekTitle": {
+      "boldText": "",
+      "normalText": "網路週超值優惠——僅限限時搶購！",
       "cta": "立即領取"
     }
   },

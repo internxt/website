@@ -182,11 +182,22 @@
       },
       "cyberWeek": {
         "campaign": "Cyber Week"
+      },
+      "christmas": {
+        "campaign": "Christmas"
+      },
+      "newYear": {
+        "campaign": "New Year"
       }
     },
     "title": {
       "boldText": "",
       "normalText": "Massive {{campaign}} savings — only for a limited time!",
+      "cta": "Claim deal"
+    },
+    "cyberWeekTitle": {
+      "boldText": "",
+      "normalText": "Massive Cyber Week savings — only for a limited time!",
       "cta": "Claim deal"
     }
   },

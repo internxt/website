@@ -137,11 +137,22 @@
       },
       "cyberWeek": {
         "campaign": "Cyber Week"
+      },
+      "christmas": {
+        "campaign": "Navidad"
+      },
+      "newYear": {
+        "campaign": "Año Nuevo"
       }
     },
     "title": {
       "boldText": "",
       "normalText": "Grandes descuentos de {{campaign}} — ¡solo por tiempo limitado!",
+      "cta": "Consigue la oferta"
+    },
+    "cyberWeekTitle": {
+      "boldText": "",
+      "normalText": "Grandes descuentos de Cyber Week — ¡solo por tiempo limitado!",
       "cta": "Consigue la oferta"
     }
   },

@@ -159,11 +159,22 @@
       },
       "cyberWeek": {
         "campaignOf": "della Cyber Week"
+      },
+      "christmas": {
+        "campaignOf": "di Natale"
+      },
+      "newYear": {
+        "campaignOf": "di Capodanno"
       }
     },
     "title": {
       "boldText": "",
       "normalText": "Super sconti {{campaignOf}} — solo per un periodo limitato!",
+      "cta": "Approfitta dell'offerta"
+    },
+    "cyberWeekTitle": {
+      "boldText": "",
+      "normalText": "Super sconti della Cyber Week — solo per un periodo limitato!",
       "cta": "Approfitta dell'offerta"
     }
   },

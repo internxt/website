@@ -49,7 +49,9 @@
     "campaigns": {
       "campaign2": { "title": "Offre **Early Black Friday** Internxt", "description": "{{discount}} % DE RÉDUCTION" },
       "blackFriday": { "title": "Offre **Black Friday** Internxt", "description": "{{discount}} % DE RÉDUCTION — MEILLEUR PRIX DE L'ANNÉE" },
-      "cyberWeek": { "title": "Offre **Cyber Week** Internxt", "description": "{{discount}} % DE RÉDUCTION — DERNIÈRE CHANCE D'OBTENIR LE MEILLEUR PRIX DE L'ANNÉE" }
+      "cyberWeek": { "title": "Offre **Cyber Week** Internxt", "description": "{{discount}} % DE RÉDUCTION — DERNIÈRE CHANCE D'OBTENIR LE MEILLEUR PRIX DE L'ANNÉE" },
+      "christmas": { "title": "Offre de **Noël** Internxt" },
+      "newYear": { "title": "Offre du **Nouvel An** Internxt" }
     },
     "giftDescription": {
       "line1": "Gagnez une carte cadeau jusqu'à 1 000 € !",

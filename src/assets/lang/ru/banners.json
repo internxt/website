@@ -156,11 +156,22 @@
       },
       "cyberWeek": {
         "campaignAcc": "Cyber Week"
+      },
+      "christmas": {
+        "campaignAcc": "Рождество"
+      },
+      "newYear": {
+        "campaignAcc": "Новый год"
       }
     },
     "title": {
       "boldText": "",
       "normalText": "Огромные скидки в {{campaignAcc}} — только ограниченное время!",
+      "cta": "Получить скидку"
+    },
+    "cyberWeekTitle": {
+      "boldText": "",
+      "normalText": "Огромные скидки на Cyber Week — только ограниченное время!",
       "cta": "Получить скидку"
     }
   },

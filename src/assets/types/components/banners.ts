@@ -120,6 +120,7 @@ export interface GoogleLpBanner {
 export interface TopBarBanner {
   campaigns: Partial<Record<Campaign, Record<string, string>>>;
   title: TopBarBannerTitle;
+  cyberWeekTitle: TopBarBannerTitle;
 }
 
 export interface TopBarBannerTitle {

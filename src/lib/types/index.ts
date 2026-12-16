@@ -467,6 +467,9 @@ export enum PromoCodeName {
   gpitcw90 = 'GPITCW90',
   gpes85 = 'GPES85',
   gpit85 = 'GPIT85',
+  bfcmrec87 = 'BFCMREC87',
+  bfcmrec90 = 'BFCMREC90',
+  cwcmrec90 = 'CWCMREC90',
   julian = 'JULIAN',
   kb = 'KB',
   nyogrados = '98GRADOS',
@@ -539,6 +542,7 @@ export enum PromoCodeName {
   mazther = 'MAZTHER',
   c4tech = 'C4TECH',
   techiefan = 'TECHIEFAN',
+  recforinflxn87 = 'RECFORINFLXN87',
 }
 
 export interface PromoCodeProps {

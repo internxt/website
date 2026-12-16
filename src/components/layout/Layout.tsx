@@ -7,7 +7,7 @@ import { EXCLUDED_PATHS_FOR_TOP_BANNER, INTERNXT_URL } from '@/constants';
 import { handleImpact } from '@/services/impact.service';
 import { saveGclidToCookie, saveTrackingParamsToCookies } from '@/lib/cookies';
 import { isDarkModePage } from '@/theme.config';
-import { Campaign, fetchActiveCampaign, isFeaturedCampaign } from '@/lib/helpers/campaigns';
+import { Campaign, fetchActiveCampaign, shouldShowTopBanner } from '@/lib/helpers/campaigns';
 
 const slogan = {
   en: "Internxt is a secure cloud storage service based on encryption and absolute privacy. Internxt's open-source suite of cloud storage services protects your right to privacy. Internxt Drive, Photos, Send, and more.",
@@ -51,7 +51,7 @@ export default function Layout({
   useEffect(() => {
     void fetchActiveCampaign().then(setCampaign);
   }, []);
-  const showTopBanner = isFeaturedCampaign(campaign) && !EXCLUDED_PATHS_FOR_TOP_BANNER.includes(router.pathname);
+  const showTopBanner = shouldShowTopBanner(campaign) && !EXCLUDED_PATHS_FOR_TOP_BANNER.includes(router.pathname);
   const darkMode = isDarkModePage(router.pathname, campaign);
 
   // THIS USE EFFECT SHOULD NOT BE REMOVED OR MODIFIED IN ANY WAY BECAUSE IT IS USED TO SEE THE NUMBER OF VISITS TO THE WEBSITE FROM AFFILIATES IN IMPACT

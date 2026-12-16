@@ -213,6 +213,9 @@ export const ALLOWED_PATHS = [
   'sc90',
   'gpes85',
   'gpit85',
+  'bfcmrec87',
+  'bfcmrec90',
+  'cwcmrec90',
   'julian',
   'kb',
   '98grados',
@@ -270,6 +273,7 @@ export const ALLOWED_PATHS = [
   'mazther',
   'c4tech',
   'techiefan',
+  'recforinflxn87',
 ];
 
 export const ENFORCED_LOCALE: Record<string, string> = {
@@ -706,6 +710,9 @@ export const ANNUAL_DISCOUNT_PLANS_PATHS = new Set<string>([
   'sc90',
   'gpes85',
   'gpit85',
+  'bfcmrec87',
+  'bfcmrec90',
+  'cwcmrec90',
   'julian',
   'kb',
   '98grados',
@@ -763,6 +770,7 @@ export const ANNUAL_DISCOUNT_PLANS_PATHS = new Set<string>([
   'mazther',
   'c4tech',
   'techiefan',
+  'recforinflxn87',
 ]);
 
 export const COUPON_CODES = {
@@ -976,6 +984,9 @@ export const COUPON_CODES = {
   sc90: PromoCodeName.sc90,
   gpes85: PromoCodeName.gpes85,
   gpit85: PromoCodeName.gpit85,
+  bfcmrec87: PromoCodeName.bfcmrec87,
+  bfcmrec90: PromoCodeName.bfcmrec90,
+  cwcmrec90: PromoCodeName.cwcmrec90,
   julian: PromoCodeName.julian,
   kb: PromoCodeName.kb,
   '98grados': PromoCodeName.nyogrados,
@@ -1033,6 +1044,7 @@ export const COUPON_CODES = {
   mazther: PromoCodeName.mazther,
   c4tech: PromoCodeName.c4tech,
   techiefan: PromoCodeName.techiefan,
+  recforinflxn87: PromoCodeName.recforinflxn87,
 };
 
 interface OfferConfig {
