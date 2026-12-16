@@ -138,7 +138,7 @@ export const ComparativePricingSection = ({
   products,
   loadingCards,
   lang,
-  targetStorage = '5TB',
+  targetStorage = '3TB',
   darkMode = false,
   decimalDiscount,
   couponCodeName,

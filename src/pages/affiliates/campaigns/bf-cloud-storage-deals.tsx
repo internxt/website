@@ -2,6 +2,7 @@ import { GetServerSidePropsContext } from 'next';
 import { useRouter } from 'next/router';
 import { getDealsProps } from '@/lib/helpers/deals';
 import { PromoCodeName } from '@/lib/types';
+import { Campaign } from '@/lib/helpers/campaigns';
 import BlackFridayDealsTemplate from '@/components/templates/blackFridayDealsTemplate';
 import { COUPON_CODES } from '@/hooks/useAffiliatesCampaignOfferConfig';
 
@@ -31,7 +32,7 @@ export async function getServerSideProps(ctx: GetServerSidePropsContext) {
       metatagsId: 'black-friday-cloud-storage',
       couponCode: PromoCodeName.blackmonth87,
       couponCodeForLifetime: PromoCodeName.blackmonth87,
-      popularPlanSize: '5TB',
+      popularPlanSize: '3TB',
       moreDealsUrls: {
         card1: 'black-friday-deals',
         card2: 'bf-personal-cloud-storage-deals',
@@ -39,6 +40,7 @@ export async function getServerSideProps(ctx: GetServerSidePropsContext) {
     },
     {
       jsonFileName: 'black-friday-cloud-storage',
+      campaign: Campaign.BlackFriday,
     },
   );
 }

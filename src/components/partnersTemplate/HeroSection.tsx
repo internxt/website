@@ -11,10 +11,8 @@ import {
   X,
 } from '@phosphor-icons/react';
 import Link from 'next/link';
-import { currencyService } from '@/services/currency.service';
 import { useRouter } from 'next/router';
 import { addLangToDriveURL } from '@/lib/auth';
-import { useEffect, useState } from 'react';
 import { HighlightText } from '../components/HighlightText';
 
 interface HeroSectionForPartnerProps {
@@ -52,17 +50,6 @@ export default function HeroSection({
   annualPlans = false,
   showSubtitle = true,
 }: Readonly<HeroSectionForPartnerProps>): JSX.Element {
-  const [currency, setCurrency] = useState<string>('€');
-
-  useEffect(() => {
-    currencyService
-      .filterCurrencyByCountry()
-      .then((currency) => {
-        setCurrency(currency.currency);
-      })
-      .catch(() => {});
-  }, []);
-
   const products = [
     { icon: CloudArrowUp, text: textContent.products.drive },
     { icon: ShieldPlus, text: textContent.products.antivirus },

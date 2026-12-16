@@ -52,7 +52,7 @@
         "title": "Almacenamiento en la nube para fotos RAW",
         "description": [
           "Para los fotógrafos que trabajan con imágenes grandes y de alta calidad, puede resultar complicado encontrar almacenamiento en la nube para fotografías RAW con planes de almacenamiento adecuados para satisfacer las demandas de este tipo de imágenes.",
-          "Las fotografías RAW no están procesadas y contienen más datos que los formatos de imagen estándar, lo que las hace ideales para editar, pero tienen la desventaja de ser mucho más grandes. Internxt ofrece planes de hasta 5 TB de almacenamiento en línea para fotografías en la nube para satisfacer tus necesidades. Si necesitas más, puedes comprar más planes y aumentar tu almacenamiento. "
+          "Las fotografías RAW no están procesadas y contienen más datos que los formatos de imagen estándar, lo que las hace ideales para editar, pero tienen la desventaja de ser mucho más grandes. Internxt ofrece planes de hasta 3 TB de almacenamiento en línea para fotografías en la nube para satisfacer tus necesidades. Si necesitas más, puedes comprar más planes y aumentar tu almacenamiento. "
         ]
       },
       {
@@ -107,7 +107,7 @@
       {
         "question": "¿Cuánto almacenamiento en la nube necesito para mis fotos?",
         "answer": [
-          "Una regla aproximada: 1 TB almacena alrededor de 250.000 fotos a 12 MP (JPEG de calidad de teléfono inteligente con un promedio de ~4 MB cada una), o unos 12.500 archivos RAW a 80 MB cada uno. Para un fotógrafo casual con teléfono móvil, 1 TB dura de cinco a diez años de tomas normales. Para un fotógrafo profesional con flujos de trabajo RAW, 5 TB almacenan aproximadamente 60.000 archivos RAW, suficientes para varios años de trabajo profesional. Internxt ofrece planes desde 1 TB hasta 5 TB; la acumulación de planes de por vida maneja bibliotecas más allá de eso."
+          "Una regla aproximada: 1 TB almacena alrededor de 250.000 fotos a 12 MP (JPEG de calidad de teléfono inteligente con un promedio de ~4 MB cada una), o unos 12.500 archivos RAW a 80 MB cada uno. Para un fotógrafo casual con teléfono móvil, 1 TB dura de cinco a diez años de tomas normales. Para un fotógrafo profesional con flujos de trabajo RAW, 3 TB almacenan aproximadamente 60.000 archivos RAW, suficientes para varios años de trabajo profesional. Internxt ofrece planes desde 1 TB hasta 3 TB; la acumulación de planes de por vida maneja bibliotecas más allá de eso."
         ]
       },
       {
@@ -133,7 +133,7 @@
   "FeatureSection": {
     "title": "Consigue el almacenamiento en la nube para fotos más seguro y mantén tus álbumes y recuerdos a salvo para siempre",
     "titleLine2": "",
-    "description": "El almacenamiento en la nube para fotos es un almacenamiento en línea donde los archivos de imagen se cifran en tu dispositivo antes de subirse, de modo que el proveedor puede almacenar los datos pero no puede ver, escanear ni entregar el contenido. Con Google Photos, Dropbox o OneDrive, el proveedor tiene las claves y se reserva el derecho, bajo sus términos de servicio, de escanear el contenido de los álbumes para moderación de contenido, segmentación de anuncios o entrenamiento de IA. Internxt solo tiene texto cifrado.\n\nUna nube de fotos privada mantiene cada archivo compartido dentro de ese límite, ya sea un álbum familiar enviado a los abuelos, fotos de vacaciones compartidas con amigos o una galería para clientes entregada a un revisor sin conocimientos técnicos. Cada álbum permanece cifrado con AES-256 y la clave de cifrado nunca abandona tu dispositivo. Los cinco bloques a continuación cubren la arquitectura: cómo funcionan las contraseñas, cómo viajan los enlaces compartidos, cómo las carpetas compartidas manejan una biblioteca de 5 TB, dónde viven los archivos y cómo se escala el plan.",
+    "description": "El almacenamiento en la nube para fotos es un almacenamiento en línea donde los archivos de imagen se cifran en tu dispositivo antes de subirse, de modo que el proveedor puede almacenar los datos pero no puede ver, escanear ni entregar el contenido. Con Google Photos, Dropbox o OneDrive, el proveedor tiene las claves y se reserva el derecho, bajo sus términos de servicio, de escanear el contenido de los álbumes para moderación de contenido, segmentación de anuncios o entrenamiento de IA. Internxt solo tiene texto cifrado.\n\nUna nube de fotos privada mantiene cada archivo compartido dentro de ese límite, ya sea un álbum familiar enviado a los abuelos, fotos de vacaciones compartidas con amigos o una galería para clientes entregada a un revisor sin conocimientos técnicos. Cada álbum permanece cifrado con AES-256 y la clave de cifrado nunca abandona tu dispositivo. Los cinco bloques a continuación cubren la arquitectura: cómo funcionan las contraseñas, cómo viajan los enlaces compartidos, cómo las carpetas compartidas manejan una biblioteca de 3 TB, dónde viven los archivos y cómo se escala el plan.",
     "cta": "Elige tu plan",
     "cards": {
       "element1": {
@@ -153,8 +153,8 @@
       "element3": {
         "title": "Carpetas compartidas",
         "description": [
-          "El mejor almacenamiento en la nube para fotos maneja una biblioteca RAW de 5 TB, una galería puntual para un cliente o un álbum familiar compartido con la misma superficie de control. Crea una carpeta compartida, establece acceso de edición o de solo lectura por persona, y las contribuciones llegan a un solo lugar. Esto funciona para un fotógrafo de bodas que recopila material de un segundo fotógrafo, una familia que reúne fotos de las vacaciones o un profesional independiente que entrega una sesión sin editar a un editor.",
-          "Para los fotógrafos que trabajan con archivos RAW, Internxt ofrece hasta 5 TB en un solo plan, y las opciones de por vida se acumulan para bibliotecas que superan eso. Cada foto de la carpeta se cifra en tu dispositivo antes de subirse, de modo que los colaboradores ven exactamente lo que les das e Internxt solo ve el texto cifrado. Las claves permanecen en tu hardware. Las personas a las que invitas ven las fotos. Nosotros no podemos."
+          "El mejor almacenamiento en la nube para fotos maneja una biblioteca RAW de 3 TB, una galería puntual para un cliente o un álbum familiar compartido con la misma superficie de control. Crea una carpeta compartida, establece acceso de edición o de solo lectura por persona, y las contribuciones llegan a un solo lugar. Esto funciona para un fotógrafo de bodas que recopila material de un segundo fotógrafo, una familia que reúne fotos de las vacaciones o un profesional independiente que entrega una sesión sin editar a un editor.",
+          "Para los fotógrafos que trabajan con archivos RAW, Internxt ofrece hasta 3 TB en un solo plan, y las opciones de por vida se acumulan para bibliotecas que superan eso. Cada foto de la carpeta se cifra en tu dispositivo antes de subirse, de modo que los colaboradores ven exactamente lo que les das e Internxt solo ve el texto cifrado. Las claves permanecen en tu hardware. Las personas a las que invitas ven las fotos. Nosotros no podemos."
         ]
       },
       "element4": {
@@ -167,7 +167,7 @@
       "element5": {
         "title": "Almacenamiento en la nube para fotos que escala contigo",
         "description": [
-          "Un almacenamiento en la nube para fotos que escala contigo significa un plan que crece con la biblioteca, no contra ella. Un teléfono nuevo con un sensor de 48 MP, un año de sesiones en RAW, una década de álbumes familiares: el almacenamiento que compraste en 2020 rara vez es el almacenamiento que necesitas en 2030. Los planes de Internxt van desde 1 TB hasta 5 TB con facturación mensual o anual, con opciones de <a href=\"/lifetime\" class=\"text-primary underline\">almacenamiento en la nube de por vida</a> que se pagan una vez y se acumulan en múltiples planes para bibliotecas que superen cualquier nivel individual.",
+          "Un almacenamiento en la nube para fotos que escala contigo significa un plan que crece con la biblioteca, no contra ella. Un teléfono nuevo con un sensor de 48 MP, un año de sesiones en RAW, una década de álbumes familiares: el almacenamiento que compraste en 2020 rara vez es el almacenamiento que necesitas en 2030. Los planes de Internxt van desde 1 TB hasta 3 TB con facturación mensual o anual, con opciones de <a href=\"/lifetime\" class=\"text-primary underline\">almacenamiento en la nube de por vida</a> que se pagan una vez y se acumulan en múltiples planes para bibliotecas que superen cualquier nivel individual.",
           "Los planes de por vida están estructurados para fotógrafos y archivistas a largo plazo. En lugar de una tarifa recurrente que crece con la inflación, el costo de almacenamiento es fijo en el momento de la compra. Cada plan incluye el mismo cifrado, la misma jurisdicción de la UE y la misma arquitectura de conocimiento cero. Lo único que cambia es cuánto entra dentro del círculo de confianza."
         ]
       }

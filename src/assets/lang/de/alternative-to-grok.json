@@ -24,7 +24,7 @@
         "Open-Source",
         "Ja, auf Ihrem Gerät verschlüsselt",
         "Niemals",
-        "Kostenlos, lebenslanger Speicher bis zu 5TB",
+        "Kostenlos, lebenslanger Speicher bis zu 3TB",
         "Internxt AI, Drive, VPN, Antivirus, Cleaner, Meet, Mail und Send",
         "Regelmäßige Sicherheitsaudits",
         "Chats werden niemals zum Trainieren unserer KI verwendet",
@@ -95,7 +95,7 @@
           },
           {
             "title": "Kostenlose und erschwingliche Pläne",
-            "description": "Internxt AI ist kostenlos und kann mit Internxt Drive Lifetime-Plänen bis zu 5TB kombiniert werden. Nutzen Sie unsere Dienste dauerhaft mit {{percentage}}% Rabatt."
+            "description": "Internxt AI ist kostenlos und kann mit Internxt Drive Lifetime-Plänen bis zu 3TB kombiniert werden. Nutzen Sie unsere Dienste dauerhaft mit {{percentage}}% Rabatt."
           }
         ]
       },
@@ -166,7 +166,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "FaqSection": {

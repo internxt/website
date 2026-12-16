@@ -121,7 +121,7 @@ const CloudStorageComparison = ({ metatagsDescriptions, langJson, navbarLang, fo
           products={products}
           loadingCards={loadingCards}
           onCheckoutButtonClicked={onCheckoutButtonClicked}
-          popularPlanBySize="5TB"
+          popularPlanBySize="3TB"
           sectionDetails="bg-white lg:py-20"
           hideFreeCard
         />

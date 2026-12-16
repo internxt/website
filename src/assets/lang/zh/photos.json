@@ -115,7 +115,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "SemanticAccordion": {
@@ -130,7 +130,7 @@
       {
         "question": "哪些方案包含 Internxt 相册？",
         "answer": [
-          "所有 Ultimate 年度及终身方案均包含 Internxt 相册。此外，您还将获得 5TB 的云存储空间以及完整的隐私套件使用权。"
+          "所有 Ultimate 年度及终身方案均包含 Internxt 相册。此外，您还将获得 3TB 的云存储空间以及完整的隐私套件使用权。"
         ]
       },
       {

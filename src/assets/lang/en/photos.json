@@ -124,7 +124,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "SemanticAccordion": {
@@ -139,7 +139,7 @@
       {
         "question": "What plan includes Internxt Photos?",
         "answer": [
-          "Internxt Photos is included for all Ultimate annual and lifetime plans. This also gives you access to 5TB of cloud storage and access to our full privacy suite."
+          "Internxt Photos is included for all Ultimate annual and lifetime plans. This also gives you access to 3TB of cloud storage and access to our full privacy suite."
         ]
       },
       {

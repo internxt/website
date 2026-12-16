@@ -146,7 +146,7 @@ export const PriceCard = ({
   const planTypes = {
     '1TB': contentText.productFeatures.planTypes.essentials,
     '2TB': contentText.productFeatures.planTypes.premium,
-    '5TB': contentText.productFeatures.planTypes.ultimate,
+    '3TB': contentText.productFeatures.planTypes.ultimate,
   };
   const planLabel = planTypes[storage] || null;
 
@@ -158,7 +158,7 @@ export const PriceCard = ({
     if (storage === '2TB') {
       return ICON_MAPS.premium;
     }
-    if (storage === '5TB') {
+    if (storage === '3TB') {
       return ICON_MAPS.ultimate;
     }
     return ICON_MAPS.individuals;

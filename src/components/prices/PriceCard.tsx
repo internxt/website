@@ -52,7 +52,7 @@ export interface PriceCardProps {
 const STORAGE_LEVELS = {
   '1TB': 'Essential ',
   '2TB': 'Premium ',
-  '5TB': 'Ultimate ',
+  '3TB': 'Ultimate ',
   '10TB': 'Ultra ',
 };
 

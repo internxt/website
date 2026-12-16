@@ -88,7 +88,7 @@ const HomeAssistantPage = ({ metatagsDescriptions, textContent, lang, footerLang
                 products={products}
                 loadingCards={loadingCards}
                 onCheckoutButtonClicked={onCheckoutButtonClicked}
-                popularPlanBySize="5TB"
+                popularPlanBySize="3TB"
                 onlyUltimatePlan
                 startFromPlan='Individuals'
                 startIndividualPlansFromInterval={Interval.Year}

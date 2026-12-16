@@ -24,7 +24,7 @@
         "开源",
         "在您的设备上加密",
         "是",
-        "具有竞争力，无隐藏费用，最高 5TB",
+        "具有竞争力，无隐藏费用，最高 3TB",
         "Drive、VPN、Antivirus、Cleaner、Meet、Mail 等",
         "定期安全审计",
         "是",
@@ -90,7 +90,7 @@
           },
           {
             "title": "终身计划",
-            "description": "通过一次性付款获得最高 5TB 的计划，避免重复订阅。以 {{percentage}}% 的折扣获得在线隐私所需的一切。"
+            "description": "通过一次性付款获得最高 3TB 的计划，避免重复订阅。以 {{percentage}}% 的折扣获得在线隐私所需的一切。"
           }
         ]
       },
@@ -160,7 +160,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "FaqSection": {

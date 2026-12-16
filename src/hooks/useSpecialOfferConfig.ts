@@ -229,6 +229,50 @@ export const ALLOWED_PATHS = [
   'adrenaline',
   'labs',
   'otto',
+  'techibee',
+  'xataka85',
+  'heise85',
+  'parlonscyber',
+  'awde85',
+  'priority-offer-em',
+  'gaito',
+  'fabio',
+  'suneja',
+  'techiq',
+  'satish',
+  'jignesh',
+  'gyan',
+  'davidtech',
+  'gpuk85',
+  'techontrend',
+  'manostry',
+  'igraal85',
+  'shoop85',
+  'voucher85',
+  'isa',
+  'slackjeff',
+  'milan',
+  'ks',
+  'aorus',
+  'mithun',
+  'lapaastech',
+  'caleel',
+  'entropywse',
+  'techdog',
+  'havefun',
+  'gui',
+  'draxerdr',
+  'gctech',
+  'techjunkies',
+  'gpes87',
+  'gpit87',
+  'ruhez',
+  'gadgetsone',
+  'ansh',
+  'nexgen',
+  'mazther',
+  'c4tech',
+  'techiefan',
 ];
 
 export const ENFORCED_LOCALE: Record<string, string> = {
@@ -271,6 +315,8 @@ export const ENFORCED_LOCALE: Record<string, string> = {
   marko: 'en',
   gamermeld: 'en',
   danalove: 'en',
+  gpuk85: 'en',
+  voucher85: 'en',
 
   // de
   aimentors: 'de',
@@ -298,6 +344,11 @@ export const ENFORCED_LOCALE: Record<string, string> = {
   mobiflip: 'de',
   alextbg: 'de',
   julian: 'de',
+  heise85: 'de',
+  awde85: 'de',
+  igraal85: 'de',
+  shoop85: 'de',
+  entropywse: 'de',
 
   // es
   alejavi: 'es',
@@ -325,6 +376,13 @@ export const ENFORCED_LOCALE: Record<string, string> = {
   robot: 'es',
   alaniz: 'es',
   hixec: 'es',
+  xataka85: 'es',
+  davidtech: 'es',
+  isa: 'es',
+  draxerdr: 'es',
+  gctech: 'es',
+  gpes87: 'es',
+  mazther: 'es',
 
   // fr
   benjamin: 'fr',
@@ -338,6 +396,7 @@ export const ENFORCED_LOCALE: Record<string, string> = {
   overfl0w: 'fr',
   qinhui: 'fr',
   visionia: 'fr',
+  parlonscyber: 'fr',
 
   // it
   alessandro: 'it',
@@ -355,6 +414,10 @@ export const ENFORCED_LOCALE: Record<string, string> = {
   tdit85: 'it',
   gpit85: 'it',
   otto: 'it',
+  gaito: 'it',
+  fabio: 'it',
+  caleel: 'it',
+  gpit87: 'it',
 
   // zh
   madmoneylabs: 'zh',
@@ -363,6 +426,8 @@ export const ENFORCED_LOCALE: Record<string, string> = {
   ahui: 'zh-tw',
   kocpc: 'zh-tw',
   pijun: 'zh-tw',
+  techdog: 'zh-tw',
+  havefun: 'zh-tw',
 
   //pt-br
   tdpt85: 'pt-br',
@@ -378,6 +443,8 @@ export const ENFORCED_LOCALE: Record<string, string> = {
   darlan: 'pt-br',
   adrenaline: 'pt-br',
   labs: 'pt-br',
+  slackjeff: 'pt-br',
+  gui: 'pt-br',
 };
 
 export const ALTERNATE_RECOMENDATED_PLAN_PATHS = new Set<string>([]);
@@ -410,12 +477,30 @@ export const ALTERNATIVE_IMAGES_PATHS = new Set<string>([
   'simon42',
   'ition',
   'luca',
+  'pietro',
+  'gaito',
+  'otto',
 ]);
 export const ONLY_ULTIMATE_PLANS_PATHS = new Set<string>(['ultimate']);
 export const ULTIMATE_PREMIUM_PLANS_PATHS = new Set<string>([]);
 export const ANNUAL_PLANS_PATHS = new Set<string>(['annual', 'ultimate']);
 export const ANNUAL_FIRST_PLANS_PATHS = new Set<string>(['utsav', 'nextuniverz', 'thelinuxexp',]);
 export const LIFETIME_PLANS_PATHS = new Set<string>(['lifetime', 'einfach']);
+export const COUNTRY_FALLBACK_PATHS = new Set<string>([
+  'peter',
+  'douglas',
+  'decodificandoti',
+  'negocios',
+  'lucas',
+  'youensina',
+  'attilio',
+  'diolinux',
+  'ondeeuclico',
+  'darlan',
+  'adrenaline',
+  'labs',
+  'slackjeff',
+]);
 export const URGENT_CHECKOUT_PATHS = new Set<string>([
   'bjoern',
   'heisect',
@@ -457,6 +542,12 @@ export const URGENT_CHECKOUT_PATHS = new Set<string>([
   'howmation',
   'dinamotech',
   'pietro',
+  'gyan',
+  'gaito',
+  'otto',
+  'fabio',
+  'caleel',
+  'entropywse',
 ]);
 export const ANNUAL_DISCOUNT_PLANS_PATHS = new Set<string>([
   'adi4u',
@@ -634,6 +725,50 @@ export const ANNUAL_DISCOUNT_PLANS_PATHS = new Set<string>([
   'adrenaline',
   'labs',
   'otto',
+  'techibee',
+  'xataka85',
+  'heise85',
+  'parlonscyber',
+  'awde85',
+  'priority-offer-em',
+  'gaito',
+  'fabio',
+  'suneja',
+  'techiq',
+  'satish',
+  'jignesh',
+  'gyan',
+  'davidtech',
+  'gpuk85',
+  'techontrend',
+  'manostry',
+  'igraal85',
+  'shoop85',
+  'voucher85',
+  'isa',
+  'slackjeff',
+  'milan',
+  'ks',
+  'aorus',
+  'mithun',
+  'lapaastech',
+  'caleel',
+  'entropywse',
+  'techdog',
+  'havefun',
+  'gui',
+  'draxerdr',
+  'gctech',
+  'techjunkies',
+  'gpes87',
+  'gpit87',
+  'ruhez',
+  'gadgetsone',
+  'ansh',
+  'nexgen',
+  'mazther',
+  'c4tech',
+  'techiefan',
 ]);
 
 export const COUPON_CODES = {
@@ -863,6 +998,50 @@ export const COUPON_CODES = {
   adrenaline: PromoCodeName.adrenaline,
   labs: PromoCodeName.labs,
   otto: PromoCodeName.otto,
+  techibee: PromoCodeName.techibee,
+  xataka85: PromoCodeName.xataka85,
+  heise85: PromoCodeName.heise85,
+  parlonscyber: PromoCodeName.parlonscyber,
+  awde85: PromoCodeName.awde85,
+  'priority-offer-em': PromoCodeName.plbf90,
+  gaito: PromoCodeName.gaito,
+  fabio: PromoCodeName.fabio,
+  suneja: PromoCodeName.suneja,
+  techiq: PromoCodeName.techiq,
+  satish: PromoCodeName.satish,
+  jignesh: PromoCodeName.jignesh,
+  gyan: PromoCodeName.gyan,
+  davidtech: PromoCodeName.davidtech,
+  gpuk85: PromoCodeName.gpuk85,
+  techontrend: PromoCodeName.techontrend,
+  manostry: PromoCodeName.manostry,
+  igraal85: PromoCodeName.igraal85,
+  shoop85: PromoCodeName.shoop85,
+  voucher85: PromoCodeName.voucher85,
+  isa: PromoCodeName.isa,
+  slackjeff: PromoCodeName.slackjeff,
+  milan: PromoCodeName.milan,
+  ks: PromoCodeName.ks,
+  aorus: PromoCodeName.aorus,
+  mithun: PromoCodeName.mithun,
+  lapaastech: PromoCodeName.lapaastech,
+  caleel: PromoCodeName.caleel,
+  entropywse: PromoCodeName.entropywse,
+  techdog: PromoCodeName.techdog,
+  havefun: PromoCodeName.havefun,
+  gui: PromoCodeName.gui,
+  draxerdr: PromoCodeName.draxerdr,
+  gctech: PromoCodeName.gctech,
+  techjunkies: PromoCodeName.techjunkies,
+  gpes87: PromoCodeName.gpes87,
+  gpit87: PromoCodeName.gpit87,
+  ruhez: PromoCodeName.ruhez,
+  gadgetsone: PromoCodeName.gadgetsone,
+  ansh: PromoCodeName.ansh,
+  nexgen: PromoCodeName.nexgen,
+  mazther: PromoCodeName.mazther,
+  c4tech: PromoCodeName.c4tech,
+  techiefan: PromoCodeName.techiefan,
 };
 
 interface OfferConfig {
@@ -881,7 +1060,9 @@ interface OfferConfig {
   isBpdrive: boolean;
   requireAnnualDiscount?: boolean;
   isPrivacyTutor: boolean;
+  isPriorityHero: boolean;
   redirectToUrgentCheckout: boolean;
+  countryFallback: boolean;
 }
 
 export const useOfferConfig = (pathname: string): OfferConfig => {
@@ -905,7 +1086,9 @@ export const useOfferConfig = (pathname: string): OfferConfig => {
         isBpdrive: false,
         requireAnnualDiscount: false,
         isPrivacyTutor: false,
+        isPriorityHero: false,
         redirectToUrgentCheckout: false,
+        countryFallback: false,
       };
     }
 
@@ -921,8 +1104,10 @@ export const useOfferConfig = (pathname: string): OfferConfig => {
     const isWpcdrive = selectedPathname === 'wpcdrive';
     const isBpdrive = selectedPathname === 'bpdrive';
     const isPrivacyTutor = selectedPathname === 'privacytutor';
+    const isPriorityHero = selectedPathname === 'priority-offer-em';
     const requireAnnualDiscount = ANNUAL_DISCOUNT_PLANS_PATHS.has(selectedPathname);
     const redirectToUrgentCheckout = URGENT_CHECKOUT_PATHS.has(selectedPathname);
+    const countryFallback = COUNTRY_FALLBACK_PATHS.has(selectedPathname);
 
     const alternativeImages = ALTERNATIVE_IMAGES_PATHS.has(selectedPathname)
       ? selectedPathname
@@ -943,8 +1128,10 @@ export const useOfferConfig = (pathname: string): OfferConfig => {
       isWpcdrive,
       isBpdrive,
       isPrivacyTutor,
+      isPriorityHero,
       requireAnnualDiscount,
       redirectToUrgentCheckout,
+      countryFallback,
     };
   }, [pathname]);
 };

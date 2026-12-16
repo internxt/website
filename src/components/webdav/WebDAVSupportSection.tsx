@@ -99,7 +99,7 @@ export const WebDAVSupportSection = ({
             products={products}
             loadingCards={loadingCards}
             onCheckoutButtonClicked={onCheckoutButtonClicked}
-            popularPlanBySize="5TB"
+            popularPlanBySize="3TB"
             sectionDetails="bg-white lg:py-20"
             hideFreeCard
             backgroundGradientColor="linear-gradient(360deg, #F4F8FF 0%, #FFFFFF 100%)"

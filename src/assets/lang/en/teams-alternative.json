@@ -24,7 +24,7 @@
         "Open-source",
         "Videos encrypted on your device",
         "Yes",
-        "Competitive, no hidden costs, up to 5TB",
+        "Competitive, no hidden costs, up to 3TB",
         "Drive, VPN, Antivirus, Cleaner, Meet, Mail, and more",
         "Regular security audits",
         "Yes",
@@ -83,7 +83,7 @@
           },
           {
             "title": "Lifetime plans",
-            "description": "Avoid repeated subscriptions with a one-time payment for plans up to 5TB. Access our services forever for 85% off."
+            "description": "Avoid repeated subscriptions with a one-time payment for plans up to 3TB. Access our services forever for 85% off."
           }
         ]
       },
@@ -153,7 +153,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "FaqSection": {

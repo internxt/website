@@ -17,6 +17,21 @@
     "lifetimeSubtitle2": "em todos os planos vitalícios",
     "claimDeal": "Garantir oferta"
   },
+  "PriorityHeroSection": {
+    "products": {
+      "drive": "Drive",
+      "antivirus": "Antivirus",
+      "cleaner": "Cleaner",
+      "vpn": "VPN",
+      "meet": "Meet",
+      "mail": "Mail",
+      "ai": "AI"
+    },
+    "title": "Você está na **lista prioritária** da Black Friday.",
+    "description": "Desbloqueie o acesso antecipado à nossa maior oferta de Black Friday do ano antes de todo mundo: armazenamento na nuvem criptografado pós-quântico e toda a nossa suíte de privacidade com {{discount}}% de desconto.",
+    "subtitle": "Ganhe {{discount}}% de desconto",
+    "claimDeal": "Garantir oferta"
+  },
   "ReviewSection": {
     "forbes": "A Internxt consolida sua posição como alternativa europeia às gigantes da tecnologia",
     "deloitte": "Recebeu o prêmio Deloitte Fast 50, que reconhece as empresas de crescimento mais rápido",
@@ -53,8 +68,8 @@
     "cta": "Aceitar convite"
   },
   "ctaSection2": {
-    "title": "Entre os planos vitalícios da Internxt: qual devo escolher? 1 TB, 3 TB ou 5 TB?",
-    "description": "Todos os nossos planos oferecem tudo o que você precisa para armazenar seus arquivos com privacidade na nuvem. Se você quer privacidade completa, gerenciamento avançado na nuvem e todos os recursos da Internxt, como o Meet e o Mail, o plano Ultimate de 5 TB é a melhor escolha para controle total e máxima privacidade.",
+    "title": "Entre os planos vitalícios da Internxt: qual devo escolher? 1 TB, 2 TB ou 3 TB?",
+    "description": "Todos os nossos planos oferecem tudo o que você precisa para armazenar seus arquivos com privacidade na nuvem. Se você quer privacidade completa, gerenciamento avançado na nuvem e todos os recursos da Internxt, como o Meet e o Mail, o plano Ultimate de 3 TB é a melhor escolha para controle total e máxima privacidade.",
     "descriptionWithoutDisocunt": "Experimente a privacidade digital completa com a Internxt",
     "cta": "Escolher plano"
   },
@@ -100,7 +115,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "FeaturesSection": {

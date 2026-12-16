@@ -126,7 +126,7 @@ const Drive = ({
                 products={products}
                 loadingCards={loadingCards}
                 onCheckoutButtonClicked={onCheckoutButtonClicked}
-                popularPlanBySize="5TB"
+                popularPlanBySize="3TB"
                 sectionDetails="bg-neutral-17 lg:py-20"
                 hideFreeCard
         />

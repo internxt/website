@@ -24,7 +24,7 @@
         "Open-source",
         "Privacy totale per impostazione predefinita",
         "Audit di sicurezza regolari",
-        "Gratis, archiviazione a vita fino a 5TB",
+        "Gratis, archiviazione a vita fino a 3TB",
         "Sede in Europa (Spagna)",
         "Non raccogliamo né vendiamo dati",
         "Non può mai accedere ai tuoi file",
@@ -95,7 +95,7 @@
           },
           {
             "title": "Piani a vita",
-            "description": "Ottieni fino a 5TB con un pagamento unico e lo {{percentage}}% di sconto."
+            "description": "Ottieni fino a 3TB con un pagamento unico e lo {{percentage}}% di sconto."
           }
         ]
       },
@@ -166,7 +166,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "FaqSection": {

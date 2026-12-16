@@ -82,7 +82,7 @@
   {
     "id": "lifetime",
     "title": "Internxt 終身方案 – 終身隱私的安全雲端儲存！",
-    "description": "Internxt 終身方案：一次付款，永久獲得 1TB、2TB 或 5TB 的安全雲端儲存。註冊或升級至 Internxt 終身方案，享受終身隱私！僅限有限時間。"
+    "description": "Internxt 終身方案：一次付款，永久獲得 1TB、2TB 或 3TB 的安全雲端儲存。註冊或升級至 Internxt 終身方案，享受終身隱私！僅限有限時間。"
   },
   {
     "id": "partner-discount",
@@ -118,6 +118,16 @@
     "id": "cyber-week",
     "title": "Internxt – 2026年網路週優惠",
     "description": "Internxt 2026年網路週 – 雲端儲存、防毒軟體、清理工具、VPN、Meet 和 Mail 享 90% 折扣。"
+  },
+  {
+    "id": "cyber-week-cloud-storage",
+    "title": "Internxt 網路週雲端儲存優惠",
+    "description": "透過 Internxt 網路週雲端儲存優惠大省一筆！Drive、VPN、Meet、Mail、Photos 等等！"
+  },
+  {
+    "id": "cyber-week-personal-cloud-storage",
+    "title": "Internxt 網路週雲端儲存優惠",
+    "description": "透過 Internxt 網路週雲端儲存優惠大省一筆！Drive、VPN、Meet、Mail、Photos 等等！"
   },
   {
     "id": "black-friday-cloud-storage",
@@ -417,7 +427,7 @@
   {
     "id": "special-offer",
     "title": "特別優惠 — Internxt",
-    "description": "以獨家80%折扣獲取 Internxt 的年度和終身方案。享受隱私和安全，提供高達10TB的儲存空間。"
+    "description": "以獨家80%折扣獲取 Internxt 的年度和終身方案。享受隱私和安全，提供高達3TB的儲存空間。"
   },
   {
     "id": "file-compressor",

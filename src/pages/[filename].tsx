@@ -1,7 +1,9 @@
+import { useEffect } from 'react';
 /* eslint-disable @typescript-eslint/no-non-null-assertion */
 import Layout from '@/components/layout/Layout';
 import Footer from '@/components/layout/footers/Footer';
 import usePricing from '@/hooks/usePricing';
+import { currencyService } from '@/services/currency.service';
 import Navbar from '@/components/layout/navbars/Navbar';
 import { FooterText, MetatagsDescription, NavigationBarText } from '@/assets/types/layout/types';
 import HeroSection from '@/components/partnersTemplate/HeroSection';
@@ -81,9 +83,15 @@ function CombinedSpecialOffer({
     isWpcdrive,
     isBpdrive,
     isPrivacyTutor,
+    isPriorityHero,
     requireAnnualDiscount,
     redirectToUrgentCheckout,
+    countryFallback,
   } = useOfferConfig(pathname);
+
+  useEffect(() => {
+    if (countryFallback) void currencyService.getCountry(true);
+  }, [countryFallback]);
 
   const {
     products,
@@ -98,7 +106,7 @@ function CombinedSpecialOffer({
   });
 
 
-  const ultimatePlan = products?.individuals?.[Interval.Year]?.find((plan: any) => plan.storage === '5TB');
+  const ultimatePlan = products?.individuals?.[Interval.Year]?.find((plan: any) => plan.storage === '3TB');
 
   usePathRedirect(selectedPathname);
 
@@ -158,7 +166,7 @@ function CombinedSpecialOffer({
       robots={
         pathname === 'world-backup-day' || pathname === 'earth-day' || pathname === 'drop-offer'
          || pathname === 'offerblogen' || pathname === 'offerbloges' || pathname === 'offerblogde'
-         || pathname === 'offerblogfr'
+         || pathname === 'offerblogfr' || pathname === 'priority-offer-em'
           ? 'noindex,follow'
           : undefined
       }
@@ -174,7 +182,7 @@ function CombinedSpecialOffer({
       />
 
       <HeroSection
-        textContent={langJson.HeroSection}
+        textContent={isPriorityHero ? langJson.PriorityHeroSection : langJson.HeroSection}
         percentOff={percentOff}
         darkMode={isDarkMode}
         image={alternativeImages}
@@ -216,7 +224,7 @@ function CombinedSpecialOffer({
           products={products}
           loadingCards={false}
           onCheckoutButtonClicked={onCheckoutButtonClicked}
-          popularPlanBySize="5TB"
+          popularPlanBySize="3TB"
           sectionDetails={`${themeClasses.sectionBg} lg:py-20`}
           hideFreeCard
           darkMode={isDarkMode}

@@ -120,7 +120,7 @@
           },
           {
             "title": "Subscription based",
-            "description": "14% more expensive 5TB plans, and only offers monthly or annual subscriptions."
+            "description": "More expensive plans, and only offers monthly or annual subscriptions."
           }
         ]
       }
@@ -154,7 +154,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "HorizontalScrollableSection": {

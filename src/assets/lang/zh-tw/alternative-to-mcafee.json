@@ -24,7 +24,7 @@
         "開源",
         "端到端加密",
         "極簡數據採集",
-        "免費，高達 5TB 的終身儲存空間",
+        "免費，高達 3TB 的終身儲存空間",
         "Internxt AI、Drive、VPN, Antivirus、Cleaner, Meet、Mail 和 Send",
         "定期安全審計",
         "極低系統佔用",
@@ -161,7 +161,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "FaqSection": {

@@ -95,7 +95,7 @@
           },
           {
             "title": "Lifetime-Pläne",
-            "description": "Vermeiden Sie Abos mit einer Einmalzahlung für Pläne bis zu 5TB. Nutzen Sie unsere Dienste für immer mit {{discount}}% Rabatt."
+            "description": "Vermeiden Sie Abos mit einer Einmalzahlung für Pläne bis zu 3TB. Nutzen Sie unsere Dienste für immer mit {{discount}}% Rabatt."
           }
         ]
       },
@@ -165,7 +165,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "FaqSection": {

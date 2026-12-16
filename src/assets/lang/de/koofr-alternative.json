@@ -24,7 +24,7 @@
         "Open-Source",
         "AES-256 und Kyber-512",
         "Ja",
-        "Wettbewerbsfähig, beinhaltet die gesamte Produkt-Suite, bis zu 5TB",
+        "Wettbewerbsfähig, beinhaltet die gesamte Produkt-Suite, bis zu 3TB",
         "Drive, VPN, Antivirus, Cleaner, Meet, Mail und mehr",
         "Regelmäßige Sicherheits-Audits",
         "Ja",
@@ -56,7 +56,7 @@
       ],
       "descriptions": [
         "Nicht alle Dateien, die Sie mit Koofr Cloud-Speicher speichern, sind mit Zero-Knowledge-Verschlüsselung geschützt. Nur Dateien, die Sie manuell in den Koofr Vault verschieben, sind Ende-zu-Ende verschlüsselt, während alles andere in Ihrem regulären Cloud-Speicher dem Anbieter über die serverseitige Verschlüsselung zugänglich ist.",
-        "Die Lifetime-Pläne von Koofr sind auf 1TB beschränkt, die nicht stapelbar sind, oder jährliche Pläne von bis zu 20TB zu 1.428,20 €/Jahr. Für die gleichen Kosten wie Koofrs jährlicher 5TB-Plan erhalten Sie 5TB Lifetime-Speicher mit Internxt, plus Zugang zu Meet, Mail, Dateiversionierung, VPN und mehr. Kombinieren Sie für vollständigen Online-Datenschutz die komplette Datenschutzausstattung von Internxt mit seiner umfassenden Produkt-Suite.",
+        "Die Lifetime-Pläne von Koofr sind auf 1TB beschränkt, die nicht stapelbar sind, oder jährliche Pläne von bis zu 20TB zu 1.428,20 €/Jahr. Für die gleichen Kosten wie Koofrs jährlicher 5TB-Plan erhalten Sie 3TB Lifetime-Speicher mit Internxt, plus Zugang zu Meet, Mail, Dateiversionierung, VPN und mehr. Kombinieren Sie für vollständigen Online-Datenschutz die komplette Datenschutzausstattung von Internxt mit seiner umfassenden Produkt-Suite.",
         "Koofr verwendet die Industriestandard-Verschlüsselung AES-256. Dieses Verschlüsselungsmodell könnte bald veraltet sein, da das Aufkommen von Post-Quanten-Computern aktuelle Verschlüsselungsmodelle, die von Koofr und anderen verwendet werden, brechen könnte. Internxt verwendet Post-Quanten-Verschlüsselung (Kyber-512).",
         "Koofr bietet Cloud-Speicher für bis zu 20TB, der 10 Koofr-Safeboxen, Versionierung und Passwortschutz beinhaltet. Wenn Sie jedoch Zero-Knowledge-Verschlüsselung für alle Dateien in der Cloud sowie eine vollständige Datenschutz-Suite zum Schutz Ihres Geräts, Ihrer Internetverbindung und mehr wünschen, ist Internxt eine umfassendere Alternative zu Koofr."
       ]
@@ -83,7 +83,7 @@
           },
           {
             "title": "Lifetime-Pläne",
-            "description": "Mehrere Lifetime-Pläne bis zu 5TB, einschließlich Zugang zu VPN, Meet, Cleaner und mehr. Nutzen Sie diese Dienste für immer mit 85% Rabatt."
+            "description": "Mehrere Lifetime-Pläne bis zu 3TB, einschließlich Zugang zu VPN, Meet, Cleaner und mehr. Nutzen Sie diese Dienste für immer mit 85% Rabatt."
           }
         ]
       },
@@ -153,7 +153,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "FaqSection": {

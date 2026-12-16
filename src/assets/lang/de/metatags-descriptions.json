@@ -92,7 +92,7 @@
   {
     "id": "lifetime",
     "title": "Internxt Lifetime-Pläne – Sicherer Cloud-Speicher ein Leben lang!",
-    "description": "Internxt Lifetime Deal: Einmal zahlen und 1TB, 2TB oder 5TB sicheren Cloud-Speicher für immer erhalten."
+    "description": "Internxt Lifetime Deal: Einmal zahlen und 1TB, 2TB oder 3TB sicheren Cloud-Speicher für immer erhalten."
   },
   {
     "id": "partner-discount",
@@ -123,6 +123,16 @@
     "id": "cyber-week",
     "title": "Internxt – Cyber Week Angebot 2026",
     "description": "Cyber Week Internxt 2026 - 90 % Rabatt auf Cloud-Speicher, Antivirus, Cleaner, VPN, Meet und Mail."
+  },
+  {
+    "id": "cyber-week-cloud-storage",
+    "title": "Internxt Cyber Week Cloud-Speicher-Angebot",
+    "description": "Sparen Sie groß mit den Cyber Week Cloud-Speicher-Angeboten von Internxt! Drive, VPN, Meet, Mail, Photos und vieles mehr!"
+  },
+  {
+    "id": "cyber-week-personal-cloud-storage",
+    "title": "Internxt Cyber Week Cloud-Speicher-Angebot",
+    "description": "Sparen Sie groß mit den Cyber Week Cloud-Speicher-Angeboten von Internxt! Drive, VPN, Meet, Mail, Photos und vieles mehr!"
   },
   {
     "id": "black-friday-cloud-storage",
@@ -247,7 +257,7 @@
   {
     "id": "special-offer",
     "title": "Sonderangebot — Internxt",
-    "description": "Erhalten Sie Internxt-Jahres- und Lifetime-Tarife mit einem exklusiven 80 % Rabatt. Genießen Sie Privatsphäre und Sicherheit mit bis zu 10 TB Speicherplatz."
+    "description": "Erhalten Sie Internxt-Jahres- und Lifetime-Tarife mit einem exklusiven 80 % Rabatt. Genießen Sie Privatsphäre und Sicherheit mit bis zu 3 TB Speicherplatz."
   },
   {
     "id": "file-compressor",

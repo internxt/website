@@ -133,7 +133,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "SemanticAccordion": {
@@ -148,7 +148,7 @@
       {
         "question": "In welchem Tarif ist Internxt Fotos enthalten?",
         "answer": [
-          "Internxt Fotos ist in allen Ultimate-Jahres- und Lifetime-Tarifen enthalten. Damit erhalten Sie außerdem Zugriff auf 5 TB Cloud-Speicher und unsere gesamte Privacy-Suite."
+          "Internxt Fotos ist in allen Ultimate-Jahres- und Lifetime-Tarifen enthalten. Damit erhalten Sie außerdem Zugriff auf 3 TB Cloud-Speicher und unsere gesamte Privacy-Suite."
         ]
       },
       {

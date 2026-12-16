@@ -16,9 +16,9 @@
         ]
       },
       "feature2": {
-        "title": "高达 5TB 的存储空间",
+        "title": "高达 3TB 的存储空间",
         "description": [
-          "再也不用担心存储限制。享受高达 5TB 的空间来存放您所有的合同、电子表格、演示文稿等。随时根据需要轻松升级您的套餐。"
+          "再也不用担心存储限制。享受高达 3TB 的空间来存放您所有的合同、电子表格、演示文稿等。随时根据需要轻松升级您的套餐。"
         ]
       },
       "feature3": {
@@ -147,7 +147,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "SemanticAccordion": {

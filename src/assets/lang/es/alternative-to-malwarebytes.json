@@ -24,7 +24,7 @@
         "Código abierto",
         "Cifrado de extremo a extremo",
         "Mínima información recopilada",
-        "Gratis, almacenamiento de por vida hasta 5TB",
+        "Gratis, almacenamiento de por vida hasta 3TB",
         "Internxt AI, Drive, VPN, Antivirus, Cleaner, Meet, Mail y Send",
         "Auditorías de seguridad periódicas",
         "Bajo impacto en el sistema",
@@ -166,7 +166,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "FaqSection": {

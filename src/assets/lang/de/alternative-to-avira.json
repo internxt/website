@@ -24,7 +24,7 @@
         "Open-Source",
         "Volle Privatsphäre standardmäßig",
         "Regelmäßige Sicherheitsaudits",
-        "Kostenlos, lebenslanger Speicher bis zu 5 TB",
+        "Kostenlos, lebenslanger Speicher bis zu 3 TB",
         "Sitz in Europa (Spanien)",
         "Wir sammeln oder verkaufen keine Daten",
         "Niemand kann jemals auf Ihre Dateien zugreifen",
@@ -95,7 +95,7 @@
           },
           {
             "title": "Lebenslange Pläne",
-            "description": "Sichern Sie sich bis zu 5 TB Speicherplatz mit einer Einmalzahlung und {{percentage}}% Rabatt."
+            "description": "Sichern Sie sich bis zu 3 TB Speicherplatz mit einer Einmalzahlung und {{percentage}}% Rabatt."
           }
         ]
       },
@@ -166,7 +166,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "FaqSection": {

@@ -2,23 +2,26 @@ import { useRouter } from 'next/router';
 import { CaretRight } from '@phosphor-icons/react';
 import Link from 'next/link';
 import { ROUTES_WITH_OWN_PAGES } from '@/constants';
+import { Campaign } from '@/lib/helpers/campaigns';
 import { COUPON_CODES } from '@/hooks/useAffiliatesCampaignOfferConfig';
+import { formatText } from '@/components/utils/format-text';
 
 interface TopBannerProps {
   isBannerFixed?: boolean;
   lang?: string;
+  campaign: Campaign;
 }
 
-const TopBanner = ({ isBannerFixed, lang: pageLang }: TopBannerProps) => {
+const TopBanner = ({ isBannerFixed, lang: pageLang, campaign }: TopBannerProps) => {
   const router = useRouter();
   const lang = pageLang ?? router.locale;
-  const bannersJson = require(`@/assets/lang/${lang}/banners.json`);
-  const textContent = bannersJson.TopBarBanner;
-  const title = router.query.filename === 'cwcmrec90' ? textContent.cyberWeekTitle : textContent.title;
+  const langJson = require(`@/assets/lang/${lang}/banners.json`).TopBarBanner;
+  const textContent = formatText(langJson, langJson.campaigns[campaign] ?? langJson.campaigns.blackFriday);
   const routeWithOwnPages = ROUTES_WITH_OWN_PAGES.find((route) => router.pathname.startsWith(`/${route}`));
   const promoCode = [router.query.filename, router.query.coupon].find((code) => COUPON_CODES[code as string]);
   const couponQuery = promoCode ? `?coupon=${promoCode}` : '';
-  const bannerUrl = routeWithOwnPages ? `/${routeWithOwnPages}/black-friday-deals${couponQuery}` : '/black-friday';
+  const page = campaign === Campaign.CyberWeek ? 'cyber-week' : 'black-friday';
+  const bannerUrl = routeWithOwnPages ? `/${routeWithOwnPages}/${page}-deals${couponQuery}` : `/${page}`;
 
   return (
     <>
@@ -53,15 +56,10 @@ const TopBanner = ({ isBannerFixed, lang: pageLang }: TopBannerProps) => {
             <p className="mx-1 flex items-center justify-center gap-1 text-base font-semibold">
               <span>{title.normalText}</span>
             </p>
-            <Link
-              href={bannerUrl}
-              locale={lang}
-              id={'topBannerActionButton'}
-              className="flex cursor-pointer flex-row items-center "
-            >
-              <p className="text-base font-medium underline hover:no-underline">{title.cta}</p>
+            <span id={'topBannerActionButton'} className="flex cursor-pointer flex-row items-center ">
+              <p className="text-base font-medium underline hover:no-underline">{textContent.title.cta}</p>
               <CaretRight size={16} />
-            </Link>
+            </span>
           </div>
         </div>
       </Link>

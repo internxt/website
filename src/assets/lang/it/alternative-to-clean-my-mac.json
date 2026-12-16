@@ -24,7 +24,7 @@
         "Open-source",
         "Crittografia end-to-end",
         "Raccolta minima di dati",
-        "Gratis, archiviazione a vita fino a 5TB",
+        "Gratis, archiviazione a vita fino a 3TB",
         "Internxt AI, Drive, VPN, Antivirus, Cleaner, Meet, Mail e Send",
         "Audit di sicurezza regolari",
         "Pulizia intelligente senza perdite di dati vitali",
@@ -166,7 +166,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "FaqSection": {

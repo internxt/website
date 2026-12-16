@@ -108,7 +108,7 @@ const AntivirusPage = ({
     couponCodeForLifetime: PromoCodeName.antivirus,
   });
 
-  const ultimatePlan = products?.individuals?.[Interval.Year]?.find((plan: any) => plan.storage === '5TB');
+  const ultimatePlan = products?.individuals?.[Interval.Year]?.find((plan: any) => plan.storage === '3TB');
   const decimalDiscountForLifetime = lifetimeCoupon?.percentOff && 100 - lifetimeCoupon.percentOff;
 
   const handleClaimDealClick = (event: React.MouseEvent<HTMLDivElement>) => {

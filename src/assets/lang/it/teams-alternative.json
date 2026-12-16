@@ -24,7 +24,7 @@
         "Open-source",
         "Video crittografati sul tuo dispositivo",
         "Sì",
-        "Competitivo, nessun costo nascosto, fino a 5TB",
+        "Competitivo, nessun costo nascosto, fino a 3TB",
         "Drive, VPN, Antivirus, Cleaner, Meet, Mail e altro",
         "Audit di sicurezza regolari",
         "Sì",
@@ -83,7 +83,7 @@
           },
           {
             "title": "Piani a vita",
-            "description": "Evita abbonamenti ripetuti con un pagamento unico per piani fino a 5TB. Accedi ai nostri servizi per sempre con l'85% di sconto."
+            "description": "Evita abbonamenti ripetuti con un pagamento unico per piani fino a 3TB. Accedi ai nostri servizi per sempre con l'85% di sconto."
           }
         ]
       },
@@ -153,7 +153,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "FaqSection": {

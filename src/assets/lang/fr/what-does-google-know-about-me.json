@@ -260,8 +260,8 @@
       },
       "planStorage": {
         "essential": "1To",
-        "premium": "3To",
-        "ultimate": "5To"
+        "premium": "2To",
+        "ultimate": "3To"
       }
     }
   }

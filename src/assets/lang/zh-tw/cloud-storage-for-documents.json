@@ -16,9 +16,9 @@
         ]
       },
       "feature2": {
-        "title": "高達 5TB 的儲存空間",
+        "title": "高達 3TB 的儲存空間",
         "description": [
-          "再也不用擔心儲存限制。享受高達 5TB 的空間來存放您所有的合同、電子試算表、簡報等。隨時根據需要輕鬆升級您的套餐。"
+          "再也不用擔心儲存限制。享受高達 3TB 的空間來存放您所有的合同、電子試算表、簡報等。隨時根據需要輕鬆升級您的套餐。"
         ]
       },
       "feature3": {
@@ -147,7 +147,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "SemanticAccordion": {

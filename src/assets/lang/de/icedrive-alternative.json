@@ -24,7 +24,7 @@
         "Open-Source",
         "AES-256 und Kyber-512",
         "Ja",
-        "Wettbewerbsfähig, beinhaltet die gesamte Produkt-Suite, bis zu 5TB",
+        "Wettbewerbsfähig, beinhaltet die gesamte Produkt-Suite, bis zu 3TB",
         "Drive, VPN, Antivirus, Cleaner, Meet, Mail und mehr",
         "Regelmäßige Sicherheits-Audits",
         "Ja",
@@ -95,7 +95,7 @@
           },
           {
             "title": "Lifetime-Pläne",
-            "description": "Lifetime-Pläne bis zu 5TB, einschließlich Zugang zu VPN, Meet, Cleaner und mehr. Nutzen Sie diese Dienste für immer mit {{discount}}% Rabatt."
+            "description": "Lifetime-Pläne bis zu 3TB, einschließlich Zugang zu VPN, Meet, Cleaner und mehr. Nutzen Sie diese Dienste für immer mit {{discount}}% Rabatt."
           }
         ]
       },
@@ -165,7 +165,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "FaqSection": {

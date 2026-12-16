@@ -6,9 +6,8 @@ import { PromoCodeName } from '@/lib/types';
 const DriveEmLP = (props: DriveTemplateProps) => (
   <DriveTemplate
     {...props}
-    couponCode={PromoCodeName.OFFSUB}
-    couponCodeForLifetime={PromoCodeName.OFFLFT}
-    hidePriceTable
+    couponCode={PromoCodeName.FreePlanUpsell}
+    couponCodeForLifetime={PromoCodeName.FreePlanUpsell}
     robots="noindex,follow"
   />
 );

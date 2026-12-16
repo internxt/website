@@ -36,7 +36,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     },
     "ctaCompare": "Confronta tutti i piani"
   },
@@ -87,7 +87,7 @@
           },
           {
             "id": "storage_Ultimate",
-            "name": "5TB",
+            "name": "3TB",
             "avalability": {
               "Essential": false,
               "Premium": false,
@@ -458,7 +458,7 @@
       {
         "question": "Cosa sono i piani lifetime di Internxt?",
         "answer": [
-          "Offriamo piani lifetime che puoi acquistare dal nostro sito web. Questi ti garantiscono accesso a vita ai nostri piani, con un pagamento unico. Goditi fino a 5 TB di archiviazione a vita con un pagamento unico."
+          "Offriamo piani lifetime che puoi acquistare dal nostro sito web. Questi ti garantiscono accesso a vita ai nostri piani, con un pagamento unico. Goditi fino a 3 TB di archiviazione a vita con un pagamento unico."
         ]
       },
       {
@@ -517,7 +517,7 @@
       {
         "question": "Internxt ha piani a vita?",
         "answer": [
-          "Offriamo piani a vita che puoi acquistare dal nostro sito web. Questi ti danno accesso a vita ai nostri piani, con fino a 10TB di spazio per un pagamento unico."
+          "Offriamo piani a vita che puoi acquistare dal nostro sito web. Questi ti danno accesso a vita ai nostri piani, con fino a 3TB di spazio per un pagamento unico."
         ]
       },
       {

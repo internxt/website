@@ -90,7 +90,7 @@
           },
           {
             "title": "終身方案",
-            "description": "透過一次性支付最高 5TB 的方案來避免重複訂閱。以 {{discount}}% 的折扣永久享受服務。"
+            "description": "透過一次性支付最高 3TB 的方案來避免重複訂閱。以 {{discount}}% 的折扣永久享受服務。"
           }
         ]
       },
@@ -160,7 +160,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "FaqSection": {

@@ -51,7 +51,7 @@
       "titles": ["有限的设备保护", "存储空间较小", "缺乏后量子加密", "缺乏 Linux 支持"],
       "descriptions": [
         "Internxt 提供杀毒软件和清理器，确保您的设备免受恶意软件侵害并优化性能。这些核心安全功能目前在 Proton 账户中并不可用。",
-        "Proton Drive 个人用途最高仅提供 500GB。相比之下，Internxt 的方案最高可达 5TB，更适合大型项目或媒体库。",
+        "Proton Drive 个人用途最高仅提供 500GB。相比之下，Internxt 的方案最高可达 3TB，更适合大型项目或媒体库。",
         "Proton Drive 尚未实施后量子加密。如果没有 PQE，随着量子计算的发展，用户数据在未来可能无法抵御标准算法的破解。",
         "Proton Drive 缺乏原生的 Linux 支持。Internxt 为 Linux、WebDAV、Rclone 和 NAS 提供全面支持，为高级用户提供更多灵活性。"
       ]
@@ -90,7 +90,7 @@
           },
           {
             "title": "终身方案",
-            "description": "通过一次性支付最高 5TB 的方案来避免重复订阅。以 {{discount}}% 的折扣永久享受服务。"
+            "description": "通过一次性支付最高 3TB 的方案来避免重复订阅。以 {{discount}}% 的折扣永久享受服务。"
           }
         ]
       },
@@ -160,7 +160,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "FaqSection": {

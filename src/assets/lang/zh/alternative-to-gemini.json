@@ -24,7 +24,7 @@
         "开源",
         "是，在您的设备上加密",
         "从不",
-        "免费、年度和终身存储，最高可达 5TB",
+        "免费、年度和终身存储，最高可达 3TB",
         "Internxt AI, Drive, VPN, Antivirus, Cleaner, Meet, Mail 和 Send",
         "定期安全审计",
         "聊天内容绝不用于训练我们的 AI",
@@ -95,7 +95,7 @@
           },
           {
             "title": "免费且负担得起的计划",
-            "description": "Internxt AI 可免费使用，并可结合高达 5TB 的 Internxt Drive 终身计划。以 {{percentage}}% 的折扣永久使用我们的服务。"
+            "description": "Internxt AI 可免费使用，并可结合高达 3TB 的 Internxt Drive 终身计划。以 {{percentage}}% 的折扣永久使用我们的服务。"
           }
         ]
       },
@@ -166,7 +166,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "FaqSection": {

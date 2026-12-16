@@ -95,7 +95,7 @@
           },
           {
             "title": "Free and affordable plans",
-            "description": "Internxt is free to start and offers affordable lifetime plans up to 5TB. Access our full suite of privacy tools forever for {{percentage}}% off."
+            "description": "Internxt is free to start and offers affordable lifetime plans up to 3TB. Access our full suite of privacy tools forever for {{percentage}}% off."
           }
         ]
       },
@@ -166,7 +166,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "FaqSection": {

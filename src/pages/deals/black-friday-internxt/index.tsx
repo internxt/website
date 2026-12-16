@@ -1,6 +1,7 @@
 import { GetStaticPropsContext } from 'next';
 import { getDealsProps } from '@/lib/helpers/deals';
 import { PromoCodeName } from '@/lib/types';
+import { Campaign } from '@/lib/helpers/campaigns';
 import BlackFridayDealsTemplate from '../../../components/templates/blackFridayDealsTemplate';
 
 const BlackFridayPage = (props) => {
@@ -15,7 +16,7 @@ export async function getStaticProps(ctx: GetStaticPropsContext) {
       metatagsId: 'black-friday',
       couponCode: PromoCodeName.seolp,
       couponCodeForLifetime: PromoCodeName.seolp,
-      popularPlanSize: '5TB',
+      popularPlanSize: '3TB',
       moreDealsUrls: {
         card1: 'black-friday-internxt/bf-cloud-storage-deals',
         card2: 'black-friday-internxt/bf-personal-cloud-storage-deals',
@@ -23,6 +24,7 @@ export async function getStaticProps(ctx: GetStaticPropsContext) {
     },
     {
       jsonFileName: 'black-friday',
+      campaign: Campaign.BlackFriday,
     },
   );
 }

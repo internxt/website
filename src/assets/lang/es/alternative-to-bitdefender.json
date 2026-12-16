@@ -24,7 +24,7 @@
         "Código abierto",
         "Sí, cifrado en tu dispositivo",
         "Nunca",
-        "Gratis, almacenamiento de por vida hasta 5TB",
+        "Gratis, almacenamiento de por vida hasta 3TB",
         "Internxt AI, Drive, VPN, Antivirus, Cleaner, Meet, Mail y Send",
         "Auditorías de seguridad periódicas",
         "Los chats nunca se usan para entrenar nuestra IA",
@@ -95,7 +95,7 @@
           },
           {
             "title": "Planes gratuitos y asequibles",
-            "description": "Internxt AI es gratuito y se puede combinar con planes de por vida de Internxt Drive de hasta 5TB. Accede a nuestros servicios para siempre con un {{percentage}}% de descuento."
+            "description": "Internxt AI es gratuito y se puede combinar con planes de por vida de Internxt Drive de hasta 3TB. Accede a nuestros servicios para siempre con un {{percentage}}% de descuento."
           }
         ]
       },
@@ -166,7 +166,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "FaqSection": {

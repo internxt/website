@@ -70,7 +70,7 @@
       "descriptions": [
         "Internxt is the first cloud to implement post-quantum encryption (Kyber-512), future-proofing your data against quantum computer attacks that will break standard AES-256.",
         "Internxt goes beyond storage, offering a full ecosystem (VPN, Antivirus, Meet) to protect your device and online identity in one single secure subscription.",
-        "Unlike Filen, which has retired most Pro Lifetime plans, Internxt continues to offer affordable lifetime access for up to 5TB with a 30-day money-back guarantee."
+        "Unlike Filen, which has retired most Pro Lifetime plans, Internxt continues to offer affordable lifetime access for up to 3TB with a 30-day money-back guarantee."
       ]
     }
   },
@@ -95,7 +95,7 @@
           },
           {
             "title": "Flexible Lifetime Plans",
-            "description": "One-time payment for lifetime access up to 5TB. Stackable plans to expand storage as needed for {{percentage}}% off."
+            "description": "One-time payment for lifetime access up to 3TB. Stackable plans to expand storage as needed for {{percentage}}% off."
           }
         ]
       },
@@ -165,7 +165,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "FaqSection": {

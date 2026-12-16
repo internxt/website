@@ -31,6 +31,10 @@ export const CAMPAIGN_BY_PATH: Record<string, AffiliatesBlackFridayCampaign> = {
   gpesbf90: 'black-week',
   gpitbf90: 'black-week',
   chollobf90: 'black-week',
+  awbf90: 'black-week',
+  adslzone90: 'black-week',
+  gpukbf90: 'black-week',
+  voucherbf90: 'black-week',
 
   cyberweek90: 'cyber-week',
   cyberweekcn90: 'cyber-week',
@@ -39,12 +43,17 @@ export const CAMPAIGN_BY_PATH: Record<string, AffiliatesBlackFridayCampaign> = {
   heisecm90: 'cyber-week',
   xatakacm90: 'cyber-week',
   clubiccm90: 'cyber-week',
-  tdescm90: 'cyber-week',
-  tdptcm90: 'cyber-week',
-  tditcm90: 'cyber-week',
+  tdescw90: 'cyber-week',
+  tdptcw90: 'cyber-week',
+  tditcw90: 'cyber-week',
   gpescw90: 'cyber-week',
   gpitcw90: 'cyber-week',
   chollocw90: 'cyber-week',
+  awcw90: 'cyber-week',
+  gpukcw90: 'cyber-week',
+  igraalcw90: 'cyber-week',
+  shoopcw90: 'cyber-week',
+  vouchercw90: 'cyber-week',
 };
 
 export const COUPON_CODES: Record<string, PromoCodeName> = {
@@ -75,6 +84,10 @@ export const COUPON_CODES: Record<string, PromoCodeName> = {
   gpesbf90: PromoCodeName.gpesbf90,
   gpitbf90: PromoCodeName.gpitbf90,
   chollobf90: PromoCodeName.chollobf90,
+  awbf90: PromoCodeName.awbf90,
+  adslzone90: PromoCodeName.adslzone90,
+  gpukbf90: PromoCodeName.gpukbf90,
+  voucherbf90: PromoCodeName.voucherbf90,
 
   cyberweek90: PromoCodeName.cyberweek90,
   cyberweekcn90: PromoCodeName.cyberweekcn90,
@@ -83,31 +96,46 @@ export const COUPON_CODES: Record<string, PromoCodeName> = {
   heisecm90: PromoCodeName.heisecm90,
   xatakacm90: PromoCodeName.xatakacm90,
   clubiccm90: PromoCodeName.clubiccm90,
-  tdescm90: PromoCodeName.tdesbf90,
-  tdptcm90: PromoCodeName.tdptbf90,
-  tditcm90: PromoCodeName.tditbf90,
+  tdescw90: PromoCodeName.tdescw90,
+  tdptcw90: PromoCodeName.tdptcw90,
+  tditcw90: PromoCodeName.tditcw90,
   gpescw90: PromoCodeName.gpescw90,
   gpitcw90: PromoCodeName.gpitcw90,
   chollocw90: PromoCodeName.chollocw90,
+  awcw90: PromoCodeName.awcw90,
+  gpukcw90: PromoCodeName.gpukcw90,
+  igraalcw90: PromoCodeName.igraalcw90,
+  shoopcw90: PromoCodeName.shoopcw90,
+  vouchercw90: PromoCodeName.vouchercw90,
 };
 
 export const ENFORCED_LOCALE: Record<string, string> = {
   heisebm87: 'de',
   heisebf90: 'de',
   heisecm90: 'de',
+  awbf90: 'de',
+  awcw90: 'de',
+  igraalcw90: 'de',
+  shoopcw90: 'de',
+
+  gpukbf90: 'en',
+  gpukcw90: 'en',
+  voucherbf90: 'en',
+  vouchercw90: 'en',
 
   xatakabm87: 'es',
   xatakabf90: 'es',
   xatakacm90: 'es',
   tdesbm87: 'es',
   tdesbf90: 'es',
-  tdescm90: 'es',
+  tdescw90: 'es',
   gpesbm87: 'es',
   gpesbf90: 'es',
   gpescw90: 'es',
   chollobm87: 'es',
   chollobf90: 'es',
   chollocw90: 'es',
+  adslzone90: 'es',
 
   clubicbm87: 'fr',
   clubicbf90: 'fr',
@@ -115,14 +143,14 @@ export const ENFORCED_LOCALE: Record<string, string> = {
 
   tditbm87: 'it',
   tditbf90: 'it',
-  tditcm90: 'it',
+  tditcw90: 'it',
   gpitbm87: 'it',
   gpitbf90: 'it',
   gpitcw90: 'it',
 
   tdptbm87: 'pt-br',
   tdptbf90: 'pt-br',
-  tdptcm90: 'pt-br',
+  tdptcw90: 'pt-br',
 };
 
 export const METATAGS_ID_BY_CAMPAIGN: Record<AffiliatesBlackFridayCampaign, string> = {
@@ -135,7 +163,7 @@ export const ALLOWED_PATHS = Object.keys(CAMPAIGN_BY_PATH);
 
 export const HERO_IMAGE = '/images/black-friday/bf-cloud-storage.webp';
 
-export const POPULAR_PLAN_SIZE = '5TB';
+export const POPULAR_PLAN_SIZE = '3TB';
 
 interface AffiliatesCampaignOfferConfig {
   selectedPathname: string | null;

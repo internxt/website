@@ -39,7 +39,7 @@ const iconList: Record<string, Icon[]> = {
     Sparkle,
     VideoCamera,
   ],
-  '5TB': [
+  '3TB': [
     Database,
     CurrencyCircleDollar,
     LockSimple,
@@ -99,7 +99,7 @@ export const HorizontalPriceCard = ({
   const showDiscount = Boolean(hasDiscount) && 100 - decimalDiscountValue! >= MIN_DISCOUNT_PERCENT_TO_SHOW;
   const cardLabel =
     {
-      '5TB': contentText.productFeatures.planTypes.ultimate,
+      '3TB': contentText.productFeatures.planTypes.ultimate,
       '1TB': contentText.productFeatures.planTypes.essentials,
     }[storage] || null;
 

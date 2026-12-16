@@ -95,7 +95,7 @@
           },
           {
             "title": "Planos gratuitos e acessíveis",
-            "description": "Você começa a usar a Internxt gratuitamente e conta com planos vitalícios acessíveis de até 5TB. Tenha acesso para sempre ao nosso conjunto completo de ferramentas de privacidade com {{percentage}}% de desconto."
+            "description": "Você começa a usar a Internxt gratuitamente e conta com planos vitalícios acessíveis de até 3TB. Tenha acesso para sempre ao nosso conjunto completo de ferramentas de privacidade com {{percentage}}% de desconto."
           }
         ]
       },
@@ -166,7 +166,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "FaqSection": {

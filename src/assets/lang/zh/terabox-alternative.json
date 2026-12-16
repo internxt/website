@@ -24,7 +24,7 @@
         "开源",
         "在您的设备上加密",
         "是",
-        "极具竞争力，无隐藏费用，最高 5TB",
+        "极具竞争力，无隐藏费用，最高 3TB",
         "网盘、VPN、杀毒、清理器、会议、邮件等",
         "定期的安全审计",
         "是",
@@ -90,7 +90,7 @@
           },
           {
             "title": "终身方案",
-            "description": "一次性支付方案最高 5TB。享受 {{percentage}}% 折扣，永久使用我们的服务。"
+            "description": "一次性支付方案最高 3TB。享受 {{percentage}}% 折扣，永久使用我们的服务。"
           }
         ]
       },
@@ -160,7 +160,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "FaqSection": {

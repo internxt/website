@@ -24,7 +24,7 @@
         "开源",
         "在您的设备上加密",
         "是",
-        "价格有竞争力，无隐藏费用，最高 5TB",
+        "价格有竞争力，无隐藏费用，最高 3TB",
         "云盘 (Drive)、VPN、防病毒、清理工具 (Cleaner)、会议 (Meet)、邮件 (Mail) 等",
         "定期安全审计",
         "是",
@@ -90,7 +90,7 @@
           },
           {
             "title": "终身套餐 (Lifetime plans)",
-            "description": "一次性付款即可获得高达 5TB 的套餐，避免重复订阅。立享 {{percentage}}% 折扣，永久使用我们的服务。"
+            "description": "一次性付款即可获得高达 3TB 的套餐，避免重复订阅。立享 {{percentage}}% 折扣，永久使用我们的服务。"
           }
         ]
       },
@@ -161,7 +161,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "FaqSection": {

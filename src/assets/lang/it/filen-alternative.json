@@ -70,7 +70,7 @@
       "descriptions": [
         "Internxt è il primo cloud a implementare la crittografia post-quantistica (Kyber-512), proteggendo i tuoi dati contro i futuri attacchi di computer quantistici che romperanno lo standard AES-256.",
         "Internxt va oltre l'archiviazione, offrendo un ecosistema completo (VPN, Antivirus, Meet) per proteggere il tuo dispositivo e l'identità online con un unico abbonamento sicuro.",
-        "A differenza di Filen, che ha ritirato la maggior parte dei piani Pro a vita, Internxt continua a offrire un accesso vitalizio conveniente fino a 5TB con garanzia di rimborso di 30 giorni."
+        "A differenza di Filen, che ha ritirato la maggior parte dei piani Pro a vita, Internxt continua a offrire un accesso vitalizio conveniente fino a 3TB con garanzia di rimborso di 30 giorni."
       ]
     }
   },
@@ -95,7 +95,7 @@
           },
           {
             "title": "Piani a Vita Flessibili",
-            "description": "Pagamento unico per accesso a vita fino a 5TB. Piani cumulabili per espandere lo spazio in qualsiasi momento con il {{percentage}}% di sconto."
+            "description": "Pagamento unico per accesso a vita fino a 3TB. Piani cumulabili per espandere lo spazio in qualsiasi momento con il {{percentage}}% di sconto."
           }
         ]
       },
@@ -165,7 +165,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "FaqSection": {

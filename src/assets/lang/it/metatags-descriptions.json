@@ -87,7 +87,7 @@
   {
     "id": "lifetime",
     "title": "Piani a vita Internxt – Archiviazione cloud sicura per tutta la vita!",
-    "description": "Internxt Lifetime Deal: pagate una volta e ottenete 1TB, 2TB o 5TB di spazio di archiviazione cloud sicuro per sempre. Iscrivetevi o passate a un piano Internxt a vita per avere la privacy per tutta la vita! Solo per un periodo limitato."
+    "description": "Internxt Lifetime Deal: pagate una volta e ottenete 1TB, 2TB o 3TB di spazio di archiviazione cloud sicuro per sempre. Iscrivetevi o passate a un piano Internxt a vita per avere la privacy per tutta la vita! Solo per un periodo limitato."
   },
   {
     "id": "partner-discount",
@@ -97,7 +97,7 @@
   {
     "id": "special-offer",
     "title": "Internxt — Offerta Speciale",
-    "description": "Ottieni i piani annuali e lifetime di Internxt con uno sconto esclusivo dell'80%. Goditi privacy e sicurezza con fino a 10TB di archiviazione."
+    "description": "Ottieni i piani annuali e lifetime di Internxt con uno sconto esclusivo dell'80%. Goditi privacy e sicurezza con fino a 3TB di archiviazione."
   },
   {
     "id": "techradar-discount",
@@ -123,6 +123,16 @@
     "id": "cyber-week",
     "title": "Internxt – Offerta Cyber Week 2026",
     "description": "Cyber Week Internxt 2026 - 90% di sconto su archiviazione cloud, Antivirus, Cleaner, VPN, Meet e Mail."
+  },
+  {
+    "id": "cyber-week-cloud-storage",
+    "title": "Offerta di archiviazione cloud Cyber Week di Internxt",
+    "description": "Risparmia alla grande con le offerte di archiviazione cloud Cyber Week di Internxt! Drive, VPN, Meet, Mail, Photos e molto altro!"
+  },
+  {
+    "id": "cyber-week-personal-cloud-storage",
+    "title": "Offerta di archiviazione cloud Cyber Week di Internxt",
+    "description": "Risparmia alla grande con le offerte di archiviazione cloud Cyber Week di Internxt! Drive, VPN, Meet, Mail, Photos e molto altro!"
   },
   {
     "id": "black-friday-cloud-storage",
@@ -267,7 +277,7 @@
   {
     "id": "special-offer",
     "title": "Offerta speciale — Internxt",
-    "description": "Ottieni i piani annuali e a vita di Internxt con uno sconto esclusivo dell’80 %. Goditi privacy e sicurezza con fino a 10 TB di spazio di archiviazione."
+    "description": "Ottieni i piani annuali e a vita di Internxt con uno sconto esclusivo dell’80 %. Goditi privacy e sicurezza con fino a 3 TB di spazio di archiviazione."
   },
   {
     "id": "file-compressor",

@@ -120,10 +120,10 @@ export const PricingSection = ({
             ? products.individuals[billingFrequency]
                 .filter((product) => {
                   if (premiumAndUltimatePlan) {
-                    return product.storage === '5TB' || product.storage === '2TB';
+                    return product.storage === '3TB' || product.storage === '2TB';
                   }
                   if (onlyUltimatePlan) {
-                    return product.storage === '5TB';
+                    return product.storage === '3TB';
                   }
                   return true;
                 })

@@ -24,7 +24,7 @@
         "开源",
         "默认全面隐私保护",
         "定期安全审计",
-        "免费，高达 5TB 的终身存储空间",
+        "免费，高达 3TB 的终身存储空间",
         "总部位于欧洲（西班牙）",
         "不收集或出售数据",
         "绝无权限访问您的文件",
@@ -90,7 +90,7 @@
           },
           {
             "title": "终身计划",
-            "description": "凭一次性付款和 {{percentage}}% 的折扣即可获得高达 5TB 的存储空间。"
+            "description": "凭一次性付款和 {{percentage}}% 的折扣即可获得高达 3TB 的存储空间。"
           }
         ]
       },
@@ -161,7 +161,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "FaqSection": {

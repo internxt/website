@@ -25,7 +25,7 @@
         "Criptografado no seu dispositivo",
         "Sim",
         "A partir de € 16 por ano, ou planos vitalícios",
-        "5 TB de armazenamento na nuvem, Antivirus, VPN, Cleaner e mais",
+        "3 TB de armazenamento na nuvem, Antivirus, VPN, Cleaner e mais",
         "Auditorias de segurança regulares",
         "Sim",
         "Nunca pode acessar o conteúdo do seu vídeo, áudio, chat ou arquivos",
@@ -95,7 +95,7 @@
           },
           {
             "title": "Planos vitalícios",
-            "description": "Evite assinaturas recorrentes com um pagamento único em planos de até 5 TB. Acesse nossos serviços para sempre com {{discount}}% de desconto."
+            "description": "Evite assinaturas recorrentes com um pagamento único em planos de até 3 TB. Acesse nossos serviços para sempre com {{discount}}% de desconto."
           }
         ]
       },
@@ -165,7 +165,7 @@
     "planStorage": {
       "essential": "1TB",
       "premium": "2TB",
-      "ultimate": "5TB"
+      "ultimate": "3TB"
     }
   },
   "FaqSection": {
