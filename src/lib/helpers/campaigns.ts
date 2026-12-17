@@ -47,7 +47,7 @@ const FEATURED_CAMPAIGNS: Partial<Record<Campaign, FeaturedCampaign>> = {
   [Campaign.NewYear]: { page: 'pricing' },
 };
 
-const EARLY_RELEASE_CODES: ReadonlySet<PromoCodeName> = new Set([PromoCodeName.fabio]);
+const EARLY_RELEASE_CODES: ReadonlySet<PromoCodeName> = new Set([PromoCodeName.fabio, PromoCodeName.ition]);
 
 export const isCampaign = (value: unknown): value is Campaign =>
   typeof value === 'string' && (Object.values(Campaign) as string[]).includes(value);
