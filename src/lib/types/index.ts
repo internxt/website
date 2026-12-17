@@ -543,6 +543,18 @@ export enum PromoCodeName {
   facuperalta = 'FACUPERALTA',
   primes21 = 'PRIMES21',
   xerifetech = 'XERIFETECH',
+  sale87 = 'SALE87',
+  cloudwards87 = 'CLOUDWARDS87',
+  privacy87 = 'PRIVACY87',
+  xataka87 = 'XATAKA87',
+  heise87 = 'HEISE87',
+  awde87 = 'AWDE87',
+  igraal87 = 'IGRAAL87',
+  shoop87 = 'SHOOP87',
+  tdes87 = 'TDES87',
+  tdpt87 = 'TDPT87',
+  tdit87 = 'TDIT87',
+  giftem = 'GIFTEM',
 }
 
 export interface PromoCodeProps {

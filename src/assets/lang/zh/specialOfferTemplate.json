@@ -29,6 +29,23 @@
     "subtitle": "享受{{discount}}%折扣",
     "claimDeal": "获取优惠"
   },
+  "GiftHeroSection": {
+    "products": {
+      "drive": "Drive",
+      "antivirus": "杀毒软件",
+      "cleaner": "清理工具",
+      "vpn": "VPN",
+      "meet": "Meet",
+      "mail": "邮箱",
+      "ai": "AI"
+    },
+    "eyebrow": "圣诞特别版",
+    "title": "拆开隐私这份礼物，**价格更低**",
+    "subtitle": "终身方案享{{discount}}%折扣",
+    "description": "这个圣诞节，送自己一份不会被束之高阁的礼物：采用后量子加密的终身云存储，以及Internxt屡获殊荣的隐私套件。一次付费，您的照片、文件与回忆将永久受到保护。",
+    "claimDeal": "领取礼物",
+    "guarantee": "一次性付款 · 30天退款保证"
+  },
   "ReviewSection": {
     "forbes": "Internxt巩固了其作为欧洲科技巨头替代方案的地位",
     "deloitte": "荣获德勤Fast 50大奖，表彰增长最快的企业",

@@ -26,7 +26,21 @@ export interface FeaturedCampaign {
   earlyReleaseDays?: number;
 }
 
-const CAMPAIGN_EXCEPTIONS: ReadonlySet<PromoCodeName> = new Set([]);
+const CAMPAIGN_EXCEPTIONS: ReadonlySet<PromoCodeName> = new Set([
+  PromoCodeName.sale87,
+  PromoCodeName.cloudwards87,
+  PromoCodeName.privacy87,
+  PromoCodeName.xataka87,
+  PromoCodeName.heise87,
+  PromoCodeName.awde87,
+  PromoCodeName.igraal87,
+  PromoCodeName.shoop87,
+  PromoCodeName.tdes87,
+  PromoCodeName.tdpt87,
+  PromoCodeName.tdit87,
+  PromoCodeName.gpes87,
+  PromoCodeName.gpit87,
+]);
 
 const FEATURED_CAMPAIGNS: Partial<Record<Campaign, FeaturedCampaign>> = {
   [Campaign.Christmas]: { page: 'pricing', earlyReleaseDays: 2 },

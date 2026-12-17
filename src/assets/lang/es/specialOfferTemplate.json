@@ -31,6 +31,23 @@
     "subtitle": "Obtén un {{discount}}% de descuento",
     "claimDeal": "Reclamar oferta"
   },
+  "GiftHeroSection": {
+    "products": {
+      "drive": "Drive",
+      "antivirus": "Antivirus",
+      "cleaner": "Cleaner",
+      "vpn": "VPN",
+      "meet": "Meet",
+      "mail": "Mail",
+      "ai": "AI"
+    },
+    "eyebrow": "Edición de Navidad",
+    "title": "Desenvuelve el regalo de la privacidad **por menos**",
+    "subtitle": "Obtén un {{discount}}% de descuento en los planes de por vida",
+    "description": "Esta Navidad, regálate algo que no acabará en un cajón: almacenamiento en la nube de por vida con encriptación post-cuántica y la galardonada suite de privacidad de Internxt. Paga una vez y tus fotos, archivos y recuerdos quedan protegidos para siempre.",
+    "claimDeal": "Reclamar tu regalo",
+    "guarantee": "Pago único · 30 días de garantía de devolución"
+  },
   "ReviewSection": {
     "forbes": "Internxt consolida su posición como alternativa europea a los gigantes tecnológicos",
     "deloitte": "Recibió el premio Deloitte Fast 50, que reconoce a las empresas de más rápido crecimiento",
