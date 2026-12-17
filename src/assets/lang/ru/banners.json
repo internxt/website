@@ -151,12 +151,6 @@
   },
   "TopBarBanner": {
     "campaigns": {
-      "blackFriday": {
-        "campaignAcc": "Чёрную пятницу"
-      },
-      "cyberWeek": {
-        "campaignAcc": "Cyber Week"
-      },
       "christmas": {
         "campaignAcc": "Рождество"
       },

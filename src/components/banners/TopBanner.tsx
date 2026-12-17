@@ -16,7 +16,7 @@ const TopBanner = ({ isBannerFixed, lang: pageLang, campaign }: TopBannerProps) 
   const router = useRouter();
   const lang = pageLang ?? router.locale;
   const langJson = require(`@/assets/lang/${lang}/banners.json`).TopBarBanner;
-  const textContent = formatText(langJson, langJson.campaigns[campaign] ?? langJson.campaigns.blackFriday);
+  const textContent = formatText(langJson, langJson.campaigns[campaign] ?? {});
   const routeWithOwnPages = ROUTES_WITH_OWN_PAGES.find((route) => router.pathname.startsWith(`/${route}`));
   const promoCode = [router.query.filename, router.query.coupon].find((code) => COUPON_CODES[code as string]);
   const couponQuery = promoCode ? `?coupon=${promoCode}` : '';

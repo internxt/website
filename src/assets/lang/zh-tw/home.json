@@ -47,9 +47,6 @@
     "description": "享受 {{discount}}% 折扣",
     "descriptionNormal": "適用於所有方案",
     "campaigns": {
-      "campaign2": { "title": "**搶先黑色星期五** Internxt 優惠", "description": "{{discount}}% 折扣" },
-      "blackFriday": { "title": "**黑色星期五** Internxt 優惠", "description": "{{discount}}% 折扣 — 全年最低價" },
-      "cyberWeek": { "title": "**網路週** Internxt 優惠", "description": "{{discount}}% 折扣 — 最後機會獲得全年最低價" },
       "christmas": { "title": "**聖誕節** Internxt 優惠" },
       "newYear": { "title": "**新年** Internxt 優惠" }
     },

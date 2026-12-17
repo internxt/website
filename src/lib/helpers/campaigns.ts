@@ -2,19 +2,15 @@ import axios from 'axios';
 import { PromoCodeName } from '@/lib/types';
 
 export enum Campaign {
-  Campaign2 = 'campaign2',
   BlackFriday = 'blackFriday',
   CyberWeek = 'cyberWeek',
-  Extension = 'extension',
   Christmas = 'christmas',
   NewYear = 'newYear',
 }
 
 const CAMPAIGN_SUFFIXES = {
-  [Campaign.Campaign2]: 'CM87',
   [Campaign.BlackFriday]: 'BF90',
   [Campaign.CyberWeek]: 'CW90',
-  [Campaign.Extension]: 'ET90',
   [Campaign.Christmas]: 'XN87',
   [Campaign.NewYear]: 'XN87',
 } as const;
@@ -34,55 +30,9 @@ export interface FeaturedCampaign {
   earlyReleaseDays?: number;
 }
 
-const CAMPAIGN_EXCEPTIONS: ReadonlySet<PromoCodeName> = new Set([
-  PromoCodeName.blackmonth87,
-  PromoCodeName.blackmonthcn87,
-  PromoCodeName.cloudwardsbm87,
-  PromoCodeName.privacybm87,
-  PromoCodeName.heisebm87,
-  PromoCodeName.xatakabm87,
-  PromoCodeName.clubicbm87,
-  PromoCodeName.tdesbm87,
-  PromoCodeName.tdptbm87,
-  PromoCodeName.tditbm87,
-  PromoCodeName.gpesbm87,
-  PromoCodeName.gpitbm87,
-  PromoCodeName.chollobm87,
-
-  PromoCodeName.blackfriday90,
-  PromoCodeName.blackfridaycn90,
-  PromoCodeName.cloudwardsbf90,
-  PromoCodeName.privacybf90,
-  PromoCodeName.heisebf90,
-  PromoCodeName.xatakabf90,
-  PromoCodeName.clubicbf90,
-  PromoCodeName.tdesbf90,
-  PromoCodeName.tdptbf90,
-  PromoCodeName.tditbf90,
-  PromoCodeName.gpesbf90,
-  PromoCodeName.gpitbf90,
-  PromoCodeName.chollobf90,
-
-  PromoCodeName.cyberweek90,
-  PromoCodeName.cyberweekcn90,
-  PromoCodeName.cloudwardscm90,
-  PromoCodeName.privacycm90,
-  PromoCodeName.heisecm90,
-  PromoCodeName.xatakacm90,
-  PromoCodeName.clubiccm90,
-  PromoCodeName.gpescw90,
-  PromoCodeName.gpitcw90,
-  PromoCodeName.chollocw90,
-
-  PromoCodeName.GADS85BF90,
-  PromoCodeName.GADS85CW90,
-  PromoCodeName.META85BF90,
-  PromoCodeName.META85CW90,
-]);
+const CAMPAIGN_EXCEPTIONS: ReadonlySet<PromoCodeName> = new Set([]);
 
 const FEATURED_CAMPAIGNS: Partial<Record<Campaign, FeaturedCampaign>> = {
-  [Campaign.BlackFriday]: { page: 'black-friday', darkMode: true },
-  [Campaign.CyberWeek]: { page: 'cyber-week', darkMode: true },
   [Campaign.Christmas]: { page: 'pricing', earlyReleaseDays: 2 },
   [Campaign.NewYear]: { page: 'pricing' },
 };
