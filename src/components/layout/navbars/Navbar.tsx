@@ -11,7 +11,7 @@ import Image from 'next/image';
 import { ItemsNavigation } from '../components/navbar/ItemsNavigation';
 import { getImage } from '@/lib/getImage';
 import { NavigationBarText } from '@/assets/types/layout/types';
-import { Campaign, fetchActiveCampaign, isFeaturedCampaign } from '@/lib/helpers/campaigns';
+import { Campaign, fetchActiveCampaign, getFeaturedCampaign } from '@/lib/helpers/campaigns';
 import LanguageMobileBox from '../components/LanguageMobileBox';
 
 export interface NavbarProps {
@@ -42,7 +42,8 @@ export default function Navbar(props: Readonly<NavbarProps>) {
   useEffect(() => {
     fetchActiveCampaign().then(setCampaign);
   }, []);
-  const isCyberWeek = campaign === Campaign.CyberWeek;
+  const campaignPage = getFeaturedCampaign(campaign)?.page;
+  const campaignText = campaign && props.textContent.links[campaign];
 
   const router = useRouter();
   const lang = router.locale;
@@ -259,9 +260,9 @@ export default function Navbar(props: Readonly<NavbarProps>) {
                         {props.textContent.links.pricing}
                       </Link>
 
-                      {isFeaturedCampaign(campaign) && (
+                      {campaignPage && campaignText && (
                         <Link
-                          href={isCyberWeek ? '/cyber-week' : '/black-friday'}
+                          href={`/${campaignPage}`}
                           locale={props.lang}
                           role="link"
                           tabIndex={0}
@@ -272,7 +273,7 @@ export default function Navbar(props: Readonly<NavbarProps>) {
                             menuState ? 'opacity-100' : '-translate-y-4 opacity-0'
                           }`}
                         >
-                          {isCyberWeek ? props.textContent.links.cyberWeek : props.textContent.links.blackFriday}
+                          {campaignText}
                         </Link>
                       )}
 
