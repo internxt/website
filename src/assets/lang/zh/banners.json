@@ -154,11 +154,11 @@
   },
   "TopBarBanner": {
     "campaigns": {
-      "blackFriday": {
-        "campaign": "黑色星期五"
+      "christmas": {
+        "campaign": "圣诞"
       },
-      "cyberWeek": {
-        "campaign": "网络周"
+      "newYear": {
+        "campaign": "新年"
       }
     },
     "title": {

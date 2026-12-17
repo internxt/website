@@ -1,6 +1,5 @@
 import { GetStaticPropsContext } from 'next';
 import { PromoCodeName } from '@/lib/types';
-import { Campaign } from '@/lib/helpers/campaigns';
 import BlackFridayDealsTemplate from '../../../components/templates/blackFridayDealsTemplate';
 import { getDealsProps } from '@/lib/helpers/deals';
 
@@ -25,7 +24,6 @@ export async function getStaticProps(ctx: GetStaticPropsContext) {
     },
     {
       jsonFileName: 'black-friday-cloud-storage',
-      campaign: Campaign.BlackFriday,
     },
   );
 }

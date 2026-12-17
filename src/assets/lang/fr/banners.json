@@ -123,11 +123,11 @@
   },
   "TopBarBanner": {
     "campaigns": {
-      "blackFriday": {
-        "campaignThe": "le Black Friday"
+      "christmas": {
+        "campaignThe": "Noël"
       },
-      "cyberWeek": {
-        "campaignThe": "la Cyber Week"
+      "newYear": {
+        "campaignThe": "le Nouvel An"
       }
     },
     "title": {

@@ -154,11 +154,11 @@
   },
   "TopBarBanner": {
     "campaigns": {
-      "blackFriday": {
-        "campaignOf": "del Black Friday"
+      "christmas": {
+        "campaignOf": "di Natale"
       },
-      "cyberWeek": {
-        "campaignOf": "della Cyber Week"
+      "newYear": {
+        "campaignOf": "di Capodanno"
       }
     },
     "title": {

@@ -1,0 +1,164 @@
+import { useState } from 'react';
+import Layout from '@/components/layout/Layout';
+import FAQSection from '@/components/shared/sections/FaqSection';
+import BestStorageSection from '@/components/pricing/NewBestStorageSection';
+import FileParallaxSection from '@/components/home/FileParallaxSection';
+import usePricing from '@/hooks/usePricing';
+import { PricingSectionWrapper } from '@/components/ppc/PricingSectionWrapper';
+import { stripeService, Interval } from '@/services/stripe.service';
+import { PricingText } from '@/assets/types/pricing';
+import { FooterText, MetatagsDescription, NavigationBarText } from '@/assets/types/layout/types';
+import { PromoCodeName } from '@/lib/types';
+import FloatingCtaSectionv2 from '@/components/shared/FloatingCtaSectionV2';
+import HorizontalScrollableSection from '@/components/shared/HorizontalScrollableSection';
+import ComparisonTableSection from '@/components/pricing/ComparisonTable';
+import { usePlanSelection } from '@/hooks/usePlanSelection';
+import { MinimalFooter } from '@/components/layout/footers/MinimalFooter';
+import { MinimalNavbar } from '@/components/layout/navbars/MinimalNavbar';
+
+export interface PricingTemplateProps {
+  metatagsDescriptions: MetatagsDescription[];
+  navbarLang: NavigationBarText;
+  footerLang: FooterText;
+  lang: string;
+  textContent: PricingText;
+  couponCode?: PromoCodeName;
+  couponCodeForLifetime?: PromoCodeName;
+}
+
+export const PricingTemplate = ({
+  metatagsDescriptions,
+  navbarLang,
+  footerLang,
+  lang,
+  textContent,
+  couponCode = PromoCodeName.OFFSUB,
+  couponCodeForLifetime = PromoCodeName.OFFLFT,
+}: PricingTemplateProps): JSX.Element => {
+  const metatags = metatagsDescriptions.find((desc) => desc.id === 'pricing');
+
+  const {
+    products,
+    loadingCards,
+    currencyValue,
+    coupon: individualCoupon,
+    lifetimeCoupon,
+    lifetimeCoupons,
+  } = usePricing({ couponCode, couponCodeForLifetime });
+
+  const [pageName, setPageName] = useState('Pricing Individuals Annually');
+
+  const { activeSwitchPlan, activeStoragePlan, billingFrequency, onPlanTypeChange, onStorageChange } = usePlanSelection(
+    'Lifetime',
+    'Premium',
+    Interval.Lifetime,
+    setPageName,
+  );
+
+  const infoText = textContent.InfoSection;
+  const faqSection = textContent.FaqSection;
+
+  const onCheckoutButtonClicked = async (
+    priceId: string,
+    isCheckoutForLifetime: boolean,
+    interval: string,
+    storage: string,
+  ) => {
+    const couponCodeForCheckout = isCheckoutForLifetime ? lifetimeCoupon : individualCoupon;
+
+    const finalPrice = await stripeService.calculateFinalPrice(
+      priceId,
+      interval,
+      currencyValue,
+      'individuals',
+      couponCodeForCheckout,
+    );
+
+    await stripeService.redirectToCheckout(
+      priceId,
+      finalPrice,
+      currencyValue,
+      'individual',
+      isCheckoutForLifetime,
+      interval,
+      storage,
+      couponCodeForCheckout?.name,
+    );
+  };
+
+  const decimalDiscountForLifetime = lifetimeCoupon?.percentOff && 100 - lifetimeCoupon.percentOff;
+  const decimalDiscount = lifetimeCoupon?.percentOff && 100 - lifetimeCoupon.percentOff;
+
+  return (
+    <Layout
+      segmentName={`${pageName}`}
+      title={metatags?.title ?? ''}
+      description={metatags?.description ?? ''}
+      lang={lang}
+      robots="noindex, follow"
+    >
+      <MinimalNavbar textContent={navbarLang} lang={lang} />
+
+      <PricingSectionWrapper
+        textContent={textContent.tableSection}
+        decimalDiscount={{
+          individuals: decimalDiscount,
+          lifetime: decimalDiscountForLifetime,
+        }}
+        lang={lang}
+        products={products}
+        loadingCards={loadingCards}
+        handlePageNameUpdate={setPageName}
+        onCheckoutButtonClicked={onCheckoutButtonClicked}
+        lifetimeCoupons={lifetimeCoupons}
+        popularPlanBySize="2TB"
+        backgroundGradientColor="linear-gradient(360deg, #F4F8FF 0%, #FFFFFF 100%)"
+        sectionDetails="py-10 lg:py-20 lg:pt-32"
+        overrideBillingFrequency={billingFrequency}
+        overrideActiveSwitchPlan={activeSwitchPlan}
+        overrideActiveStoragePlan={activeStoragePlan}
+        overrideOnPlanTypeChange={onPlanTypeChange}
+        overrideOnStorageChange={onStorageChange}
+        SectionTag={'h1'}
+        hideFreeCard
+      />
+
+      <HorizontalScrollableSection textContent={infoText} needsH2 needsH3 />
+
+      <BestStorageSection textContent={textContent.BestStorageSection} />
+
+      <FileParallaxSection />
+
+      <ComparisonTableSection
+        textContent={textContent.ComparisonTable}
+        onCheckoutButtonClicked={onCheckoutButtonClicked}
+        products={products}
+        billingFrequency={billingFrequency}
+        decimalDiscount={decimalDiscount}
+        currencyValue={currencyValue}
+      />
+
+      <FAQSection textContent={faqSection} needsH3={false} />
+
+      <FloatingCtaSectionv2
+        textContent={textContent.lastCtaSection}
+        url={'#billingButtons'}
+        customText={
+          <div className="flex flex-col items-center gap-4 px-10 text-center lg:px-0">
+            <h2 className="text-2xl font-semibold leading-tight text-gray-95 lg:text-4xl">
+              {textContent.lastCtaSection.title}
+            </h2>
+            <p className="text-base font-normal leading-tight text-gray-55 lg:w-[633px] lg:text-center lg:text-xl">
+              {textContent.lastCtaSection.description}
+            </p>
+          </div>
+        }
+        bgGradientContainerColor="linear-gradient(115.95deg, rgba(244, 248, 255, 0.75) 10.92%, rgba(255, 255, 255, 0.08) 96.4%)"
+        containerDetails="shadow-lg backdrop-blur-[55px]"
+        bgPadding="lg:pb-20 pb-20"
+      />
+
+      <MinimalFooter footerLang={footerLang.FooterSection} lang={lang} />
+    </Layout>
+  );
+};

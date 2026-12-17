@@ -270,6 +270,10 @@ export const ALLOWED_PATHS = [
   'mazther',
   'c4tech',
   'techiefan',
+  'attila',
+  'facuperalta',
+  'primes21',
+  'xerifetech',
 ];
 
 export const ENFORCED_LOCALE: Record<string, string> = {
@@ -380,6 +384,8 @@ export const ENFORCED_LOCALE: Record<string, string> = {
   gctech: 'es',
   gpes87: 'es',
   mazther: 'es',
+  facuperalta: 'es',
+  primes21: 'es',
 
   // fr
   benjamin: 'fr',
@@ -442,6 +448,7 @@ export const ENFORCED_LOCALE: Record<string, string> = {
   labs: 'pt-br',
   slackjeff: 'pt-br',
   gui: 'pt-br',
+  xerifetech: 'pt-br',
 };
 
 export const ALTERNATE_RECOMENDATED_PLAN_PATHS = new Set<string>([]);
@@ -763,6 +770,10 @@ export const ANNUAL_DISCOUNT_PLANS_PATHS = new Set<string>([
   'mazther',
   'c4tech',
   'techiefan',
+  'attila',
+  'facuperalta',
+  'primes21',
+  'xerifetech',
 ]);
 
 export const COUPON_CODES = {
@@ -1033,6 +1044,10 @@ export const COUPON_CODES = {
   mazther: PromoCodeName.mazther,
   c4tech: PromoCodeName.c4tech,
   techiefan: PromoCodeName.techiefan,
+  attila: PromoCodeName.attila,
+  facuperalta: PromoCodeName.facuperalta,
+  primes21: PromoCodeName.primes21,
+  xerifetech: PromoCodeName.xerifetech,
 };
 
 interface OfferConfig {

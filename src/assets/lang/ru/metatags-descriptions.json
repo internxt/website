@@ -115,26 +115,6 @@
     "description": "Чёрная пятница Internxt 2026 - скидка 87% на облачное хранилище, антивирус, очиститель, VPN, Meet и Mail."
   },
   {
-    "id": "black-month",
-    "title": "Internxt - Акция Black Month 2026",
-    "description": "Black Month Internxt 2026 - скидка 87% на облачное хранилище, антивирус, очиститель, VPN, Meet и Mail."
-  },
-  {
-    "id": "cyber-week",
-    "title": "Internxt - Акция Cyber Week 2026",
-    "description": "Cyber Week Internxt 2026 - скидка 90% на облачное хранилище, антивирус, очиститель, VPN, Meet и Mail."
-  },
-  {
-    "id": "cyber-week-cloud-storage",
-    "title": "Предложение Internxt на облачное хранилище в Cyber Week",
-    "description": "Экономьте по-крупному со скидками Internxt на облачное хранилище в Cyber Week! Drive, VPN, Meet, Mail, Photos и многое другое!"
-  },
-  {
-    "id": "cyber-week-personal-cloud-storage",
-    "title": "Предложение Internxt на облачное хранилище в Cyber Week",
-    "description": "Экономьте по-крупному со скидками Internxt на облачное хранилище в Cyber Week! Drive, VPN, Meet, Mail, Photos и многое другое!"
-  },
-  {
     "id": "black-friday-cloud-storage",
     "title": "Предложение Internxt на облачное хранилище в Черную пятницу",
     "description": "Экономьте по-крупному со скидками Internxt на облачное хранилище в Черную пятницу! Drive, VPN, Meet, Mail, Photos и многое другое!"
@@ -143,11 +123,6 @@
     "id": "black-friday-personal-cloud-storage",
     "title": "Предложение Internxt на облачное хранилище в Черную пятницу",
     "description": "Экономьте по-крупному со скидками Internxt на облачное хранилище в Черную пятницу! Drive, VPN, Meet, Mail, Photos и многое другое!"
-  },
-  {
-    "id": "black-friday-vpn",
-    "title": "Скидки на VPN в Черную пятницу 2026: экономьте на безлимитном VPN",
-    "description": "Откройте для себя лучшие предложения на VPN в Черную пятницу 2026! Защитите свою конфиденциальность в интернете с огромными скидками на безлимитные тарифы VPN во время нашей эксклюзивной распродажи Черной пятницы."
   },
   {
     "id": "cloudwards",
