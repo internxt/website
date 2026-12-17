@@ -100,26 +100,6 @@
     "description": "Black Friday Internxt 2026 – 87% de descuento en almacenamiento en la nube, Antivirus, Limpiador, VPN, Meet y Mail."
   },
   {
-    "id": "black-month",
-    "title": "Internxt – Oferta de Black Month 2026",
-    "description": "Black Month Internxt 2026 – 87% de descuento en almacenamiento en la nube, Antivirus, Limpiador, VPN, Meet y Mail."
-  },
-  {
-    "id": "cyber-week",
-    "title": "Internxt – Oferta de Cyber Week 2026",
-    "description": "Cyber Week Internxt 2026 – 90% de descuento en almacenamiento en la nube, Antivirus, Limpiador, VPN, Meet y Mail."
-  },
-  {
-    "id": "cyber-week-cloud-storage",
-    "title": "Oferta de almacenamiento en la nube de Cyber Week de Internxt",
-    "description": "¡Ahorra a lo grande con las ofertas de almacenamiento en la nube de Cyber Week de Internxt! Drive, VPN, Meet, Mail, Photos y mucho más!"
-  },
-  {
-    "id": "cyber-week-personal-cloud-storage",
-    "title": "Oferta de almacenamiento en la nube de Cyber Week de Internxt",
-    "description": "¡Ahorra a lo grande con las ofertas de almacenamiento en la nube de Cyber Week de Internxt! Drive, VPN, Meet, Mail, Photos y mucho más!"
-  },
-  {
     "id": "black-friday-cloud-storage",
     "title": "Oferta de almacenamiento en la nube de Black Friday de Internxt",
     "description": "¡Ahorra a lo grande con las ofertas de almacenamiento en la nube de Black Friday de Internxt! Drive, VPN, Meet, Mail, Photos y mucho más!"
@@ -128,11 +108,6 @@
     "id": "black-friday-personal-cloud-storage",
     "title": "Oferta de almacenamiento en la nube de Black Friday de Internxt",
     "description": "¡Ahorra a lo grande con las ofertas de almacenamiento en la nube de Black Friday de Internxt! Drive, VPN, Meet, Mail, Photos y mucho más!"
-  },
-  {
-    "id": "black-friday-vpn",
-    "title": "Ofertas VPN de Black Friday 2026: Ahorra a lo grande en VPN ilimitada",
-    "description": "¡Descubre las mejores ofertas VPN de Black Friday de 2026! Protege tu privacidad online con enormes descuentos en los planes de VPN ilimitada durante nuestras rebajas exclusivas de Black Friday."
   },
   {
     "id": "cloudwards",

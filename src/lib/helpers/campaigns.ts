@@ -2,15 +2,11 @@ import axios from 'axios';
 import { PromoCodeName } from '@/lib/types';
 
 export enum Campaign {
-  BlackFriday = 'blackFriday',
-  CyberWeek = 'cyberWeek',
   Christmas = 'christmas',
   NewYear = 'newYear',
 }
 
 const CAMPAIGN_SUFFIXES = {
-  [Campaign.BlackFriday]: 'BF90',
-  [Campaign.CyberWeek]: 'CW90',
   [Campaign.Christmas]: 'XN87',
   [Campaign.NewYear]: 'XN87',
 } as const;

@@ -100,26 +100,6 @@
     "description": "Black Friday Internxt 2026 – 87 % de réduction sur le stockage cloud, Antivirus, Nettoyeur, VPN, Meet et Mail."
   },
   {
-    "id": "black-month",
-    "title": "Internxt – Offre Black Month 2026",
-    "description": "Black Month Internxt 2026 – 87 % de réduction sur le stockage cloud, Antivirus, Nettoyeur, VPN, Meet et Mail."
-  },
-  {
-    "id": "cyber-week",
-    "title": "Internxt – Offre Cyber Week 2026",
-    "description": "Cyber Week Internxt 2026 – 90 % de réduction sur le stockage cloud, Antivirus, Nettoyeur, VPN, Meet et Mail."
-  },
-  {
-    "id": "cyber-week-cloud-storage",
-    "title": "Offre de stockage cloud Cyber Week d’Internxt",
-    "description": "Économisez gros avec les offres de stockage cloud de la Cyber Week d’Internxt ! Drive, VPN, Meet, Mail, Photos et bien plus encore !"
-  },
-  {
-    "id": "cyber-week-personal-cloud-storage",
-    "title": "Offre de stockage cloud Cyber Week d’Internxt",
-    "description": "Économisez gros avec les offres de stockage cloud de la Cyber Week d’Internxt ! Drive, VPN, Meet, Mail, Photos et bien plus encore !"
-  },
-  {
     "id": "black-friday-cloud-storage",
     "title": "Offre de stockage cloud Black Friday d’Internxt",
     "description": "Économisez gros avec les offres de stockage cloud du Black Friday d’Internxt ! Drive, VPN, Meet, Mail, Photos et bien plus encore !"
@@ -128,11 +108,6 @@
     "id": "black-friday-personal-cloud-storage",
     "title": "Offre de stockage cloud Black Friday d’Internxt",
     "description": "Économisez gros avec les offres de stockage cloud du Black Friday d’Internxt ! Drive, VPN, Meet, Mail, Photos et bien plus encore !"
-  },
-  {
-    "id": "black-friday-vpn",
-    "title": "Offres VPN Black Friday 2026 : Économisez gros sur le VPN illimité",
-    "description": "Découvrez les meilleures offres VPN du Black Friday 2026 ! Protégez votre vie privée en ligne avec d’énormes réductions sur les forfaits VPN illimités pendant nos soldes exclusives du Black Friday."
   },
   {
     "id": "cloudwards",

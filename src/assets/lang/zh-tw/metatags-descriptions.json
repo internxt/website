@@ -110,26 +110,6 @@
     "description": "Internxt 2026年黑色星期五 – 雲端儲存、防毒軟體、清理工具、VPN、Meet 和 Mail 享 87% 折扣。"
   },
   {
-    "id": "black-month",
-    "title": "Internxt – 2026年黑色購物月優惠",
-    "description": "Internxt 2026年黑色購物月 – 雲端儲存、防毒軟體、清理工具、VPN、Meet 和 Mail 享 87% 折扣。"
-  },
-  {
-    "id": "cyber-week",
-    "title": "Internxt – 2026年網路週優惠",
-    "description": "Internxt 2026年網路週 – 雲端儲存、防毒軟體、清理工具、VPN、Meet 和 Mail 享 90% 折扣。"
-  },
-  {
-    "id": "cyber-week-cloud-storage",
-    "title": "Internxt 網路週雲端儲存優惠",
-    "description": "透過 Internxt 網路週雲端儲存優惠大省一筆！Drive、VPN、Meet、Mail、Photos 等等！"
-  },
-  {
-    "id": "cyber-week-personal-cloud-storage",
-    "title": "Internxt 網路週雲端儲存優惠",
-    "description": "透過 Internxt 網路週雲端儲存優惠大省一筆！Drive、VPN、Meet、Mail、Photos 等等！"
-  },
-  {
     "id": "black-friday-cloud-storage",
     "title": "Internxt 黑色星期五雲端儲存優惠",
     "description": "透過 Internxt 黑色星期五雲端儲存優惠大省一筆！Drive、VPN、Meet、Mail、Photos 等等！"
@@ -138,11 +118,6 @@
     "id": "black-friday-personal-cloud-storage",
     "title": "Internxt 黑色星期五雲端儲存優惠",
     "description": "透過 Internxt 黑色星期五雲端儲存優惠大省一筆！Drive、VPN、Meet、Mail、Photos 等等！"
-  },
-  {
-    "id": "black-friday-vpn",
-    "title": "2026 年黑色星期五 VPN 優惠：無限流量 VPN 超值大省",
-    "description": "探索 2026 年最佳黑色星期五 VPN 優惠！在我們的黑色星期五獨家促銷期間，以超低折扣選購無限流量 VPN 方案，保護您的線上隱私。"
   },
   {
     "id": "cloudwards",
