@@ -1,5 +1,4 @@
 import { useMemo } from 'react';
-import { getImage } from '@/lib/getImage';
 import { PromoCodeName } from '@/lib/types';
 
 export type AffiliatesCampaign = 'christmas';
@@ -58,7 +57,7 @@ export const METATAGS_ID_BY_CAMPAIGN: Record<AffiliatesCampaign, string> = {
 
 export const ALLOWED_PATHS = Object.keys(CAMPAIGN_BY_PATH);
 
-export const HERO_IMAGE = getImage('/images/campaigns/christmas/christmas-gift.webp');
+export const HERO_IMAGE = '/images/campaigns/christmas/christmas-gift.webp';
 
 export const POPULAR_PLAN_SIZE = '3TB';
 
