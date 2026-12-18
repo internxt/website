@@ -34,7 +34,7 @@ export default function GiftHeroSection({
 
   const hasDiscount = percentOff !== '0';
   const parsePercentText = (text: string) =>
-    typeof text === 'string' ? text.replace(/{{discount}}/g, percentOff) : text;
+    typeof text === 'string' ? text.replaceAll('{{discount}}', percentOff) : text;
 
   return (
     <section
@@ -43,9 +43,9 @@ export default function GiftHeroSection({
     >
       <div className="flex h-min w-[345px] flex-col justify-center gap-6 lg:h-[480px] lg:w-[606px] lg:justify-between">
         <div className="flex w-full flex-wrap items-start justify-start gap-2 lg:flex-nowrap lg:justify-between">
-          {products.map((feature, index) => (
+          {products.map((feature) => (
             <div
-              key={index}
+              key={feature.text}
               className="flex h-6 w-min flex-row items-center justify-center gap-1 rounded bg-white/50 px-1 py-0.5 shadow-sm lg:h-8 lg:px-2 lg:py-1"
             >
               <feature.icon className="h-5 w-5 text-primary lg:h-6 lg:w-6" />
