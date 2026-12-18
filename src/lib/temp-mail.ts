@@ -1,5 +1,5 @@
 import axios from 'axios';
-import crypto from 'crypto';
+import { randomBytes } from 'node:crypto';
 
 import { MessageObjProps } from '@/components/temp-email/types/types';
 
@@ -43,7 +43,7 @@ const toMessageObj = (message: GuerrillaMessage, address: string): MessageObjPro
 });
 
 export const createAccount = async (clientIp?: string): Promise<{ address: string; token: string }> => {
-  const address = `${crypto.randomBytes(8).toString('hex')}@${DOMAIN}`;
+  const address = `${randomBytes(8).toString('hex')}@${DOMAIN}`;
   const { sid_token } = await openSession(address, undefined, clientIp);
 
   return { address, token: sid_token };
