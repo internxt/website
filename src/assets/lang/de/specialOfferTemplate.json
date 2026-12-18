@@ -31,6 +31,22 @@
     "subtitle": "Erhalten Sie {{discount}}% Rabatt",
     "claimDeal": "Angebot beanspruchen"
   },
+  "GiftHeroSection": {
+    "products": {
+      "drive": "Drive",
+      "antivirus": "Antivirus",
+      "cleaner": "Cleaner",
+      "vpn": "VPN",
+      "meet": "Meet",
+      "mail": "Mail"
+    },
+    "eyebrow": "Weihnachtsedition",
+    "title": "Schenken Sie sich Privatsphäre **für weniger**",
+    "subtitle": "Erhalten Sie {{discount}}% Rabatt auf Lifetime-Pläne",
+    "description": "Schenken Sie sich zu Weihnachten etwas, das nicht in der Schublade landet: lebenslanger verschlüsselter Cloud-Speicher mit post-quantenischer Verschlüsselung und Internxts preisgekrönte Privatsphäre-Suite. Einmal zahlen und Ihre Fotos, Dateien und Erinnerungen bleiben für immer geschützt.",
+    "claimDeal": "Geschenk einlösen",
+    "guarantee": "Einmalige Zahlung · 30 Tage Geld-zurück-Garantie"
+  },
   "ReviewSection": {
     "forbes": "Internxt festigt seine Position als europäische Alternative zu den Tech-Giganten",
     "deloitte": "Erhielt den Deloitte Fast 50 Award für die am schnellsten wachsenden Unternehmen",

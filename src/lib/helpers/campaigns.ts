@@ -26,14 +26,28 @@ export interface FeaturedCampaign {
   earlyReleaseDays?: number;
 }
 
-const CAMPAIGN_EXCEPTIONS: ReadonlySet<PromoCodeName> = new Set([]);
+const CAMPAIGN_EXCEPTIONS: ReadonlySet<PromoCodeName> = new Set([
+  PromoCodeName.sale87,
+  PromoCodeName.cloudwards87,
+  PromoCodeName.privacy87,
+  PromoCodeName.xataka87,
+  PromoCodeName.heise87,
+  PromoCodeName.awde87,
+  PromoCodeName.igraal87,
+  PromoCodeName.shoop87,
+  PromoCodeName.tdes87,
+  PromoCodeName.tdpt87,
+  PromoCodeName.tdit87,
+  PromoCodeName.gpes87,
+  PromoCodeName.gpit87,
+]);
 
 const FEATURED_CAMPAIGNS: Partial<Record<Campaign, FeaturedCampaign>> = {
   [Campaign.Christmas]: { page: 'pricing', earlyReleaseDays: 2 },
   [Campaign.NewYear]: { page: 'pricing' },
 };
 
-const EARLY_RELEASE_CODES: ReadonlySet<PromoCodeName> = new Set([PromoCodeName.fabio]);
+const EARLY_RELEASE_CODES: ReadonlySet<PromoCodeName> = new Set([PromoCodeName.fabio, PromoCodeName.ition]);
 
 export const isCampaign = (value: unknown): value is Campaign =>
   typeof value === 'string' && (Object.values(Campaign) as string[]).includes(value);
