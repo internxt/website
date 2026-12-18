@@ -2,7 +2,7 @@ import { GetStaticPropsContext } from 'next';
 import SpecialOfferCampaignTemplate from '@/components/templates/specialOfferCampaignTemplate';
 import { PromoCodeName } from '@/lib/types';
 
-const SpecialOfferChristmasPage = (props) => {
+const SpecialOfferChristmas = (props) => {
   return <SpecialOfferCampaignTemplate {...props} robots="noindex, follow" />;
 };
 
@@ -31,4 +31,4 @@ export function getStaticProps(ctx: GetStaticPropsContext) {
   };
 }
 
-export default SpecialOfferChristmasPage;
+export default SpecialOfferChristmas;

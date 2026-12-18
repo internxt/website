@@ -17,7 +17,7 @@ interface GiftHeroSectionProps {
 export default function GiftHeroSection({
   textContent,
   percentOff,
-  image = getImage('/images/campaigns/christmas/christmas-gift.webp'),
+  image = '/images/campaigns/christmas/christmas-gift.webp',
   redirectUrl = '#billingButtons',
 }: Readonly<GiftHeroSectionProps>): JSX.Element {
   const router = useRouter();
@@ -91,7 +91,7 @@ export default function GiftHeroSection({
 
       <div className="hidden h-[500px] w-[562px] justify-center lg:flex">
         <Image
-          src={image}
+          src={getImage(image)}
           alt="Internxt Christmas gift illustration"
           height={468}
           width={562}

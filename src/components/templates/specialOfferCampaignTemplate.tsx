@@ -41,7 +41,7 @@ const SpecialOfferCampaignTemplate = ({
   textContent,
   footerLang,
   config,
-  robots = 'noindex, follow',
+  robots,
 }: SpecialOfferCampaignTemplateProps): JSX.Element => {
   const metatags = metatagsDescriptions.find((desc) => desc.id === config.metatagsId);
 

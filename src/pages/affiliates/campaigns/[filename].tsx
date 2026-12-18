@@ -11,7 +11,7 @@ import {
 } from '@/hooks/useAffiliatesCampaignOfferConfig';
 import { buildLocalizedPaths } from '@/lib/helpers/staticPaths';
 
-interface AffiliatesCampaignPageProps {
+interface AffiliatesCampaignProps {
   lang: string;
   pathname: string;
   metatagsDescriptions: MetatagsDescription[];
@@ -20,7 +20,7 @@ interface AffiliatesCampaignPageProps {
   footerLang: FooterText;
 }
 
-const AffiliatesCampaignPage = ({ pathname, ...props }: AffiliatesCampaignPageProps): JSX.Element => {
+const AffiliatesCampaign = ({ pathname, ...props }: AffiliatesCampaignProps): JSX.Element => {
   const { campaign, couponCode, heroImage, popularPlanSize } = useAffiliatesCampaignOfferConfig(pathname);
 
   if (!campaign) {
@@ -76,4 +76,4 @@ export function getStaticProps(ctx: GetStaticPropsContext) {
   };
 }
 
-export default AffiliatesCampaignPage;
+export default AffiliatesCampaign;
