@@ -124,7 +124,8 @@
     "postcss-selector-parser": "7.1.6",
     "ws": "^8.23.1",
     "terser": "^5.51.4",
-    "next-csrf/cookie": "^0.7.2"
+    "next-csrf/cookie": "^0.7.2",
+    "css-what": "^8.1.0"
   },
   "engines": {
     "node": ">=22.0.0"
