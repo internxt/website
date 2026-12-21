@@ -4,7 +4,6 @@ import { randomBytes } from 'node:crypto';
 import { MessageObjProps } from '@/components/temp-email/types/types';
 
 const DOMAIN = 'sharklasers.com';
-const AGENT = 'internxt.com temporary-email';
 const WELCOME_SENDER = 'no-reply@guerrillamail.com';
 const HTML_ENTITIES = { '&amp;': '&', '&lt;': '<', '&gt;': '>', '&quot;': '"', '&#039;': "'" };
 
@@ -21,7 +20,7 @@ interface GuerrillaMessage {
 }
 
 const request = async <T>(f: string, params: Record<string, string | undefined>, clientIp?: string): Promise<T> => {
-  const { data } = await guerrilla.get<T>('', { params: { f, ip: clientIp, agent: AGENT, ...params } });
+  const { data } = await guerrilla.get<T>('', { params: { f, ip: clientIp, ...params } });
 
   return data;
 };
