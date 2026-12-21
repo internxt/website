@@ -3,7 +3,7 @@ import { AxiosError } from 'axios';
 
 import rateLimitMiddleware from '@/utils/rate-limiter';
 import { getClientIp } from '@/utils/get-client-ip';
-import { getInbox } from '@/lib/mail-tm';
+import { getInbox } from '@/lib/temp-mail';
 import { csrf } from '@/lib/csrf';
 
 async function handler(req: NextApiRequest, res: NextApiResponse) {
