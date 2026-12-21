@@ -32,6 +32,22 @@
     "subtitle": "Get {{discount}}% off discount",
     "claimDeal": "Claim deal"
   },
+  "GiftHeroSection": {
+    "products": {
+      "drive": "Drive",
+      "antivirus": "Antivirus",
+      "cleaner": "Cleaner",
+      "vpn": "VPN",
+      "meet": "Meet",
+      "mail": "Mail"
+    },
+    "eyebrow": "Christmas edition",
+    "title": "Unwrap the gift of privacy **for less**",
+    "subtitle": "Get {{discount}}% off lifetime plans",
+    "description": "This Christmas, give yourself something that won't end up in a drawer: lifetime encrypted cloud storage with post-quantum encryption, plus Internxt's award-winning privacy suite. Pay once and your photos, files and memories stay protected for good.",
+    "claimDeal": "Claim your gift",
+    "guarantee": "One-time payment · 30-day money-back guarantee"
+  },
   "ReviewSection": {
     "forbes": "Internxt consolidates its position as an European alternative to the tech giants",
     "deloitte": "Received Deloitte Fast 50 Award, which recognizes fastest-growing companies",

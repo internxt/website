@@ -32,6 +32,22 @@
     "subtitle": "Ganhe {{discount}}% de desconto",
     "claimDeal": "Garantir oferta"
   },
+  "GiftHeroSection": {
+    "products": {
+      "drive": "Drive",
+      "antivirus": "Antivirus",
+      "cleaner": "Cleaner",
+      "vpn": "VPN",
+      "meet": "Meet",
+      "mail": "Mail"
+    },
+    "eyebrow": "Edição de Natal",
+    "title": "Desembrulhe o presente da privacidade **por menos**",
+    "subtitle": "Ganhe {{discount}}% de desconto nos planos vitalícios",
+    "description": "Neste Natal, dê a si mesmo algo que não vai acabar numa gaveta: armazenamento na nuvem vitalício com criptografia pós-quântica e a premiada suíte de privacidade da Internxt. Pague uma vez e suas fotos, arquivos e memórias ficam protegidos para sempre.",
+    "claimDeal": "Garantir seu presente",
+    "guarantee": "Pagamento único · 30 dias de garantia de reembolso"
+  },
   "ReviewSection": {
     "forbes": "A Internxt consolida sua posição como alternativa europeia às gigantes da tecnologia",
     "deloitte": "Recebeu o prêmio Deloitte Fast 50, que reconhece as empresas de crescimento mais rápido",

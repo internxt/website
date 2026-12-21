@@ -1,6 +1,7 @@
 export interface SpecialOfferText {
   HeroSection: HeroSection;
   PriorityHeroSection: PriorityHeroSection;
+  GiftHeroSection: HeroSection;
   ReviewSection: ReviewSection;
   TrustedBySection: TrustedBySection;
   NextGenSection: NextGenSection;
@@ -97,6 +98,8 @@ export interface HeroSection {
   subtitle: string;
   subtitle2: string;
   claimDeal: string;
+  eyebrow?: string;
+  guarantee?: string;
 }
 
 export interface PriorityHeroSection {
@@ -114,6 +117,7 @@ export interface Products {
   vpn: string;
   meet: string;
   mail: string;
+  ai?: string;
 }
 
 export interface NextGenSection {
