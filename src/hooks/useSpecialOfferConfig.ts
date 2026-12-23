@@ -274,6 +274,7 @@ export const ALLOWED_PATHS = [
   'facuperalta',
   'primes21',
   'xerifetech',
+  'maria',
 ];
 
 export const ENFORCED_LOCALE: Record<string, string> = {
@@ -386,6 +387,7 @@ export const ENFORCED_LOCALE: Record<string, string> = {
   mazther: 'es',
   facuperalta: 'es',
   primes21: 'es',
+  maria: 'es',
 
   // fr
   benjamin: 'fr',
@@ -431,6 +433,7 @@ export const ENFORCED_LOCALE: Record<string, string> = {
   pijun: 'zh-tw',
   techdog: 'zh-tw',
   havefun: 'zh-tw',
+  attila: 'zh-tw',
 
   //pt-br
   tdpt85: 'pt-br',
@@ -774,6 +777,7 @@ export const ANNUAL_DISCOUNT_PLANS_PATHS = new Set<string>([
   'facuperalta',
   'primes21',
   'xerifetech',
+  'maria',
 ]);
 
 export const COUPON_CODES = {
@@ -1048,6 +1052,7 @@ export const COUPON_CODES = {
   facuperalta: PromoCodeName.facuperalta,
   primes21: PromoCodeName.primes21,
   xerifetech: PromoCodeName.xerifetech,
+  maria: PromoCodeName.maria,
 };
 
 interface OfferConfig {
