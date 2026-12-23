@@ -6,7 +6,6 @@ import {
   ALLOWED_PATHS,
   CAMPAIGN_BY_PATH,
   ENFORCED_LOCALE,
-  METATAGS_ID_BY_CAMPAIGN,
   useAffiliatesCampaignOfferConfig,
 } from '@/hooks/useAffiliatesCampaignOfferConfig';
 import { buildLocalizedPaths } from '@/lib/helpers/staticPaths';
@@ -32,7 +31,6 @@ const AffiliatesCampaign = ({ pathname, ...props }: AffiliatesCampaignProps): JS
       {...props}
       config={{
         heroImage,
-        metatagsId: METATAGS_ID_BY_CAMPAIGN[campaign],
         couponCode,
         couponCodeForLifetime: couponCode,
         popularPlanSize,

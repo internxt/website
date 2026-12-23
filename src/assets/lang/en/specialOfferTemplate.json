@@ -39,14 +39,28 @@
       "cleaner": "Cleaner",
       "vpn": "VPN",
       "meet": "Meet",
-      "mail": "Mail"
+      "mail": "Mail",
+      "photos": "Photos"
     },
-    "eyebrow": "Christmas edition",
+    "eyebrow": "{{campaign}} edition",
     "title": "Unwrap the gift of privacy **for less**",
-    "subtitle": "Get {{discount}}% off lifetime plans",
-    "description": "This Christmas, give yourself something that won't end up in a drawer: lifetime encrypted cloud storage with post-quantum encryption, plus Internxt's award-winning privacy suite. Pay once and your photos, files and memories stay protected for good.",
+    "subtitle": "Get {{discount}}% off all Internxt plans.",
+    "description": "This {{campaign}}, treat yourself to something that won’t end up in a drawer: encrypted cloud storage with post-quantum encryption and Internxt’s award-winning privacy suite. Choose an annual or lifetime plan (one-time payment) and keep your photos, files, and memories protected.",
+    "campaigns": {
+      "christmas": {
+        "campaign": "Christmas"
+      },
+      "newYear": {
+        "campaign": "New Year"
+      }
+    },
     "claimDeal": "Claim your gift",
-    "guarantee": "One-time payment · 30-day money-back guarantee"
+    "guarantee": "Annual or lifetime plan · 30-day money-back guarantee",
+    "lifetimeText": {
+      "subtitle": "Get {{discount}}% off lifetime plans",
+      "description": "This {{campaign}}, give yourself something that won't end up in a drawer: lifetime encrypted cloud storage with post-quantum encryption, plus Internxt's award-winning privacy suite. Pay once and your photos, files and memories stay protected for good.",
+      "guarantee": "One-time payment · 30-day money-back guarantee"
+    }
   },
   "ReviewSection": {
     "forbes": "Internxt consolidates its position as an European alternative to the tech giants",
