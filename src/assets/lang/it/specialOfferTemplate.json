@@ -38,14 +38,28 @@
       "cleaner": "Cleaner",
       "vpn": "VPN",
       "meet": "Meet",
-      "mail": "Mail"
+      "mail": "Mail",
+      "photos": "Photos"
     },
-    "eyebrow": "Edizione di Natale",
+    "eyebrow": "Edizione di {{campaign}}",
     "title": "Scarta il regalo della privacy **a meno**",
-    "subtitle": "Ottieni {{discount}}% di sconto sui piani a vita",
-    "description": "Questo Natale, regalati qualcosa che non finirà in un cassetto: cloud storage a vita con crittografia post-quantistica e la pluripremiata suite per la privacy di Internxt. Paghi una volta sola e le tue foto, i tuoi file e i tuoi ricordi restano protetti per sempre.",
+    "subtitle": "Ottieni {{discount}}% di sconto su tutti i piani Internxt.",
+    "description": "A {{campaign}}, regalati qualcosa che non finirà in un cassetto: cloud storage con crittografia post-quantistica e la pluripremiata suite per la privacy di Internxt. Scegli un piano annuale o a vita (pagamento unico) e mantieni le tue foto, i tuoi file e i tuoi ricordi protetti.",
+    "campaigns": {
+      "christmas": {
+        "campaign": "Natale"
+      },
+      "newYear": {
+        "campaign": "Capodanno"
+      }
+    },
     "claimDeal": "Rivendica il tuo regalo",
-    "guarantee": "Pagamento unico · 30 giorni di garanzia di rimborso"
+    "guarantee": "Piano annuale o a vita · 30 giorni di garanzia di rimborso",
+    "lifetimeText": {
+      "subtitle": "Ottieni {{discount}}% di sconto sui piani a vita",
+      "description": "A {{campaign}}, regalati qualcosa che non finirà in un cassetto: cloud storage a vita con crittografia post-quantistica e la pluripremiata suite per la privacy di Internxt. Paghi una volta sola e le tue foto, i tuoi file e i tuoi ricordi restano protetti per sempre.",
+      "guarantee": "Pagamento unico · 30 giorni di garanzia di rimborso"
+    }
   },
   "ReviewSection": {
     "forbes": "Internxt consolida la sua posizione come alternativa europea ai giganti tecnologici",

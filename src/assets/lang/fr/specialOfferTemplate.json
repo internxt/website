@@ -38,14 +38,28 @@
       "cleaner": "Cleaner",
       "vpn": "VPN",
       "meet": "Meet",
-      "mail": "Mail"
+      "mail": "Mail",
+      "photos": "Photos"
     },
-    "eyebrow": "Édition de Noël",
+    "eyebrow": "Édition {{campaign}}",
     "title": "Déballez le cadeau de la confidentialité **pour moins cher**",
-    "subtitle": "Obtenez {{discount}} % de réduction sur les plans à vie",
-    "description": "Ce Noël, offrez-vous quelque chose qui ne finira pas dans un tiroir : un stockage cloud à vie chiffré avec une cryptographie post-quantique et la suite de confidentialité primée d'Internxt. Payez une fois et vos photos, fichiers et souvenirs restent protégés pour toujours.",
+    "subtitle": "Obtenez {{discount}} % de réduction sur tous les plans Internxt.",
+    "description": "Ce {{campaign}}, offrez-vous quelque chose qui ne finira pas dans un tiroir : un stockage cloud chiffré avec une cryptographie post-quantique et la suite de confidentialité primée d'Internxt. Choisissez un plan annuel ou à vie (paiement unique) et gardez vos photos, fichiers et souvenirs protégés.",
+    "campaigns": {
+      "christmas": {
+        "campaign": "Noël"
+      },
+      "newYear": {
+        "campaign": "Nouvel An"
+      }
+    },
     "claimDeal": "Réclamer votre cadeau",
-    "guarantee": "Paiement unique · 30 jours satisfait ou remboursé"
+    "guarantee": "Plan annuel ou à vie · 30 jours satisfait ou remboursé",
+    "lifetimeText": {
+      "subtitle": "Obtenez {{discount}} % de réduction sur les plans à vie",
+      "description": "Ce {{campaign}}, offrez-vous quelque chose qui ne finira pas dans un tiroir : un stockage cloud à vie chiffré avec une cryptographie post-quantique et la suite de confidentialité primée d'Internxt. Payez une fois et vos photos, fichiers et souvenirs restent protégés pour toujours.",
+      "guarantee": "Paiement unique · 30 jours satisfait ou remboursé"
+    }
   },
   "ReviewSection": {
     "forbes": "Internxt consolide sa position en tant qu'alternative européenne aux géants technologiques",

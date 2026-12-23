@@ -39,14 +39,28 @@
       "cleaner": "Cleaner",
       "vpn": "VPN",
       "meet": "Meet",
-      "mail": "Mail"
+      "mail": "Mail",
+      "photos": "Photos"
     },
-    "eyebrow": "Edição de Natal",
+    "eyebrow": "Edição de {{campaign}}",
     "title": "Desembrulhe o presente da privacidade **por menos**",
-    "subtitle": "Ganhe {{discount}}% de desconto nos planos vitalícios",
-    "description": "Neste Natal, dê a si mesmo algo que não vai acabar numa gaveta: armazenamento na nuvem vitalício com criptografia pós-quântica e a premiada suíte de privacidade da Internxt. Pague uma vez e suas fotos, arquivos e memórias ficam protegidos para sempre.",
+    "subtitle": "Ganhe {{discount}}% de desconto em todos os planos Internxt.",
+    "description": "Neste {{campaign}}, dê a si mesmo algo que não vai acabar numa gaveta: armazenamento na nuvem com criptografia pós-quântica e a premiada suíte de privacidade da Internxt. Escolha um plano anual ou vitalício (pagamento único) e mantenha suas fotos, arquivos e memórias protegidos.",
+    "campaigns": {
+      "christmas": {
+        "campaign": "Natal"
+      },
+      "newYear": {
+        "campaign": "Ano Novo"
+      }
+    },
     "claimDeal": "Garantir seu presente",
-    "guarantee": "Pagamento único · 30 dias de garantia de reembolso"
+    "guarantee": "Plano anual ou vitalício · 30 dias de garantia de reembolso",
+    "lifetimeText": {
+      "subtitle": "Ganhe {{discount}}% de desconto nos planos vitalícios",
+      "description": "Neste {{campaign}}, dê a si mesmo algo que não vai acabar numa gaveta: armazenamento na nuvem vitalício com criptografia pós-quântica e a premiada suíte de privacidade da Internxt. Pague uma vez e suas fotos, arquivos e memórias ficam protegidos para sempre.",
+      "guarantee": "Pagamento único · 30 dias de garantia de reembolso"
+    }
   },
   "ReviewSection": {
     "forbes": "A Internxt consolida sua posição como alternativa europeia às gigantes da tecnologia",

@@ -38,14 +38,28 @@
       "cleaner": "Cleaner",
       "vpn": "VPN",
       "meet": "Meet",
-      "mail": "Mail"
+      "mail": "Mail",
+      "photos": "Photos"
     },
-    "eyebrow": "Edición de Navidad",
+    "eyebrow": "Edición de {{campaign}}",
     "title": "Desenvuelve el regalo de la privacidad **por menos**",
-    "subtitle": "Obtén un {{discount}}% de descuento en los planes de por vida",
-    "description": "Esta Navidad, regálate algo que no acabará en un cajón: almacenamiento en la nube de por vida con encriptación post-cuántica y la galardonada suite de privacidad de Internxt. Paga una vez y tus fotos, archivos y recuerdos quedan protegidos para siempre.",
+    "subtitle": "Obtén un {{discount}}% de descuento en todos los planes de Internxt.",
+    "description": "En {{campaign}}, regálate algo que no acabará en un cajón: almacenamiento en la nube con encriptación post-cuántica y la galardonada suite de privacidad de Internxt. Elige un plan anual o de por vida (pago único) y mantén tus fotos, archivos y recuerdos protegidos.",
+    "campaigns": {
+      "christmas": {
+        "campaign": "Navidad"
+      },
+      "newYear": {
+        "campaign": "Año Nuevo"
+      }
+    },
     "claimDeal": "Reclamar tu regalo",
-    "guarantee": "Pago único · 30 días de garantía de devolución"
+    "guarantee": "Plan anual o de por vida · 30 días de garantía de devolución",
+    "lifetimeText": {
+      "subtitle": "Obtén un {{discount}}% de descuento en los planes de por vida",
+      "description": "En {{campaign}}, regálate algo que no acabará en un cajón: almacenamiento en la nube de por vida con encriptación post-cuántica y la galardonada suite de privacidad de Internxt. Paga una vez y tus fotos, archivos y recuerdos quedan protegidos para siempre.",
+      "guarantee": "Pago único · 30 días de garantía de devolución"
+    }
   },
   "ReviewSection": {
     "forbes": "Internxt consolida su posición como alternativa europea a los gigantes tecnológicos",

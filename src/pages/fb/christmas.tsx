@@ -1,5 +1,6 @@
 import { GetStaticPropsContext } from 'next';
 import SpecialOfferCampaignTemplate from '@/components/templates/specialOfferCampaignTemplate';
+import { Campaign } from '@/lib/helpers/campaigns';
 import { PromoCodeName } from '@/lib/types';
 
 const ChristmasFb = (props) => {
@@ -22,7 +23,7 @@ export function getStaticProps(ctx: GetStaticPropsContext) {
       textContent,
       footerLang,
       config: {
-        metatagsId: 'christmas',
+        campaign: Campaign.Christmas,
         couponCode: PromoCodeName.META85,
         couponCodeForLifetime: PromoCodeName.META85,
         popularPlanSize: '3TB',

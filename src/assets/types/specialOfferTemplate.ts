@@ -1,3 +1,5 @@
+import { Campaign } from '@/lib/helpers/campaigns';
+
 export interface SpecialOfferText {
   HeroSection: HeroSection;
   PriorityHeroSection: PriorityHeroSection;
@@ -100,6 +102,8 @@ export interface HeroSection {
   claimDeal: string;
   eyebrow?: string;
   guarantee?: string;
+  campaigns?: Partial<Record<Campaign, Record<string, string>>>;
+  lifetimeText?: Partial<HeroSection>;
 }
 
 export interface PriorityHeroSection {
@@ -117,7 +121,7 @@ export interface Products {
   vpn: string;
   meet: string;
   mail: string;
-  ai?: string;
+  photos: string;
 }
 
 export interface NextGenSection {

@@ -1,26 +1,34 @@
-import { Brain, CellTower, CloudArrowUp, Envelope, Gift, ShieldPlus, Sparkle, VideoConference } from '@phosphor-icons/react';
+import { Aperture, CellTower, CloudArrowUp, Envelope, Gift, ShieldPlus, Sparkle, VideoConference } from '@phosphor-icons/react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { useRouter } from 'next/router';
 import { addLangToDriveURL } from '@/lib/auth';
 import { getImage } from '@/lib/getImage';
+import { Campaign } from '@/lib/helpers/campaigns';
 import { HeroSection } from '@/assets/types/specialOfferTemplate';
 import { HighlightText } from '../components/HighlightText';
+import { formatText } from '@/components/utils/format-text';
 
 interface GiftHeroSectionProps {
   textContent: HeroSection;
   percentOff: string;
+  campaign: Campaign;
+  lifetimeText?: boolean;
   image?: string;
   redirectUrl?: string;
 }
 
 export default function GiftHeroSection({
-  textContent,
+  textContent: langJson,
   percentOff,
+  campaign,
+  lifetimeText,
   image = '/images/campaigns/christmas/christmas-gift.webp',
   redirectUrl = '#billingButtons',
 }: Readonly<GiftHeroSectionProps>): JSX.Element {
   const router = useRouter();
+  const heroText = lifetimeText ? { ...langJson, ...langJson.lifetimeText } : langJson;
+  const textContent: HeroSection = formatText(heroText, langJson.campaigns?.[campaign] ?? {});
 
   const products = [
     { icon: CloudArrowUp, text: textContent.products.drive },
@@ -29,7 +37,7 @@ export default function GiftHeroSection({
     { icon: CellTower, text: textContent.products.vpn },
     { icon: VideoConference, text: textContent.products.meet },
     { icon: Envelope, text: textContent.products.mail },
-    { icon: Brain, text: textContent.products.ai },
+    { icon: Aperture, text: textContent.products.photos },
   ];
 
   const hasDiscount = percentOff !== '0';
@@ -92,7 +100,7 @@ export default function GiftHeroSection({
       <div className="hidden h-[500px] w-[562px] justify-center lg:flex">
         <Image
           src={getImage(image)}
-          alt="Internxt Christmas gift illustration"
+          alt="Internxt gift illustration"
           height={468}
           width={562}
           quality={100}

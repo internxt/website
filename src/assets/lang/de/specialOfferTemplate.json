@@ -38,14 +38,28 @@
       "cleaner": "Cleaner",
       "vpn": "VPN",
       "meet": "Meet",
-      "mail": "Mail"
+      "mail": "Mail",
+      "photos": "Photos"
     },
-    "eyebrow": "Weihnachtsedition",
+    "eyebrow": "{{campaign}}edition",
     "title": "Schenken Sie sich Privatsphäre **für weniger**",
-    "subtitle": "Erhalten Sie {{discount}}% Rabatt auf Lifetime-Pläne",
-    "description": "Schenken Sie sich zu Weihnachten etwas, das nicht in der Schublade landet: lebenslanger verschlüsselter Cloud-Speicher mit post-quantenischer Verschlüsselung und Internxts preisgekrönte Privatsphäre-Suite. Einmal zahlen und Ihre Fotos, Dateien und Erinnerungen bleiben für immer geschützt.",
+    "subtitle": "Erhalten Sie {{discount}}% Rabatt auf alle Internxt-Pläne.",
+    "description": "Schenken Sie sich in der {{campaign}}zeit etwas, das nicht in der Schublade landet: verschlüsselter Cloud-Speicher mit post-quantenischer Verschlüsselung und Internxts preisgekrönte Privatsphäre-Suite. Wählen Sie einen Jahres- oder Lifetime-Plan (einmalige Zahlung) und halten Sie Ihre Fotos, Dateien und Erinnerungen geschützt.",
+    "campaigns": {
+      "christmas": {
+        "campaign": "Weihnachts"
+      },
+      "newYear": {
+        "campaign": "Neujahrs"
+      }
+    },
     "claimDeal": "Geschenk einlösen",
-    "guarantee": "Einmalige Zahlung · 30 Tage Geld-zurück-Garantie"
+    "guarantee": "Jahres- oder Lifetime-Plan · 30 Tage Geld-zurück-Garantie",
+    "lifetimeText": {
+      "subtitle": "Erhalten Sie {{discount}}% Rabatt auf Lifetime-Pläne",
+      "description": "Schenken Sie sich in der {{campaign}}zeit etwas, das nicht in der Schublade landet: lebenslanger verschlüsselter Cloud-Speicher mit post-quantenischer Verschlüsselung und Internxts preisgekrönte Privatsphäre-Suite. Einmal zahlen und Ihre Fotos, Dateien und Erinnerungen bleiben für immer geschützt.",
+      "guarantee": "Einmalige Zahlung · 30 Tage Geld-zurück-Garantie"
+    }
   },
   "ReviewSection": {
     "forbes": "Internxt festigt seine Position als europäische Alternative zu den Tech-Giganten",

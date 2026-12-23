@@ -1,3 +1,4 @@
+import { useEffect, useState } from 'react';
 import { FooterText, MetatagsDescription, NavigationBarText } from '@/assets/types/layout/types';
 import { SpecialOfferText } from '@/assets/types/specialOfferTemplate';
 import Layout from '@/components/layout/Layout';
@@ -11,13 +12,15 @@ import FeaturesSection from '@/components/drive/FeaturesSection';
 import FloatingCtaSectionv2 from '@/components/shared/FloatingCtaSectionV2';
 import { PricingSectionWrapper } from '@/components/shared/pricing/PricingSectionWrapper';
 import usePricing from '@/hooks/usePricing';
+import { Campaign, fetchActiveCampaign } from '@/lib/helpers/campaigns';
 import { PromoCodeName } from '@/lib/types';
 import { stripeService } from '@/services/stripe.service';
 
 const CTA_ANCHOR = '#billingButtons';
 
 interface SpecialOfferCampaignConfig {
-  metatagsId: string;
+  campaign?: Campaign;
+  lifetimeText?: boolean;
   heroImage?: string;
   couponCode?: PromoCodeName;
   couponCodeForLifetime?: PromoCodeName;
@@ -43,7 +46,12 @@ const SpecialOfferCampaignTemplate = ({
   config,
   robots,
 }: SpecialOfferCampaignTemplateProps): JSX.Element => {
-  const metatags = metatagsDescriptions.find((desc) => desc.id === config.metatagsId);
+  const [activeCampaign, setActiveCampaign] = useState<Campaign>();
+  useEffect(() => {
+    fetchActiveCampaign().then(setActiveCampaign);
+  }, []);
+  const campaign = config.campaign ?? activeCampaign ?? Campaign.Christmas;
+  const metatags = metatagsDescriptions.find((desc) => desc.id === campaign);
 
   const {
     products,
@@ -105,6 +113,8 @@ const SpecialOfferCampaignTemplate = ({
       <GiftHeroSection
         textContent={textContent.GiftHeroSection}
         percentOff={percentOff}
+        campaign={campaign}
+        lifetimeText={config.lifetimeText}
         image={config.heroImage}
         redirectUrl={CTA_ANCHOR}
       />
