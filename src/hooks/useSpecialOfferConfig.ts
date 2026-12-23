@@ -275,6 +275,8 @@ export const ALLOWED_PATHS = [
   'primes21',
   'xerifetech',
   'maria',
+  'mohit',
+  'astech',
 ];
 
 export const ENFORCED_LOCALE: Record<string, string> = {
@@ -778,6 +780,8 @@ export const ANNUAL_DISCOUNT_PLANS_PATHS = new Set<string>([
   'primes21',
   'xerifetech',
   'maria',
+  'mohit',
+  'astech',
 ]);
 
 export const COUPON_CODES = {
@@ -1053,6 +1057,8 @@ export const COUPON_CODES = {
   primes21: PromoCodeName.primes21,
   xerifetech: PromoCodeName.xerifetech,
   maria: PromoCodeName.maria,
+  mohit: PromoCodeName.mohit,
+  astech: PromoCodeName.astech,
 };
 
 interface OfferConfig {
