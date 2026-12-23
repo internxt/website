@@ -48,7 +48,7 @@ const SpecialOfferCampaignTemplate = ({
 }: SpecialOfferCampaignTemplateProps): JSX.Element => {
   const [activeCampaign, setActiveCampaign] = useState<Campaign>();
   useEffect(() => {
-    fetchActiveCampaign().then(setActiveCampaign);
+    void fetchActiveCampaign().then(setActiveCampaign);
   }, []);
   const campaign = config.campaign ?? activeCampaign ?? Campaign.Christmas;
   const metatags = metatagsDescriptions.find((desc) => desc.id === campaign);
