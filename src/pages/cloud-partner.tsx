@@ -39,7 +39,7 @@ const CloudPartner = ({
 
   return (
     <Layout title={metatags.title} description={metatags.description}>
-      <Navbar cta={['becomePartner']} lang={lang} textContent={navbarText} fixed isLinksHidden hideLoginButton />
+      <Navbar cta={['becomePartner']} lang={lang} textContent={navbarText} fixed />
 
       <HeroSection textContent={textContent.HeroSection} />
 
