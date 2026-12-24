@@ -33,12 +33,12 @@ const CloudPartner = ({
   locale,
   relationalLinksText,
 }: CloudPartnerProps): JSX.Element => {
-  const metatags = metatagsDescription.filter((metatag) => metatag.id === 'cloud-partner')[0];
+  const metatags = metatagsDescription.find((metatag) => metatag.id === 'cloud-partner');
 
   const lang = locale as string;
 
   return (
-    <Layout title={metatags.title} description={metatags.description}>
+    <Layout title={metatags?.title ?? ''} description={metatags?.description ?? ''}>
       <Navbar cta={['becomePartner']} lang={lang} textContent={navbarText} fixed />
 
       <HeroSection textContent={textContent.HeroSection} />

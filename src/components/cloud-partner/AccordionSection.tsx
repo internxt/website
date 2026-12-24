@@ -37,7 +37,7 @@ export default function AccordionSection({ textContent }: AccordionSectionProps)
       <div className="flex w-full flex-col gap-8 px-5 lg:flex-row lg:gap-0 lg:pl-10 lg:pr-0 xl:pl-32 3xl:pl-80">
         <div className="w-full space-y-4 lg:w-auto">
           {cardTitles.map((title, index) => (
-            <div key={index} className="w-full overflow-hidden rounded-2xl bg-white lg:w-[544px]">
+            <div key={title} className="w-full overflow-hidden rounded-2xl bg-white lg:w-[544px]">
               <button
                 onClick={() => toggleAccordion(index)}
                 className={`flex w-full items-center px-8 text-left transition-all duration-700 ${

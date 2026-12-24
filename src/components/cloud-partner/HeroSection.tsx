@@ -10,7 +10,7 @@ interface HeroSectionProps {
   offsetNavbar?: boolean;
 }
 
-export default function HeroSection({ textContent, href = '#contactSalesForm', TitleTag = 'h1', offsetNavbar = true }: HeroSectionProps): JSX.Element {
+export default function HeroSection({ textContent, href = '#contactSalesForm', TitleTag = 'h1', offsetNavbar = true }: Readonly<HeroSectionProps>): JSX.Element {
   return (
     <section
       className={`flex flex-col items-center justify-between gap-10 px-5 pb-10 lg:flex-row lg:gap-16 lg:px-10 xl:px-32 3xl:px-80 ${offsetNavbar ? 'mt-20 pt-16 lg:mt-16 lg:pt-20' : 'pt-16 lg:pt-20'}`}
