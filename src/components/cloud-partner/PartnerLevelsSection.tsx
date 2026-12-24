@@ -5,7 +5,7 @@ interface PartnerLevelsSectionProps {
   textContent: CloudPartnerText['PartnerLevelsSection'];
 }
 
-export default function PartnerLevelsSection({ textContent }: PartnerLevelsSectionProps): JSX.Element {
+export default function PartnerLevelsSection({ textContent }: Readonly<PartnerLevelsSectionProps>): JSX.Element {
   const { columns, rows } = textContent;
   const renderCell = (value: PartnerLevelCell) => {
     if (value === true) return <span className="flex items-center gap-2"><Check size={20} weight="bold" className="shrink-0 text-primary" />{textContent.included}</span>;

@@ -8,7 +8,7 @@ interface PartnerRoutesSectionProps {
 
 const ICONS = [ShareNetwork, HardDrives, Code];
 
-export default function PartnerRoutesSection({ textContent }: PartnerRoutesSectionProps): JSX.Element {
+export default function PartnerRoutesSection({ textContent }: Readonly<PartnerRoutesSectionProps>): JSX.Element {
   return (
     <section className="flex w-full flex-col items-center gap-8 bg-neutral-17 px-5 py-10 lg:gap-16 lg:px-10 lg:py-20 xl:px-32 3xl:px-80">
       <div className="flex w-full max-w-[1000px] flex-col gap-6 lg:items-center lg:text-center">

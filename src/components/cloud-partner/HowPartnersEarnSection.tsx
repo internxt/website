@@ -20,7 +20,7 @@ const ICONS = [Tag, ShieldCheck, CalendarBlank];
 const formatStorage = (tb: number, lang: string) => (tb >= 1000 ? `${new Intl.NumberFormat(lang, { maximumFractionDigits: 2 }).format(tb / 1000)} PB` : `${tb} TB`);
 const formatEur = (value: number, lang: string, fractionDigits: number) => new Intl.NumberFormat(lang, { style: 'currency', currency: 'EUR', minimumFractionDigits: fractionDigits, maximumFractionDigits: fractionDigits }).format(value);
 
-export default function HowPartnersEarnSection({ textContent, lang }: HowPartnersEarnSectionProps): JSX.Element {
+export default function HowPartnersEarnSection({ textContent, lang }: Readonly<HowPartnersEarnSectionProps>): JSX.Element {
   const [storageTb, setStorageTb] = useState(DEFAULT_TB);
   const { calculator, packageIt } = textContent;
   const listPrice = formatEur(LIST_PRICE_EUR_PER_TB_MONTH, lang, 2);
