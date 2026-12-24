@@ -3,6 +3,20 @@ import { NextApiRequest, NextApiResponse } from 'next';
 
 import { getClientIp } from '@/utils/get-client-ip';
 
+interface ContactLead {
+  email: string;
+  name: string;
+  company: string;
+  phone: string;
+  storage: string;
+  help: string;
+  locale: string;
+  country?: string;
+  partnerType?: string;
+  backupSoftware?: string;
+  currentProvider?: string;
+}
+
 const KLAVIYO_PRIVATE_API_KEY = process.env.KLAVIYO_PRIVATE_API_KEY;
 const KLAVIYO_S3_LIST_ID = process.env.KLAVIYO_S3_CONTACT_LIST_ID;
 const KLAVIYO_API_URL = 'https://a.klaviyo.com/api';
@@ -36,7 +50,7 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
 
   requestTimestamps.set(ip, now);
 
-  const { email, name, company, phone, storage, help, locale } = req.body;
+  const { email, name, company, phone, storage, help, locale, country, partnerType, backupSoftware, currentProvider } = req.body;
 
   if (!email || !name || !company || !phone || !storage) {
     return res.status(400).json({ status: 'Error', message: 'Missing required fields' });
@@ -46,12 +60,12 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
     return res.status(400).json({ status: 'Error', message: 'Invalid email' });
   }
 
-  if (name.length > 100 || company.length > 100 || phone.length > 30 || (help && help.length > 1000)) {
+  if (name.length > 100 || company.length > 100 || phone.length > 30 || (help && help.length > 1000) || (currentProvider && currentProvider.length > 100)) {
     return res.status(400).json({ status: 'Error', message: 'Field too long' });
   }
 
   try {
-    await createS3Contact({ email, name, company, phone, storage, help: help || '', locale });
+    await createS3Contact({ email, name, company, phone, storage, help: help || '', locale, country, partnerType, backupSoftware, currentProvider });
     res.status(200).json({ status: 'Success' });
   } catch (error) {
     const axiosError = error as AxiosError;
@@ -59,36 +73,27 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
   }
 }
 
-const profileAttributes = (
-  email: string,
-  name: string,
-  company: string,
-  phone: string,
-  storage: string,
-  help: string,
-  locale: string,
-) => ({
-  email,
-  first_name: name,
-  locale,
-  properties: { company, phone, storage, help, origin_contact: 'S3' },
+const profileAttributes = (lead: ContactLead) => ({
+  email: lead.email,
+  first_name: lead.name,
+  locale: lead.locale,
+  properties: {
+    company: lead.company,
+    phone: lead.phone,
+    storage: lead.storage,
+    help: lead.help,
+    origin_contact: 'S3',
+    country: lead.country,
+    partner_type: lead.partnerType,
+    backup_software: lead.backupSoftware,
+    current_provider: lead.currentProvider,
+  },
 });
 
-async function getOrCreateProfile(
-  email: string,
-  name: string,
-  company: string,
-  phone: string,
-  storage: string,
-  help: string,
-  locale: string,
-): Promise<string> {
+async function getOrCreateProfile(lead: ContactLead): Promise<string> {
   try {
     const response = await klaviyoAxios.post<{ data: { id: string } }>('/profiles/', {
-      data: {
-        type: 'profile',
-        attributes: profileAttributes(email, name, company, phone, storage, help, locale),
-      },
+      data: { type: 'profile', attributes: profileAttributes(lead) },
     });
     return response.data.data.id;
   } catch (error) {
@@ -97,11 +102,7 @@ async function getOrCreateProfile(
       const duplicateId = axiosError.response.data?.errors?.[0]?.meta?.duplicate_profile_id;
       if (duplicateId) {
         await klaviyoAxios.patch(`/profiles/${duplicateId}/`, {
-          data: {
-            type: 'profile',
-            id: duplicateId,
-            attributes: profileAttributes(email, name, company, phone, storage, help, locale),
-          },
+          data: { type: 'profile', id: duplicateId, attributes: profileAttributes(lead) },
         });
         return duplicateId;
       }
@@ -110,24 +111,8 @@ async function getOrCreateProfile(
   }
 }
 
-async function createS3Contact({
-  email,
-  name,
-  company,
-  phone,
-  storage,
-  help,
-  locale,
-}: {
-  email: string;
-  name: string;
-  company: string;
-  phone: string;
-  storage: string;
-  help: string;
-  locale: string;
-}) {
-  const profileId = await getOrCreateProfile(email, name, company, phone, storage, help, locale);
+async function createS3Contact(lead: ContactLead) {
+  const profileId = await getOrCreateProfile(lead);
 
   await klaviyoAxios.post(`/lists/${KLAVIYO_S3_LIST_ID}/relationships/profiles/`, {
     data: [{ type: 'profile', id: profileId }],
