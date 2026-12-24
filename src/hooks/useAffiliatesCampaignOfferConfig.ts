@@ -1,24 +1,6 @@
 import { useMemo } from 'react';
 import { PromoCodeName } from '@/lib/types';
 
-export type AffiliatesCampaign = 'christmas';
-
-export const CAMPAIGN_BY_PATH: Record<string, AffiliatesCampaign> = {
-  sale87: 'christmas',
-  cloudwards87: 'christmas',
-  privacy87: 'christmas',
-  xataka87: 'christmas',
-  heise87: 'christmas',
-  awde87: 'christmas',
-  igraal87: 'christmas',
-  shoop87: 'christmas',
-  tdes87: 'christmas',
-  tdpt87: 'christmas',
-  tdit87: 'christmas',
-  gpes87: 'christmas',
-  gpit87: 'christmas',
-};
-
 export const COUPON_CODES: Record<string, PromoCodeName> = {
   sale87: PromoCodeName.sale87,
   cloudwards87: PromoCodeName.cloudwards87,
@@ -27,6 +9,7 @@ export const COUPON_CODES: Record<string, PromoCodeName> = {
   heise87: PromoCodeName.heise87,
   awde87: PromoCodeName.awde87,
   igraal87: PromoCodeName.igraal87,
+  igraales87: PromoCodeName.igraales87,
   shoop87: PromoCodeName.shoop87,
   tdes87: PromoCodeName.tdes87,
   tdpt87: PromoCodeName.tdpt87,
@@ -44,6 +27,7 @@ export const ENFORCED_LOCALE: Record<string, string> = {
   xataka87: 'es',
   tdes87: 'es',
   gpes87: 'es',
+  igraales87: 'es',
 
   tdit87: 'it',
   gpit87: 'it',
@@ -51,19 +35,13 @@ export const ENFORCED_LOCALE: Record<string, string> = {
   tdpt87: 'pt-br',
 };
 
-export const METATAGS_ID_BY_CAMPAIGN: Record<AffiliatesCampaign, string> = {
-  christmas: 'christmas',
-};
-
-export const ALLOWED_PATHS = Object.keys(CAMPAIGN_BY_PATH);
+export const ALLOWED_PATHS = Object.keys(COUPON_CODES);
 
 export const HERO_IMAGE = '/images/campaigns/christmas/christmas-gift.webp';
 
 export const POPULAR_PLAN_SIZE = '3TB';
 
 interface AffiliatesCampaignOfferConfig {
-  selectedPathname: string | null;
-  campaign: AffiliatesCampaign | null;
   couponCode: PromoCodeName | undefined;
   heroImage: string;
   popularPlanSize: string;
@@ -71,12 +49,10 @@ interface AffiliatesCampaignOfferConfig {
 
 export const useAffiliatesCampaignOfferConfig = (pathname: string): AffiliatesCampaignOfferConfig =>
   useMemo(() => {
-    const campaign = CAMPAIGN_BY_PATH[pathname];
+    const couponCode = COUPON_CODES[pathname];
 
-    if (!campaign) {
+    if (!couponCode) {
       return {
-        selectedPathname: null,
-        campaign: null,
         couponCode: undefined,
         heroImage: HERO_IMAGE,
         popularPlanSize: POPULAR_PLAN_SIZE,
@@ -84,9 +60,7 @@ export const useAffiliatesCampaignOfferConfig = (pathname: string): AffiliatesCa
     }
 
     return {
-      selectedPathname: pathname,
-      campaign,
-      couponCode: COUPON_CODES[pathname],
+      couponCode,
       heroImage: HERO_IMAGE,
       popularPlanSize: POPULAR_PLAN_SIZE,
     };
