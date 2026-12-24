@@ -1,24 +1,156 @@
 {
   "HeroSection": {
-    "title": "Internxt Wiederverkäufer-Programm",
+    "title": "Internxt Partnerprogramm",
     "description": "S3-kompatibler, 100 % heißer Cloud-Speicher",
-    "cta": "Wiederverkäufer werden"
+    "tagline": "Einfacher Einstieg. Hohe Marge. Europäisch von Grund auf.",
+    "cta": "Partner werden"
   },
   "FeatureSection": {
     "title": "Internxt S3",
-    "description": "Mit dem Internxt Partnerprogramm bieten Sie Ihren Kunden schnellen Zugriff auf große Mengen an Cloud-Speicher zu festen, wettbewerbsfähigen Kosten und ohne zusätzliche Gebühren. Sparen Sie bis zu 80 % im Vergleich zu anderen Hyperscalern."
+    "description": "Mit dem Internxt Partnerprogramm bieten Sie Ihren Kunden schnellen Zugriff auf große Mengen an Cloud-Speicher zu festen, wettbewerbsfähigen Kosten und ohne zusätzliche Gebühren."
+  },
+  "PartnerRoutesSection": {
+    "title": "Drei Wege, Partner von Internxt zu werden",
+    "description": "Wählen Sie den Weg, der zu Ihrem Vertrieb passt. Gleicher Speicher, gleiche Regeln, ein Programm für ganz Europa.",
+    "cards": [
+      {
+        "title": "Distributoren",
+        "description": "Nehmen Sie Internxt S3 in Ihr Portfolio auf und bringen Sie es zu den MSPs und Resellern in Ihrem Gebiet.",
+        "bullets": [
+          "Sie legen Ihre eigenen Partnerpreise fest",
+          "Partner-Leads von Internxt in Ihrem Gebiet",
+          "Monatliche Abrechnung nach Verbrauch, eine Rechnung"
+        ],
+        "cta": "Distributor werden"
+      },
+      {
+        "title": "MSPs und Reseller",
+        "description": "Verkaufen Sie Internxt S3 weiter oder integrieren Sie es über Ihren Distributor in Ihren Managed-Backup-Service.",
+        "bullets": [
+          "Click-through-Vereinbarung, keine Mindestabnahme",
+          "Monatliche Abrechnung pro Kunden-Unterkonto",
+          "12-Monats-Kapazitätspakete für Jahresbestellungen",
+          "Vertriebs- und Technikschulungen, einsatzbereite Kampagnen-Kits"
+        ],
+        "cta": "Partner werden"
+      },
+      {
+        "title": "Service-Provider",
+        "description": "Backup-Anbieter und Hosting-Provider, die über die API ihren eigenen Speicherdienst auf Internxt S3 betreiben.",
+        "bullets": [
+          "Großhandelspreise bei verbindlichem Volumen",
+          "AWS-S3-kompatible API",
+          "Ein fester technischer Ansprechpartner"
+        ],
+        "cta": "Sprechen Sie mit uns"
+      }
+    ]
   },
   "AccordionSection": {
-    "title": "Vorteile des Internxt Wiederverkäufer-Programms",
-    "description": "Unser Wiederverkäufer-Programm bietet eine kostengünstige, hochwirksame Lösung für Datenzugriff, Backup und Archivierung.",
+    "title": "Vorteile des Internxt Partnerprogramms",
+    "description": "Unser Partnerprogramm bietet eine kostengünstige, hochwirksame Lösung für Datenzugriff, Backup und Archivierung.",
     "accordionSection": {
       "titles": ["Objektspeicher auf Unternehmensebene", "Preisgestaltung und Skalierbarkeit", "API-Zugang"],
       "descriptions": [
         "Erfüllen Sie die neuesten Standards für Daten-Compliance und -Management mit 11 Neunen (99,999999999 %) Datenhaltbarkeit, um einen sicheren und zuverlässigen Zugriff auf Petabytes an Daten mit schnellen Uploads und Downloads zu gewährleisten. Verkaufen Sie Petabytes an Speicher mit schnellen Upload- und Downloadgeschwindigkeiten über Ihre Webkonsole.",
-        "Verwalten Sie Kundenkonten über ein einziges Dashboard und genießen Sie feste Pay-as-you-go-Preise ohne zusätzliche Gebühren. Fügen Sie so viel Speicherplatz hinzu, wie Sie benötigen, um die Anforderungen der Partner zu erfüllen. Wir bieten eine unglaublich erschwingliche Kostenstruktur, damit Sie hohe Margen erzielen können, während Sie unsere Lösung weiterverkaufen.",
+        "Verwalten Sie Kundenkonten über ein einziges Dashboard und genießen Sie feste Pay-as-you-go-Preise ohne zusätzliche Gebühren. Fügen Sie so viel Speicherplatz hinzu, wie Sie benötigen, um die Anforderungen der Partner zu erfüllen. Wir bieten eine unglaublich erschwingliche Kostenstruktur, damit Sie [hohe Margen](#earn) erzielen können, während Sie unsere Lösung weiterverkaufen.",
         "Der API-Zugang erleichtert es Ihnen, Partner zu verwalten, zu kontrollieren, wo Daten gespeichert werden, und sicher auf Ressourcen zuzugreifen – alles über eine einzige Schnittstelle. Zentralisieren Sie die Benutzerverwaltung, verbessern Sie die Datenkontrolle und ermöglichen Sie einen sicheren, maßgeschneiderten Speicherzugriff."
       ]
     }
+  },
+  "HowPartnersEarnSection": {
+    "title": "So verdienen Partner",
+    "description": "Ein empfohlener Listenpreis. Sie entscheiden, was Ihre Kunden zahlen, und nichts auf unserer Seite schmälert Ihre Marge.",
+    "listPriceLabel": "pro TB und Monat, empfohlener Listenpreis",
+    "points": [
+      {
+        "title": "Sie legen Ihren eigenen Preis fest",
+        "description": "Internxt empfiehlt einen Listenpreis und schreibt Distributoren oder Partnern nie vor, was sie verlangen."
+      },
+      {
+        "title": "Keine Egress-, API- oder versteckten Gebühren",
+        "description": "Wiederherstellungen und Migrationen kosten Ihre Kunden nichts extra, sodass keine Streitigkeiten über überraschende Rechnungen bei Ihnen landen."
+      },
+      {
+        "title": "Zwei Abrechnungsmodelle",
+        "description": "Monatlicher Verbrauch pro Kunden-Unterkonto oder vorausbezahlte 12-Monats-Kapazitätspakete für jährliche Bestellungen."
+      }
+    ],
+    "calculator": {
+      "title": "Schätzen Sie Ihre Einnahmen",
+      "description": "Bewegen Sie den Regler, um zu sehen, was Internxt S3 für Ihr Geschäft wert sein kann.",
+      "storageLabel": "Verwalteter Speicher",
+      "revenueLabel": "Jährliche Speicherausgaben Ihrer Kunden zum Listenpreis",
+      "marginTitle": "Ihre Marge",
+      "marginDescription": "Wird mit Ihren Partnerpreisen angezeigt",
+      "marginLocked": "Nach der Registrierung",
+      "cta": "Partnerpreise anfordern",
+      "disclaimer": "Beispielrechnung zum empfohlenen Listenpreis von {{price}}. Partner- und Distributorenpreise finden Sie im Programmleitfaden."
+    },
+    "packageIt": {
+      "title": "Speicher ist der Anfang, nicht die ganze Marge",
+      "description": "Die meisten MSPs verdienen mehr, indem sie Internxt S3 in einen Managed-Backup-Service mit Preis pro Gerät oder pro Nutzer integrieren. Der Leitfaden Package it liefert Ihnen drei fertige Pakete als Ausgangspunkt.",
+      "cta": "Leitfaden beim Beitritt erhalten"
+    }
+  },
+  "PartnerLevelsSection": {
+    "title": "Zwei Partnerstufen",
+    "description": "Starten Sie kostenlos als Registered. Steigen Sie zu Premier auf, wenn Ihr Geschäft mit uns wächst.",
+    "columns": {
+      "feature": "Was Sie erhalten",
+      "registered": {
+        "title": "Registered",
+        "subtitle": "Kostenloser Beitritt"
+      },
+      "premier": {
+        "title": "Premier",
+        "subtitle": "Durch Volumen erreicht"
+      }
+    },
+    "included": "Enthalten",
+    "notIncluded": "Nicht enthalten",
+    "rows": [
+      {
+        "label": "So treten Sie bei",
+        "registered": "Partnerbedingungen online akzeptieren",
+        "premier": "50 TB abgerechnet oder 3 aktive Kunden"
+      },
+      {
+        "label": "Partnerpreise",
+        "registered": "Partnerrabatt",
+        "premier": "Höherer Partnerrabatt"
+      },
+      {
+        "label": "Konsolenzugang, Schulungen und Kampagnen-Kits",
+        "registered": true,
+        "premier": true
+      },
+      {
+        "label": "Prämie für Deal-Registrierung",
+        "registered": false,
+        "premier": "Neukunden ab 25 TB"
+      },
+      {
+        "label": "Leads vom Internxt Marketing",
+        "registered": false,
+        "premier": true
+      },
+      {
+        "label": "Eintrag im Partnerverzeichnis",
+        "registered": false,
+        "premier": true
+      },
+      {
+        "label": "Gemeinsamer Plan und Marketingmittel",
+        "registered": false,
+        "premier": "Auf Antrag"
+      },
+      {
+        "label": "Zertifizierung",
+        "registered": "Eine Person, Kurzschulung",
+        "premier": "Eine Vertriebs- und eine Technikzertifizierung"
+      }
+    ]
   },
   "ThreeCardsSection": {
     "title": "Skalieren Sie Ihr Speichergeschäft einfach",
@@ -32,9 +164,61 @@
       ]
     }
   },
+  "BuiltForBackupSection": {
+    "title": "Für Backup gemacht",
+    "description": "Richten Sie die Backup-Software, die Sie bereits nutzen, auf Internxt S3 und bewahren Sie eine externe Kopie auf, der Ihre Kunden vertrauen können.",
+    "cards": [
+      {
+        "title": "Bereit für Veeam und Acronis",
+        "description": "Schritt-für-Schritt-Anleitungen für Veeam Backup and Replication und Acronis Cyber Protect.",
+        "cta": "Einrichtungsanleitungen lesen"
+      },
+      {
+        "title": "Unveränderlichkeit mit Object Lock",
+        "description": "Schützen Sie Backup-Kopien mit S3 Object Lock vor Ransomware und versehentlichem Löschen."
+      },
+      {
+        "title": "Keine Mindestspeicherdauer",
+        "description": "Löschen Sie tägliche Inkremente nach Belieben. Sie zahlen nie für Tage, an denen Ihre Kunden nichts mehr speichern."
+      },
+      {
+        "title": "Europäische Regionen",
+        "description": "Wählen Sie, wo die Daten Ihrer Kunden liegen, einschließlich einer Region im Vereinigten Königreich. [Final list of regions to name]"
+      }
+    ]
+  },
   "TrustedSection": {
     "title": "Vertrauenswürdiger, europäischer Objektspeicher",
     "description": "Holen Sie sich den besten konformen Objektspeicher, Datenschutz und Sicherheit für alle Branchen. Wir ermöglichen eine redundante Datenspeicherung, die Daten über mehrere Server repliziert und verteilt, für extrem niedrige Latenzzeiten und ultraschnellen Datenzugriff."
+  },
+  "FaqSection": {
+    "title": "Fragen von Partnern",
+    "faq": [
+      {
+        "question": "Gibt es eine Mindestspeicherdauer?",
+        "answer": "Nein. Objekte werden nur für die Zeit abgerechnet, in der sie gespeichert sind. Das Löschen von Backup-Inkrementen kostet also nie extra. [Product to confirm in writing, with the minimum billing wording]"
+      },
+      {
+        "question": "Kaufe ich bei Internxt oder bei einem Distributor?",
+        "answer": "Bei einem autorisierten Distributor in Ihrem Land. Wo es noch keinen gibt, kaufen Sie direkt bei Internxt und wechseln zu gleichen oder besseren Konditionen, sobald einer unterschreibt. [Proposal]"
+      },
+      {
+        "question": "Wie funktioniert die Abrechnung?",
+        "answer": "Monatlich nachträglich, in Euro, mit einem Unterkonto pro Kunde und einer Rechnung. Reseller können auch vorausbezahlte 12-Monats-Kapazitätspakete kaufen. [Bundles not available yet]"
+      },
+      {
+        "question": "Wie funktioniert die Deal-Registrierung?",
+        "answer": "Premier-Partner registrieren Neukunden ab 25 TB. Wir entscheiden innerhalb von zwei Werktagen und schützen den Deal 90 Tage lang. [Proposal]"
+      },
+      {
+        "question": "Wie werden die Daten meiner Kunden verschlüsselt?",
+        "answer": "[Answer pending written confirmation from engineering]"
+      },
+      {
+        "question": "Welchen Support erhalten Partner?",
+        "answer": "Sie übernehmen den First-Level-Support für Ihre Kunden, wir kümmern uns um die Plattform. [Support hours and response times to be confirmed]"
+      }
+    ]
   },
   "ContactSales": {
     "title": "Vertrieb kontaktieren",
@@ -44,6 +228,14 @@
       "email": "E-Mail-Adresse",
       "company": "Firmenname",
       "phone": "Telefonnummer",
+      "country": "Land",
+      "countryPlaceholder": "Wählen Sie Ihr Land",
+      "partnerType": "Partnertyp",
+      "partnerTypeOptions": ["Auswählen", "Distributor", "MSP", "Reseller", "Service-Provider oder Backup-Anbieter"],
+      "backupSoftware": "Backup-Software",
+      "backupSoftwareOptions": ["Auswählen", "Veeam", "Acronis", "Andere", "Keine"],
+      "currentProvider": "Aktueller Speicheranbieter",
+      "currentProviderPlaceholder": "Zum Beispiel AWS S3 oder On-Premises",
       "howMuchStorage": "Wie viel Speicherplatz benötigen Sie?",
       "totalCharacters": " /1000",
       "options": ["Auswählen", "Weniger als 10 TB", "10 TB - 50 TB", "50 TB - 100 TB", "Mehr als 100 TB"],
