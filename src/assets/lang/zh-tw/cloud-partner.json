@@ -1,24 +1,143 @@
 {
   "HeroSection": {
-    "title": "Internxt 經銷商計劃",
+    "title": "Internxt 合作夥伴計劃",
     "description": "相容於 S3，100% 熱雲端儲存",
-    "cta": "成為經銷商"
+    "tagline": "輕鬆加入。高利潤。歐洲設計。",
+    "cta": "成為合作夥伴"
   },
   "FeatureSection": {
     "title": "Internxt S3",
-    "description": "透過 Internxt 合作夥伴計劃，您可以以固定且具競爭力的成本，為您的客戶提供對海量雲端儲存的快速存取，且無額外費用。與其他超大規模服務提供者相比，可節省高達 80% 的費用。"
+    "description": "透過 Internxt 合作夥伴計劃，您可以以固定且具競爭力的成本，為您的客戶提供對海量雲端儲存的快速存取，且無額外費用。"
+  },
+  "PartnerRoutesSection": {
+    "title": "與 Internxt 合作的三種方式",
+    "description": "選擇與您的銷售模式相符的路徑。同樣的儲存，同樣的規則，涵蓋全歐洲的同一個計劃。",
+    "cards": [
+      {
+        "title": "代理商",
+        "description": "將 Internxt S3 加入您的產品線，推廣給您所在區域的 MSP 和經銷商。",
+        "bullets": ["您自行設定合作夥伴價格", "Internxt 在您所在區域提供的合作夥伴潛在客戶", "按月依用量計費，一張發票"],
+        "cta": "成為代理商"
+      },
+      {
+        "title": "MSP 和經銷商",
+        "description": "透過您的代理商轉售 Internxt S3，或將其整合到您的託管備份服務中。",
+        "bullets": ["線上點選即簽協議，無最低承諾", "依客戶子帳戶按月計費", "針對年度訂單的 12 個月容量方案", "銷售和技術培訓，即用型行銷活動套件"],
+        "cta": "成為合作夥伴"
+      },
+      {
+        "title": "服務供應商",
+        "description": "透過 API 在 Internxt S3 上運行自有儲存服務的備份廠商和主機代管供應商。",
+        "bullets": ["承諾用量的批發價格", "相容 AWS S3 的 API", "專屬技術聯絡人"],
+        "cta": "聯絡我們"
+      }
+    ]
   },
   "AccordionSection": {
-    "title": "Internxt 經銷商計劃的優勢",
-    "description": "我們的經銷商計劃為資料存取、備份和歸檔提供了一種低成本、高影響力的解決方案。",
+    "title": "Internxt 合作夥伴計劃的優勢",
+    "description": "我們的合作夥伴計劃為資料存取、備份和歸檔提供了一種低成本、高影響力的解決方案。",
     "accordionSection": {
       "titles": ["企業級物件儲存", "定價和可擴展性", "API 存取"],
       "descriptions": [
         "滿足資料合規性和管理的最新標準，具有 11 個 9 的資料持久性，以確保透過快速的上傳和下載安全可靠地存取 PB 級資料。從您的 Web 主控台以快速的上傳和下載速度轉售 PB 級的儲存空間。",
-        "從單一儀表板管理客戶帳戶，享受無額外費用的隨用隨付固定定價。根據需要新增盡可能多的儲存空間以滿足合作夥伴的需求。我們提供極其經濟實惠的成本結構，讓您在轉售我們解決方案的同時賺取高額利潤。",
+        "從單一儀表板管理客戶帳戶，享受無額外費用的隨用隨付固定定價。根據需要新增盡可能多的儲存空間以滿足合作夥伴的需求。我們提供極其經濟實惠的成本結構，讓您在轉售我們解決方案的同時賺取[高額利潤](#earn)。",
         "API 存取使您能夠輕鬆地管理合作夥伴，控制資料儲存位置，並安全地存取資源，所有這些都可以從單一介面完成。集中使用者管理，改善資料控制，並實現安全、量身打造的儲存存取。"
       ]
     }
+  },
+  "HowPartnersEarnSection": {
+    "title": "合作夥伴如何獲利",
+    "description": "一個建議零售價。您決定客戶支付的價格，我們這邊不會侵蝕您的利潤。",
+    "listPriceLabel": "每 TB 每月，建議零售價",
+    "points": [
+      {
+        "title": "您自行定價",
+        "description": "Internxt 建議一個零售價，絕不限定代理商或合作夥伴的收費。"
+      },
+      {
+        "title": "無輸出流量費、API 費或隱藏費用",
+        "description": "還原和遷移不會讓您的客戶多花一分錢，因此不會有帳單糾紛落到您頭上。"
+      },
+      {
+        "title": "兩種計費方式",
+        "description": "依客戶子帳戶按月依用量計費，或針對年度採購訂單的 12 個月預付容量方案。"
+      }
+    ],
+    "calculator": {
+      "title": "估算您的收益",
+      "description": "拖曳滑桿，看看 Internxt S3 能為您的業務帶來多少價值。",
+      "storageLabel": "管理的儲存量",
+      "revenueLabel": "您的客戶每年依零售價的儲存支出",
+      "marginTitle": "您的利潤",
+      "marginDescription": "以您的合作夥伴價格顯示",
+      "marginLocked": "註冊後可見",
+      "cta": "取得合作夥伴價格",
+      "disclaimer": "範例依 {{price}} 的建議零售價計算。合作夥伴和代理商價格在計劃指南中提供。"
+    },
+    "packageIt": {
+      "title": "儲存只是開始，而非全部利潤",
+      "description": "大多數 MSP 透過將 Internxt S3 整合到依裝置或依使用者定價的託管備份服務中獲得更高收益。Package it 指南為您提供三個現成的方案作為起點。",
+      "cta": "加入時取得指南"
+    }
+  },
+  "PartnerLevelsSection": {
+    "title": "兩個合作夥伴等級",
+    "description": "免費從 Registered 開始。隨著您與我們業務的成長升級到 Premier。",
+    "columns": {
+      "feature": "您將獲得",
+      "registered": {
+        "title": "Registered",
+        "subtitle": "免費加入"
+      },
+      "premier": {
+        "title": "Premier",
+        "subtitle": "憑業務量取得"
+      }
+    },
+    "included": "包含",
+    "notIncluded": "不包含",
+    "rows": [
+      {
+        "label": "如何加入",
+        "registered": "線上接受合作夥伴條款",
+        "premier": "已計費 50 TB 或 3 個活躍客戶"
+      },
+      {
+        "label": "合作夥伴價格",
+        "registered": "合作夥伴折扣",
+        "premier": "更高的合作夥伴折扣"
+      },
+      {
+        "label": "主控台存取、培訓和行銷活動套件",
+        "registered": true,
+        "premier": true
+      },
+      {
+        "label": "商機註冊獎勵",
+        "registered": false,
+        "premier": "25 TB 以上的新客戶"
+      },
+      {
+        "label": "來自 Internxt 行銷部的潛在客戶",
+        "registered": false,
+        "premier": true
+      },
+      {
+        "label": "合作夥伴目錄展示",
+        "registered": false,
+        "premier": true
+      },
+      {
+        "label": "聯合計劃和行銷資金",
+        "registered": false,
+        "premier": "依申請"
+      },
+      {
+        "label": "認證",
+        "registered": "一人，短期課程",
+        "premier": "一名銷售和一名技術人員"
+      }
+    ]
   },
   "ThreeCardsSection": {
     "title": "輕鬆擴展您的儲存業務",
@@ -32,9 +151,57 @@
       ]
     }
   },
+  "BuiltForBackupSection": {
+    "title": "為備份而生",
+    "description": "將您已在使用的備份軟體指向 Internxt S3，為客戶保留一份值得信賴的異地副本。",
+    "cards": [
+      {
+        "title": "支援 Veeam 和 Acronis",
+        "description": "Veeam Backup and Replication 和 Acronis Cyber Protect 的逐步設定指南。",
+        "cta": "閱讀設定指南"
+      },
+      {
+        "title": "Object Lock 不可變性",
+        "description": "藉助 S3 Object Lock 保護備份副本免受勒索軟體和誤刪除的影響。"
+      },
+      {
+        "title": "無最短儲存期限",
+        "description": "可自由刪除每日增量。客戶不再儲存的日子，您永遠不必付費。"
+      },
+      {
+        "title": "歐洲區域",
+        "description": "選擇客戶資料的存放位置，包括英國區域。"
+      }
+    ]
+  },
   "TrustedSection": {
     "title": "值得信賴的歐洲物件儲存",
     "description": "為所有行業提供最佳且合規的物件儲存、資料保護和安全性。我們支援備援資料儲存，在多台伺服器上複製和分發資料，以實現超低延遲和超快速的資料存取。"
+  },
+  "FaqSection": {
+    "title": "合作夥伴常見問題",
+    "faq": [
+      {
+        "question": "是否有最短儲存期限？",
+        "answer": "沒有。物件僅依儲存時長計費，因此刪除備份增量永遠不會產生額外費用。"
+      },
+      {
+        "question": "我是向 Internxt 還是向代理商購買？",
+        "answer": "向您所在國家/地區的授權代理商購買。在尚無代理商的地區，您可直接向 Internxt 購買，並在代理商簽約後以相同或更優的條件轉移。"
+      },
+      {
+        "question": "如何計費？",
+        "answer": "按月後付，以歐元結算，每個客戶一個子帳戶，一張發票。經銷商還可以購買 12 個月的預付容量方案。"
+      },
+      {
+        "question": "商機註冊如何運作？",
+        "answer": "Premier 合作夥伴可註冊 25 TB 以上的新客戶。我們在兩個工作天內做出決定，並為該商機提供 90 天的保護。"
+      },
+      {
+        "question": "合作夥伴能獲得哪些支援？",
+        "answer": "您負責客戶的一線支援，我們負責平台。"
+      }
+    ]
   },
   "ContactSales": {
     "title": "聯絡銷售人員",
@@ -44,6 +211,14 @@
       "email": "電子郵件地址",
       "company": "公司名稱",
       "phone": "電話號碼",
+      "country": "國家/地區",
+      "countryPlaceholder": "選擇您的國家/地區",
+      "partnerType": "合作夥伴類型",
+      "partnerTypeOptions": ["選擇", "代理商", "MSP", "經銷商", "服務供應商或備份廠商"],
+      "backupSoftware": "備份軟體",
+      "backupSoftwareOptions": ["選擇", "Veeam", "Acronis", "其他", "無"],
+      "currentProvider": "目前的儲存供應商",
+      "currentProviderPlaceholder": "例如 AWS S3 或地端部署",
       "howMuchStorage": "您需要多少儲存空間？",
       "totalCharacters": " /1000",
       "options": ["選擇", "少於 10TB", "10TB - 50TB", "50TB - 100TB", "大於 100TB"],
