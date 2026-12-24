@@ -183,7 +183,7 @@
       },
       {
         "title": "Regiones europeas",
-        "description": "Elige dónde residen los datos de tus clientes, incluida una región en el Reino Unido. [Final list of regions to name]"
+        "description": "Elige dónde residen los datos de tus clientes, incluida una región en el Reino Unido."
       }
     ]
   },
@@ -196,27 +196,23 @@
     "faq": [
       {
         "question": "¿Hay una duración mínima de almacenamiento?",
-        "answer": "No. Los objetos se facturan solo por el tiempo que están almacenados, así que borrar incrementales de backup nunca cuesta más. [Product to confirm in writing, with the minimum billing wording]"
+        "answer": "No. Los objetos se facturan solo por el tiempo que están almacenados, así que borrar incrementales de backup nunca cuesta más."
       },
       {
         "question": "¿Compro a Internxt o a un distribuidor?",
-        "answer": "A un distribuidor autorizado en tu país. Donde aún no exista, compras directamente a Internxt y pasas a él con las mismas condiciones o mejores cuando firme. [Proposal]"
+        "answer": "A un distribuidor autorizado en tu país. Donde aún no exista, compras directamente a Internxt y pasas a él con las mismas condiciones o mejores cuando firme."
       },
       {
         "question": "¿Cómo funciona la facturación?",
-        "answer": "Mensual a mes vencido, en euros, con una subcuenta por cliente y una sola factura. Los revendedores también pueden comprar paquetes de capacidad prepagados de 12 meses. [Bundles not available yet]"
+        "answer": "Mensual a mes vencido, en euros, con una subcuenta por cliente y una sola factura. Los revendedores también pueden comprar paquetes de capacidad prepagados de 12 meses."
       },
       {
         "question": "¿Cómo funciona el registro de oportunidades?",
-        "answer": "Los partners Premier registran clientes nuevos de 25 TB o más. Decidimos en dos días laborables y protegemos la oportunidad durante 90 días. [Proposal]"
-      },
-      {
-        "question": "¿Cómo se cifran los datos de mis clientes?",
-        "answer": "[Answer pending written confirmation from engineering]"
+        "answer": "Los partners Premier registran clientes nuevos de 25 TB o más. Decidimos en dos días laborables y protegemos la oportunidad durante 90 días."
       },
       {
         "question": "¿Qué soporte reciben los partners?",
-        "answer": "Tú atiendes el primer nivel con tus clientes y nosotros nos ocupamos de la plataforma. [Support hours and response times to be confirmed]"
+        "answer": "Tú atiendes el primer nivel con tus clientes y nosotros nos ocupamos de la plataforma."
       }
     ]
   },

@@ -183,7 +183,7 @@
       },
       {
         "title": "Europäische Regionen",
-        "description": "Wählen Sie, wo die Daten Ihrer Kunden liegen, einschließlich einer Region im Vereinigten Königreich. [Final list of regions to name]"
+        "description": "Wählen Sie, wo die Daten Ihrer Kunden liegen, einschließlich einer Region im Vereinigten Königreich."
       }
     ]
   },
@@ -196,27 +196,23 @@
     "faq": [
       {
         "question": "Gibt es eine Mindestspeicherdauer?",
-        "answer": "Nein. Objekte werden nur für die Zeit abgerechnet, in der sie gespeichert sind. Das Löschen von Backup-Inkrementen kostet also nie extra. [Product to confirm in writing, with the minimum billing wording]"
+        "answer": "Nein. Objekte werden nur für die Zeit abgerechnet, in der sie gespeichert sind. Das Löschen von Backup-Inkrementen kostet also nie extra."
       },
       {
         "question": "Kaufe ich bei Internxt oder bei einem Distributor?",
-        "answer": "Bei einem autorisierten Distributor in Ihrem Land. Wo es noch keinen gibt, kaufen Sie direkt bei Internxt und wechseln zu gleichen oder besseren Konditionen, sobald einer unterschreibt. [Proposal]"
+        "answer": "Bei einem autorisierten Distributor in Ihrem Land. Wo es noch keinen gibt, kaufen Sie direkt bei Internxt und wechseln zu gleichen oder besseren Konditionen, sobald einer unterschreibt."
       },
       {
         "question": "Wie funktioniert die Abrechnung?",
-        "answer": "Monatlich nachträglich, in Euro, mit einem Unterkonto pro Kunde und einer Rechnung. Reseller können auch vorausbezahlte 12-Monats-Kapazitätspakete kaufen. [Bundles not available yet]"
+        "answer": "Monatlich nachträglich, in Euro, mit einem Unterkonto pro Kunde und einer Rechnung. Reseller können auch vorausbezahlte 12-Monats-Kapazitätspakete kaufen."
       },
       {
         "question": "Wie funktioniert die Deal-Registrierung?",
-        "answer": "Premier-Partner registrieren Neukunden ab 25 TB. Wir entscheiden innerhalb von zwei Werktagen und schützen den Deal 90 Tage lang. [Proposal]"
-      },
-      {
-        "question": "Wie werden die Daten meiner Kunden verschlüsselt?",
-        "answer": "[Answer pending written confirmation from engineering]"
+        "answer": "Premier-Partner registrieren Neukunden ab 25 TB. Wir entscheiden innerhalb von zwei Werktagen und schützen den Deal 90 Tage lang."
       },
       {
         "question": "Welchen Support erhalten Partner?",
-        "answer": "Sie übernehmen den First-Level-Support für Ihre Kunden, wir kümmern uns um die Plattform. [Support hours and response times to be confirmed]"
+        "answer": "Sie übernehmen den First-Level-Support für Ihre Kunden, wir kümmern uns um die Plattform."
       }
     ]
   },

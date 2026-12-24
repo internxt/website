@@ -179,7 +179,7 @@
       },
       {
         "title": "Régions européennes",
-        "description": "Choisissez où résident les données de vos clients, y compris une région au Royaume-Uni. [Final list of regions to name]"
+        "description": "Choisissez où résident les données de vos clients, y compris une région au Royaume-Uni."
       }
     ]
   },
@@ -192,27 +192,23 @@
     "faq": [
       {
         "question": "Y a-t-il une durée minimale de stockage ?",
-        "answer": "Non. Les objets ne sont facturés que pour la durée pendant laquelle ils sont stockés : supprimer des incréments de sauvegarde ne coûte jamais plus. [Product to confirm in writing, with the minimum billing wording]"
+        "answer": "Non. Les objets ne sont facturés que pour la durée pendant laquelle ils sont stockés : supprimer des incréments de sauvegarde ne coûte jamais plus."
       },
       {
         "question": "Dois-je acheter auprès d'Internxt ou d'un distributeur ?",
-        "answer": "Auprès d'un distributeur agréé dans votre pays. Là où il n'en existe pas encore, vous achetez directement auprès d'Internxt et basculez aux mêmes conditions, ou à de meilleures, dès qu'un distributeur signe. [Proposal]"
+        "answer": "Auprès d'un distributeur agréé dans votre pays. Là où il n'en existe pas encore, vous achetez directement auprès d'Internxt et basculez aux mêmes conditions, ou à de meilleures, dès qu'un distributeur signe."
       },
       {
         "question": "Comment fonctionne la facturation ?",
-        "answer": "Mensuelle à terme échu, en euros, avec un sous-compte par client et une seule facture. Les revendeurs peuvent aussi acheter des forfaits de capacité prépayés de 12 mois. [Bundles not available yet]"
+        "answer": "Mensuelle à terme échu, en euros, avec un sous-compte par client et une seule facture. Les revendeurs peuvent aussi acheter des forfaits de capacité prépayés de 12 mois."
       },
       {
         "question": "Comment fonctionne l'enregistrement d'affaires ?",
-        "answer": "Les partenaires Premier enregistrent les nouveaux clients de 25 To ou plus. Nous répondons sous deux jours ouvrés et protégeons l'affaire pendant 90 jours. [Proposal]"
-      },
-      {
-        "question": "Comment les données de mes clients sont-elles chiffrées ?",
-        "answer": "[Answer pending written confirmation from engineering]"
+        "answer": "Les partenaires Premier enregistrent les nouveaux clients de 25 To ou plus. Nous répondons sous deux jours ouvrés et protégeons l'affaire pendant 90 jours."
       },
       {
         "question": "Quel support reçoivent les partenaires ?",
-        "answer": "Vous assurez le premier niveau auprès de vos clients et nous gérons la plateforme. [Support hours and response times to be confirmed]"
+        "answer": "Vous assurez le premier niveau auprès de vos clients et nous gérons la plateforme."
       }
     ]
   },

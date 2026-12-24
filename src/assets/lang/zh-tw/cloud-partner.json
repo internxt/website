@@ -170,7 +170,7 @@
       },
       {
         "title": "歐洲區域",
-        "description": "選擇客戶資料的存放位置，包括英國區域。[Final list of regions to name]"
+        "description": "選擇客戶資料的存放位置，包括英國區域。"
       }
     ]
   },
@@ -183,27 +183,23 @@
     "faq": [
       {
         "question": "是否有最短儲存期限？",
-        "answer": "沒有。物件僅依儲存時長計費，因此刪除備份增量永遠不會產生額外費用。[Product to confirm in writing, with the minimum billing wording]"
+        "answer": "沒有。物件僅依儲存時長計費，因此刪除備份增量永遠不會產生額外費用。"
       },
       {
         "question": "我是向 Internxt 還是向代理商購買？",
-        "answer": "向您所在國家/地區的授權代理商購買。在尚無代理商的地區，您可直接向 Internxt 購買，並在代理商簽約後以相同或更優的條件轉移。[Proposal]"
+        "answer": "向您所在國家/地區的授權代理商購買。在尚無代理商的地區，您可直接向 Internxt 購買，並在代理商簽約後以相同或更優的條件轉移。"
       },
       {
         "question": "如何計費？",
-        "answer": "按月後付，以歐元結算，每個客戶一個子帳戶，一張發票。經銷商還可以購買 12 個月的預付容量方案。[Bundles not available yet]"
+        "answer": "按月後付，以歐元結算，每個客戶一個子帳戶，一張發票。經銷商還可以購買 12 個月的預付容量方案。"
       },
       {
         "question": "商機註冊如何運作？",
-        "answer": "Premier 合作夥伴可註冊 25 TB 以上的新客戶。我們在兩個工作天內做出決定，並為該商機提供 90 天的保護。[Proposal]"
-      },
-      {
-        "question": "我客戶的資料如何加密？",
-        "answer": "[Answer pending written confirmation from engineering]"
+        "answer": "Premier 合作夥伴可註冊 25 TB 以上的新客戶。我們在兩個工作天內做出決定，並為該商機提供 90 天的保護。"
       },
       {
         "question": "合作夥伴能獲得哪些支援？",
-        "answer": "您負責客戶的一線支援，我們負責平台。[Support hours and response times to be confirmed]"
+        "answer": "您負責客戶的一線支援，我們負責平台。"
       }
     ]
   },

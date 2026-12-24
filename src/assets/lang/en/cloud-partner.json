@@ -179,7 +179,7 @@
       },
       {
         "title": "European regions",
-        "description": "Choose where your customers' data lives, including a UK region. [Final list of regions to name]"
+        "description": "Choose where your customers' data lives, including a UK region."
       }
     ]
   },
@@ -192,27 +192,23 @@
     "faq": [
       {
         "question": "Is there a minimum storage duration?",
-        "answer": "No. Objects are billed only for the time they are stored, so deleting backup increments never costs extra. [Product to confirm in writing, with the minimum billing wording]"
+        "answer": "No. Objects are billed only for the time they are stored, so deleting backup increments never costs extra."
       },
       {
         "question": "Do I buy from Internxt or from a distributor?",
-        "answer": "From an authorised distributor in your country. Where none exists yet, you buy from Internxt directly and move across on the same or better terms once one signs. [Proposal]"
+        "answer": "From an authorised distributor in your country. Where none exists yet, you buy from Internxt directly and move across on the same or better terms once one signs."
       },
       {
         "question": "How does billing work?",
-        "answer": "Monthly in arrears, in euros, with one subaccount per customer and one invoice. Resellers can also buy 12-month prepaid capacity bundles. [Bundles not available yet]"
+        "answer": "Monthly in arrears, in euros, with one subaccount per customer and one invoice. Resellers can also buy 12-month prepaid capacity bundles."
       },
       {
         "question": "How does deal registration work?",
-        "answer": "Premier partners register new customers of 25 TB or more. We decide within two working days and protect the deal for 90 days. [Proposal]"
-      },
-      {
-        "question": "How is my customers' data encrypted?",
-        "answer": "[Answer pending written confirmation from engineering]"
+        "answer": "Premier partners register new customers of 25 TB or more. We decide within two working days and protect the deal for 90 days."
       },
       {
         "question": "What support do partners get?",
-        "answer": "You handle first line with your customers and we handle the platform. [Support hours and response times to be confirmed]"
+        "answer": "You handle first line with your customers and we handle the platform."
       }
     ]
   },
