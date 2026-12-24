@@ -277,6 +277,7 @@ export const ALLOWED_PATHS = [
   'maria',
   'mohit',
   'astech',
+  'astrotim',
 ];
 
 export const ENFORCED_LOCALE: Record<string, string> = {
@@ -353,6 +354,7 @@ export const ENFORCED_LOCALE: Record<string, string> = {
   igraal85: 'de',
   shoop85: 'de',
   entropywse: 'de',
+  astrotim: 'de',
 
   // es
   alejavi: 'es',
@@ -782,6 +784,7 @@ export const ANNUAL_DISCOUNT_PLANS_PATHS = new Set<string>([
   'maria',
   'mohit',
   'astech',
+  'astrotim',
 ]);
 
 export const COUPON_CODES = {
@@ -1059,6 +1062,7 @@ export const COUPON_CODES = {
   maria: PromoCodeName.maria,
   mohit: PromoCodeName.mohit,
   astech: PromoCodeName.astech,
+  astrotim: PromoCodeName.astrotim,
 };
 
 interface OfferConfig {
