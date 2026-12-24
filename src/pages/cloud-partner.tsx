@@ -10,6 +10,11 @@ import HeroSection from '@/components/cloud-partner/HeroSection';
 import FeatureSection from '@/components/cloud-partner/FeatureSection';
 import ThreeCardsIconsSection from '@/components/shared/sections/ThreeCardsIconsSection';
 import AccordionSection from '@/components/cloud-partner/AccordionSection';
+import PartnerRoutesSection from '@/components/cloud-partner/PartnerRoutesSection';
+import HowPartnersEarnSection from '@/components/cloud-partner/HowPartnersEarnSection';
+import PartnerLevelsSection from '@/components/cloud-partner/PartnerLevelsSection';
+import BuiltForBackupSection from '@/components/cloud-partner/BuiltForBackupSection';
+import FAQSection from '@/components/shared/sections/FaqSection';
 
 interface CloudPartnerProps {
   metatagsDescription: MetatagsDescription[];
@@ -28,19 +33,25 @@ const CloudPartner = ({
   locale,
   relationalLinksText,
 }: CloudPartnerProps): JSX.Element => {
-  const metatags = metatagsDescription.filter((metatag) => metatag.id === 'cloud-object-storage')[0];
+  const metatags = metatagsDescription.filter((metatag) => metatag.id === 'cloud-partner')[0];
 
   const lang = locale as string;
 
   return (
     <Layout title={metatags.title} description={metatags.description}>
-      <Navbar cta={['default']} lang={lang} textContent={navbarText} fixed />
+      <Navbar cta={['becomePartner']} lang={lang} textContent={navbarText} fixed isLinksHidden hideLoginButton />
 
       <HeroSection textContent={textContent.HeroSection} />
 
       <FeatureSection textContent={textContent.FeatureSection} />
 
+      <PartnerRoutesSection textContent={textContent.PartnerRoutesSection} />
+
       <AccordionSection textContent={textContent.AccordionSection} />
+
+      <HowPartnersEarnSection textContent={textContent.HowPartnersEarnSection} lang={lang} />
+
+      <PartnerLevelsSection textContent={textContent.PartnerLevelsSection} />
 
       <ThreeCardsIconsSection
         textContent={textContent.ThreeCardsSection}
@@ -49,16 +60,19 @@ const CloudPartner = ({
         topSeparationBar
       />
 
+      <BuiltForBackupSection textContent={textContent.BuiltForBackupSection} />
+
       <TrustedObjectStorageSection textContent={textContent.TrustedSection} />
+
+      <FAQSection textContent={textContent.FaqSection} cardColor="bg-white" needsH2 />
 
       <ContactSalesForm
         textContent={textContent.ContactSales}
         locale={locale}
         needsBottomDivider={false}
-        isReseller={true}
       />
 
-      <Footer textContent={footerText} lang={lang} />
+      <Footer textContent={footerText} lang={lang} hideNewsletter hideDownloadApp />
     </Layout>
   );
 };

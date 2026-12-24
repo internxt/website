@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import ReactMarkdown from 'react-markdown';
 import { getImage } from '@/lib/getImage';
 import Image from 'next/image';
 import { CloudPartnerText } from '@/assets/types/cloud-partner';
@@ -26,17 +27,17 @@ export default function AccordionSection({ textContent }: AccordionSectionProps)
     <section className="flex h-min w-full flex-col items-center justify-center gap-8 bg-neutral-17 py-10 lg:h-min lg:gap-16 lg:py-20">
       <div className={`absolute left-8 right-8 top-0 h-[1px] bg-neutral-35 lg:bottom-0 lg:left-32 lg:right-32`}></div>
 
-      <div className="flex h-min flex-col justify-center gap-6">
+      <div className="flex h-min flex-col justify-center gap-6 px-5 text-center lg:px-0">
         <p className="text-center text-30 font-bold leading-tight text-gray-95 lg:text-3xl">{textContent.title}</p>
         <p className="whitespace-pre-line text-base font-normal leading-tight text-gray-55 lg:text-xl">
           {textContent.description}
         </p>
       </div>
 
-      <div className="flex w-full flex-row lg:w-full lg:pl-10 xl:pl-32 3xl:pl-80">
-        <div className="space-y-4">
+      <div className="flex w-full flex-col gap-8 px-5 lg:flex-row lg:gap-0 lg:pl-10 lg:pr-0 xl:pl-32 3xl:pl-80">
+        <div className="w-full space-y-4 lg:w-auto">
           {cardTitles.map((title, index) => (
-            <div key={index} className="w-[544px] overflow-hidden rounded-2xl bg-white">
+            <div key={index} className="w-full overflow-hidden rounded-2xl bg-white lg:w-[544px]">
               <button
                 onClick={() => toggleAccordion(index)}
                 className={`flex w-full items-center px-8 text-left transition-all duration-700 ${
@@ -55,14 +56,14 @@ export default function AccordionSection({ textContent }: AccordionSectionProps)
                 } overflow-hidden`}
               >
                 <div className="px-8 pb-8">
-                  <p className="text-base leading-tight text-gray-55 lg:text-base">{cardDescriptions[index]}</p>
+                  <ReactMarkdown className="markdown text-base leading-tight text-gray-55 lg:text-base">{cardDescriptions[index]}</ReactMarkdown>
                 </div>
               </div>
             </div>
           ))}
         </div>
 
-        <div className="relative ml-16 overflow-hidden rounded-lg">
+        <div className="relative overflow-hidden rounded-lg lg:ml-16">
           <Image
             key={`accordion-img-${openIndex}`}
             src={getImage(currentImage)}
