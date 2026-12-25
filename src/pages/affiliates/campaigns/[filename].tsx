@@ -4,7 +4,7 @@ import { SpecialOfferText } from '@/assets/types/specialOfferTemplate';
 import SpecialOfferCampaignTemplate from '@/components/templates/specialOfferCampaignTemplate';
 import {
   ALLOWED_PATHS,
-  CAMPAIGN_BY_PATH,
+  COUPON_CODES,
   ENFORCED_LOCALE,
   useAffiliatesCampaignOfferConfig,
 } from '@/hooks/useAffiliatesCampaignOfferConfig';
@@ -20,9 +20,9 @@ interface AffiliatesCampaignProps {
 }
 
 const AffiliatesCampaign = ({ pathname, ...props }: AffiliatesCampaignProps): JSX.Element => {
-  const { campaign, couponCode, heroImage, popularPlanSize } = useAffiliatesCampaignOfferConfig(pathname);
+  const { couponCode, heroImage, popularPlanSize } = useAffiliatesCampaignOfferConfig(pathname);
 
-  if (!campaign) {
+  if (!couponCode) {
     return <></>;
   }
 
@@ -48,9 +48,8 @@ export function getStaticPaths({ locales }) {
 
 export function getStaticProps(ctx: GetStaticPropsContext) {
   const pathname = ctx.params?.filename as string;
-  const campaign = CAMPAIGN_BY_PATH[pathname];
 
-  if (!campaign) {
+  if (!COUPON_CODES[pathname]) {
     return { notFound: true };
   }
 
