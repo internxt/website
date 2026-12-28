@@ -162,7 +162,7 @@ function SpecialOfferNewYear({
   );
 }
 
-export async function getStaticProps(ctx) {
+export function getStaticProps(ctx) {
   const lang = ctx.locale;
   const metatagsDescriptions = require(`@/assets/lang/${lang}/metatags-descriptions.json`);
   const navbarLang = require(`@/assets/lang/${lang}/navbar.json`);
