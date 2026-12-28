@@ -7,7 +7,7 @@ import Navbar from '@/components/layout/navbars/Navbar';
 import { FooterText, MetatagsDescription, NavigationBarText } from '@/assets/types/layout/types';
 import NewYearHeroSection from '@/components/specialoffer/NewYearHeroSection';
 import ResolutionsSection from '@/components/specialoffer/ResolutionsSection';
-import CtaSparkles from '@/components/specialoffer/CtaSparkles';
+import Sparkles from '@/components/specialoffer/Sparkles';
 import TrustedSection from '@/components/home/TrustedSection';
 import ReviewsSection from '@/components/home/ReviewsSection';
 import HorizontalScrollableSection from '@/components/home/HorizontalScrollableSection';
@@ -18,6 +18,13 @@ import { SpecialOfferText } from '@/assets/types/specialOfferTemplate';
 import { PromoCodeName } from '@/lib/types';
 
 const CTA_ANCHOR = '#billingButtons';
+const CTA_DOTS = [
+  'left-16 top-12 h-1 w-3 bg-[#F3DDA6]',
+  'bottom-10 left-[14%] h-1.5 w-1.5 bg-[#F3DDA6]',
+  'right-[10%] top-1/2 h-1 w-4 bg-blue-40',
+  'bottom-12 right-[26%] h-1.5 w-1.5 bg-blue-40',
+];
+const CTA_STARS = ['left-[22%] top-6 h-3 w-3 text-blue-30', 'right-[8%] top-10 h-4 w-4 text-[#F3DDA6]'];
 
 interface SpecialOfferNewYearProps {
   metatagsDescriptions: MetatagsDescription[];
@@ -112,16 +119,14 @@ function SpecialOfferNewYear({
       <FloatingCtaSectionv2
         textContent={langJson.newYearCtaSection}
         customText={
-          <>
-            <CtaSparkles />
-            <div className="flex flex-col items-center gap-4 px-4 text-center lg:px-0">
-              <p className="text-2xl font-semibold leading-tight text-white lg:text-4xl">{langJson.newYearCtaSection.title}</p>
-              <p className="text-base font-normal leading-tight text-blue-20 lg:w-[698px] lg:text-center lg:text-xl">
-                {parsePercentText(langJson.newYearCtaSection.description)}
-              </p>
-              <Link href={CTA_ANCHOR} className="mt-2 flex items-center gap-2 rounded-lg bg-primary px-5 py-3 text-lg font-medium text-white hover:bg-primary-dark"><Check className="h-5 w-5" weight="bold" />{langJson.newYearCtaSection.cta}</Link>
-            </div>
-          </>
+          <div className="flex flex-col items-center gap-4 px-4 text-center lg:px-0">
+            <Sparkles dots={CTA_DOTS} stars={CTA_STARS} className="hidden rounded-20 lg:block" />
+            <p className="text-2xl font-semibold leading-tight text-white lg:text-4xl">{langJson.newYearCtaSection.title}</p>
+            <p className="text-base font-normal leading-tight text-blue-20 lg:w-[698px] lg:text-center lg:text-xl">
+              {parsePercentText(langJson.newYearCtaSection.description)}
+            </p>
+            <Link href={CTA_ANCHOR} className="mt-2 flex items-center gap-2 rounded-lg bg-primary px-5 py-3 text-lg font-medium text-white hover:bg-primary-dark"><Check className="h-5 w-5" weight="bold" />{langJson.newYearCtaSection.cta}</Link>
+          </div>
         }
         bgGradientContainerColor="linear-gradient(279.29deg, #0c4499 3.25%, #041733 78.35%)"
         containerDetails="relative shadow-lg px-6"
