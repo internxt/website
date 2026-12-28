@@ -4,6 +4,7 @@ import { useRouter } from 'next/router';
 import { addLangToDriveURL } from '@/lib/auth';
 import { NewYearHeroSection as NewYearHeroSectionText } from '@/assets/types/specialOfferTemplate';
 import { HighlightText } from '../components/HighlightText';
+import { parseDynamicText } from '@/components/utils/parse-dynamic-text';
 import NewYearHeroIllustration from './NewYearHeroIllustration';
 import Sparkles from './Sparkles';
 
@@ -42,8 +43,7 @@ export default function NewYearHeroSection({
   ];
 
   const hasDiscount = percentOff !== '0';
-  const parsePercentText = (text: string) => text.replaceAll('{{discount}}', percentOff);
-  const description = parsePercentText(textContent.description).split(/(\*\*.*?\*\*)/);
+  const parsePercentText = (text: string) => parseDynamicText(text, { discount: percentOff });
 
   return (
     <section
@@ -74,7 +74,7 @@ export default function NewYearHeroSection({
             <span className="w-min whitespace-nowrap rounded-sm-6 border border-primary/20 bg-neutral-37 px-3 py-1.5 text-base font-semibold leading-tight text-primary">{parsePercentText(textContent.subtitle)}</span>
           )}
           <p className="font-regular text-lg leading-tight text-gray-80 lg:text-xl">
-            {description.map((part) => (part.startsWith('**') ? <strong key={part} className="font-semibold text-gray-100">{part.slice(2, -2)}</strong> : part))}
+            {textContent.description.split(/(\*\*.*?\*\*)/).map((part) => (part.startsWith('**') ? <strong key={part} className="font-semibold text-gray-100">{parsePercentText(part.slice(2, -2))}</strong> : part))}
           </p>
         </div>
 
