@@ -42,7 +42,7 @@ const AffiliatesCampaign = ({ pathname, ...props }: AffiliatesCampaignProps): JS
 export function getStaticPaths({ locales }) {
   return {
     paths: buildLocalizedPaths(locales, ALLOWED_PATHS),
-    fallback: 'blocking',
+    fallback: false,
   };
 }
 
