@@ -61,12 +61,64 @@
       "guarantee": "Einmalige Zahlung · 30 Tage Geld-zurück-Garantie"
     }
   },
+  "NewYearHeroSection": {
+    "products": {
+      "drive": "Drive",
+      "antivirus": "Antivirus",
+      "cleaner": "Cleaner",
+      "vpn": "VPN",
+      "meet": "Meet",
+      "mail": "Mail",
+      "photos": "Photos"
+    },
+    "eyebrow": "Neujahrs-Edition 2027",
+    "title": "Dieses Jahr: der Vorsatz, der **wirklich zählt**",
+    "subtitle": "{{discount}}% auf alle Pläne · Jährlich und Lifetime",
+    "description": "Kein Fitnessstudio, keine Diät. Der einfachste Vorsatz für 2027: Niemand außer Ihnen kann Ihre Dateien sehen. Post-Quanten-Verschlüsselung, Open Source und ein privates Ökosystem, mit **{{discount}}% Rabatt**, der automatisch angewendet wird.",
+    "checklist": ["Post-Quanten-Verschlüsselung", "Open Source und auditiert", "Vollständig privates Ökosystem"],
+    "cta": "Meinen Vorsatz einhalten",
+    "secondaryCta": "Pläne ansehen",
+    "guarantee": "Rabatt wird automatisch angewendet · 30 Tage Geld-zurück-Garantie",
+    "illustration": {
+      "month": "Januar",
+      "year": "2027",
+      "listTitle": "Vorsätze 2027",
+      "discarded": ["Ins Fitnessstudio gehen", "Eine Sprache lernen"],
+      "kept": "Meine Dateien, nur für mich"
+    }
+  },
   "ReviewSection": {
     "forbes": "Internxt festigt seine Position als europäische Alternative zu den Tech-Giganten",
     "deloitte": "Erhielt den Deloitte Fast 50 Award für die am schnellsten wachsenden Unternehmen",
     "techradar": "Ein Cloud-Speicheranbieter mit Schwerpunkt auf Datenschutz und Sicherheit",
     "fortune": "Internxt baut ein Internet auf, in dem Datenschutz und Sicherheit an erster Stelle stehen",
     "trustpilot": "Jede Menge privater, sicherer Speicherplatz. Toller Support. Definitiv preiswert."
+  },
+  "ResolutionsSection": {
+    "eyebrow": "Vorsätze 2027",
+    "title": "Drei Vorsätze, die Sie wirklich einhalten",
+    "description": "Jeder ist eine Säule von Internxt, und alle drei sind in jedem Plan enthalten. Sie haken sie an dem Tag ab, an dem Sie sich anmelden.",
+    "meaningTitle": "Was das für Sie bedeutet",
+    "cards": {
+      "postQuantum": {
+        "label": "Vorsatz 1",
+        "title": "Meine Dateien sollen noch in vielen Jahren privat bleiben",
+        "description": "Post-Quanten-Verschlüsselung: Ihre Dateien werden mit Algorithmen geschützt, die den Quantencomputern der Zukunft standhalten.",
+        "meaning": "Was Sie 2027 speichern, bleibt für andere unlesbar: Wenn die Technologie voranschreitet, schreitet Internxt mit."
+      },
+      "openSource": {
+        "label": "Vorsatz 2",
+        "title": "Nur dem vertrauen, was ich überprüfen kann",
+        "description": "Open Source und auditiert: Unser Code ist auf GitHub öffentlich und wird von unabhängigen Prüfern kontrolliert.",
+        "meaning": "Sie müssen uns nicht glauben: Jeder kann überprüfen, dass wir tun, was wir sagen."
+      },
+      "zeroKnowledge": {
+        "label": "Vorsatz 3",
+        "title": "Niemand soll meine Daten analysieren oder verkaufen",
+        "description": "Zero-Knowledge-Ökosystem: Drive, Photos, Mail, Meet, VPN und Antivirus, ohne dass Internxt Ihre Inhalte sehen kann.",
+        "meaning": "Ihre Dateien gehören Ihnen. Wir sehen sie nicht, wir analysieren sie nicht und wir verkaufen sie nicht."
+      }
+    }
   },
   "TrustedBySection": {
     "description": "Bei Internxt geht es darum, die Kontrolle zu behalten. Mit Internxt haben Sie die Gewissheit, dass Ihre Daten verschlüsselt und geschützt sind und Ihr digitales Leben Ihnen gehört."
@@ -95,6 +147,11 @@
     "title": "Maximale Privatsphäre mit {{discount}}% Rabatt",
     "description": "Erlangen Sie Seelenruhe mit diesem exklusiven Rabatt. Totale Privatsphäre und Sicherheit.",
     "cta": "Einladung annehmen"
+  },
+  "newYearCtaSection": {
+    "title": "Neues Jahr. Eine Cloud, die Ihre Dateien nicht lesen kann.",
+    "description": "Starten Sie 2027 mit {{discount}}% Rabatt auf jeden Plan, jährlich oder Lifetime. Keine Codes, kein Kleingedrucktes: Der Rabatt ist bereits angewendet.",
+    "cta": "Geschützt in 2027 starten"
   },
   "ctaSection2": {
     "title": "Der privateste Cloud-Speicher der Welt",

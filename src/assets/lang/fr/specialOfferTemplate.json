@@ -61,12 +61,64 @@
       "guarantee": "Paiement unique · 30 jours satisfait ou remboursé"
     }
   },
+  "NewYearHeroSection": {
+    "products": {
+      "drive": "Drive",
+      "antivirus": "Antivirus",
+      "cleaner": "Cleaner",
+      "vpn": "VPN",
+      "meet": "Meet",
+      "mail": "Mail",
+      "photos": "Photos"
+    },
+    "eyebrow": "Édition Nouvel An 2027",
+    "title": "Cette année, tenez la résolution qui **compte vraiment**",
+    "subtitle": "{{discount}} % sur tous les plans · Annuel et à vie",
+    "description": "Ni salle de sport ni régime. La résolution la plus facile de 2027 : que personne d'autre que vous ne puisse voir vos fichiers. Chiffrement post-quantique, code open source et un écosystème privé, avec une **remise de {{discount}} %** appliquée automatiquement.",
+    "checklist": ["Chiffrement post-quantique", "Open source et audité", "Écosystème entièrement privé"],
+    "cta": "Tenir ma résolution",
+    "secondaryCta": "Voir les plans",
+    "guarantee": "Remise appliquée automatiquement · 30 jours satisfait ou remboursé",
+    "illustration": {
+      "month": "Janvier",
+      "year": "2027",
+      "listTitle": "Résolutions 2027",
+      "discarded": ["Aller à la salle de sport", "Apprendre une langue"],
+      "kept": "Mes fichiers, rien que pour moi"
+    }
+  },
   "ReviewSection": {
     "forbes": "Internxt consolide sa position en tant qu'alternative européenne aux géants technologiques",
     "deloitte": "A reçu le prix Deloitte Fast 50, qui récompense les entreprises à la croissance la plus rapide",
     "techradar": "Un fournisseur de stockage cloud très axé sur la confidentialité et la sécurité",
     "fortune": "Internxt construit un internet où la confidentialité et la sécurité passent en premier",
     "trustpilot": "Des tonnes d'espace privé et sécurisé. Excellent support. Vraiment rentable."
+  },
+  "ResolutionsSection": {
+    "eyebrow": "Résolutions 2027",
+    "title": "Trois résolutions que vous allez vraiment tenir",
+    "description": "Chacune est un pilier d'Internxt et toutes les trois sont incluses dans tous les plans. Vous les cochez le jour de votre inscription.",
+    "meaningTitle": "Ce que cela signifie pour vous",
+    "cards": {
+      "postQuantum": {
+        "label": "Résolution 1",
+        "title": "Que mes fichiers restent privés pendant de longues années",
+        "description": "Chiffrement post-quantique : vos fichiers sont protégés par des algorithmes conçus pour résister aux ordinateurs quantiques du futur.",
+        "meaning": "Ce que vous stockez en 2027 restera illisible pour les autres : même si la technologie progresse, Internxt progressera aussi."
+      },
+      "openSource": {
+        "label": "Résolution 2",
+        "title": "Ne me fier qu'à ce que je peux vérifier",
+        "description": "Open source et audité : notre code est public sur GitHub et révisé par des auditeurs indépendants.",
+        "meaning": "Vous n'avez pas à nous croire sur parole : n'importe qui peut vérifier que nous faisons ce que nous disons."
+      },
+      "zeroKnowledge": {
+        "label": "Résolution 3",
+        "title": "Que personne n'analyse ni ne vende mes données",
+        "description": "Écosystème à connaissance nulle : Drive, Photos, Mail, Meet, VPN et Antivirus, sans qu'Internxt puisse voir votre contenu.",
+        "meaning": "Vos fichiers sont à vous. Nous ne les voyons pas, nous ne les analysons pas et nous ne les vendons pas."
+      }
+    }
   },
   "TrustedBySection": {
     "description": "Internxt, c'est avant tout une question de contrôle. Avec Internxt, vous avez l'esprit tranquille en sachant que vos données sont chiffrées, protégées et que votre vie numérique vous appartient."
@@ -95,6 +147,11 @@
     "title": "Confidentialité Maximale avec {{discount}} % de réduction",
     "description": "Obtenez la tranquillité d'esprit avec cette remise exclusive. Confidentialité et sécurité totales.",
     "cta": "Accepter l'invitation"
+  },
+  "newYearCtaSection": {
+    "title": "Nouvelle année. Un cloud qui ne peut pas lire vos fichiers.",
+    "description": "Commencez 2027 avec {{discount}} % de réduction sur n'importe quel plan, annuel ou à vie. Sans codes ni petits caractères : la réduction est déjà appliquée.",
+    "cta": "Commencer 2027 protégé"
   },
   "ctaSection2": {
     "title": "Le stockage cloud le plus privé au monde",
