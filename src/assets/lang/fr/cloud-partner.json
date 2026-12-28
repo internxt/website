@@ -12,8 +12,8 @@
   "PartnerRoutesSection": {
     "title": "Trois façons de devenir partenaire d'Internxt",
     "description": "Choisissez la voie qui correspond à votre façon de vendre. Le même stockage, les mêmes règles, un seul programme pour toute l'Europe.",
-    "cards": [
-      {
+    "cards": {
+      "distributors": {
         "title": "Distributeurs",
         "description": "Ajoutez Internxt S3 à votre catalogue et proposez-le aux MSP et aux revendeurs de votre territoire.",
         "bullets": [
@@ -23,7 +23,7 @@
         ],
         "cta": "Devenir distributeur"
       },
-      {
+      "mspsResellers": {
         "title": "MSP et revendeurs",
         "description": "Revendez Internxt S3, ou intégrez-le à votre service de sauvegarde managée, via votre distributeur.",
         "bullets": [
@@ -34,13 +34,13 @@
         ],
         "cta": "Devenir partenaire"
       },
-      {
+      "serviceProviders": {
         "title": "Fournisseurs de services",
         "description": "Éditeurs de sauvegarde et hébergeurs qui exploitent leur propre service de stockage sur Internxt S3 via l'API.",
         "bullets": ["Tarifs de gros sur volume engagé", "API compatible AWS S3", "Un interlocuteur technique dédié"],
         "cta": "Parlons-en"
       }
-    ]
+    }
   },
   "AccordionSection": {
     "title": "Avantages du programme partenaire d'Internxt",
@@ -58,20 +58,20 @@
     "title": "Comment gagnent les partenaires",
     "description": "Un seul prix public recommandé. Vous décidez de ce que paient vos clients, et rien de notre côté ne vient rogner votre marge.",
     "listPriceLabel": "par To et par mois, prix public recommandé",
-    "points": [
-      {
+    "points": {
+      "ownPrice": {
         "title": "Vous fixez votre propre prix",
         "description": "Internxt recommande un prix public et n'impose jamais ce que facturent les distributeurs ou les partenaires."
       },
-      {
+      "noHiddenFees": {
         "title": "Pas de frais de sortie, d'API ni de frais cachés",
         "description": "Les restaurations et les migrations ne coûtent rien de plus à vos clients : aucun litige de facture surprise ne vous retombe dessus."
       },
-      {
+      "twoWaysToBill": {
         "title": "Deux modes de facturation",
         "description": "Consommation mensuelle par sous-compte client, ou forfaits de capacité prépayés de 12 mois pour les bons de commande annuels."
       }
-    ],
+    },
     "calculator": {
       "title": "Estimez vos revenus",
       "description": "Déplacez le curseur pour voir ce qu'Internxt S3 peut rapporter à votre entreprise.",

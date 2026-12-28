@@ -12,26 +12,26 @@
   "PartnerRoutesSection": {
     "title": "与 Internxt 合作的三种方式",
     "description": "选择与您的销售模式相匹配的路径。同样的存储，同样的规则，覆盖全欧洲的同一个计划。",
-    "cards": [
-      {
+    "cards": {
+      "distributors": {
         "title": "分销商",
         "description": "将 Internxt S3 加入您的产品线，推广给您所在区域的 MSP 和经销商。",
         "bullets": ["您自行设定合作伙伴价格", "Internxt 在您所在区域提供的合作伙伴线索", "按月按用量计费，一张发票"],
         "cta": "成为分销商"
       },
-      {
+      "mspsResellers": {
         "title": "MSP 和经销商",
         "description": "通过您的分销商转售 Internxt S3，或将其集成到您的托管备份服务中。",
         "bullets": ["在线点击即签协议，无最低承诺", "按客户子账户按月计费", "面向年度订单的 12 个月容量套餐", "销售和技术培训，即用型营销活动套件"],
         "cta": "成为合作伙伴"
       },
-      {
+      "serviceProviders": {
         "title": "服务提供商",
         "description": "通过 API 在 Internxt S3 上运行自有存储服务的备份厂商和托管服务提供商。",
         "bullets": ["承诺用量的批发价格", "兼容 AWS S3 的 API", "专属技术联系人"],
         "cta": "联系我们"
       }
-    ]
+    }
   },
   "AccordionSection": {
     "title": "Internxt 合作伙伴计划的优势",
@@ -49,20 +49,20 @@
     "title": "合作伙伴如何获利",
     "description": "一个建议零售价。您决定客户支付的价格，我们这边不会侵蚀您的利润。",
     "listPriceLabel": "每 TB 每月，建议零售价",
-    "points": [
-      {
+    "points": {
+      "ownPrice": {
         "title": "您自行定价",
         "description": "Internxt 建议一个零售价，绝不限定分销商或合作伙伴的收费。"
       },
-      {
+      "noHiddenFees": {
         "title": "无出站流量费、API 费或隐藏费用",
         "description": "恢复和迁移不会让您的客户多花一分钱，因此不会有账单纠纷落到您头上。"
       },
-      {
+      "twoWaysToBill": {
         "title": "两种计费方式",
         "description": "按客户子账户按月按用量计费，或面向年度采购订单的 12 个月预付容量套餐。"
       }
-    ],
+    },
     "calculator": {
       "title": "估算您的收益",
       "description": "拖动滑块，看看 Internxt S3 能为您的业务带来多少价值。",

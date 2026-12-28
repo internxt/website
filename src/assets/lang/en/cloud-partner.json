@@ -12,8 +12,8 @@
   "PartnerRoutesSection": {
     "title": "Three ways to partner with Internxt",
     "description": "Pick the route that matches how you sell. Same storage, same rules, one programme across Europe.",
-    "cards": [
-      {
+    "cards": {
+      "distributors": {
         "title": "Distributors",
         "description": "Add Internxt S3 to your line card and take it to the MSPs and resellers in your territory.",
         "bullets": [
@@ -23,7 +23,7 @@
         ],
         "cta": "Become a distributor"
       },
-      {
+      "mspsResellers": {
         "title": "MSPs and resellers",
         "description": "Resell Internxt S3, or build it into your managed backup service, through your distributor.",
         "bullets": [
@@ -34,13 +34,13 @@
         ],
         "cta": "Become a partner"
       },
-      {
+      "serviceProviders": {
         "title": "Service providers",
         "description": "Backup vendors and hosting providers who run their own storage service on Internxt S3 through the API.",
         "bullets": ["Committed-volume wholesale pricing", "AWS S3-compatible API", "A named technical contact"],
         "cta": "Talk to us"
       }
-    ]
+    }
   },
   "AccordionSection": {
     "title": "Benefits of Internxt’s partner programme",
@@ -58,20 +58,20 @@
     "title": "How partners earn",
     "description": "One recommended list price. You decide what your customers pay, and nothing on our side eats into your margin.",
     "listPriceLabel": "per TB per month, recommended list price",
-    "points": [
-      {
+    "points": {
+      "ownPrice": {
         "title": "You set your own price",
         "description": "Internxt recommends a list price and never fixes what distributors or partners charge."
       },
-      {
+      "noHiddenFees": {
         "title": "No egress, API or hidden fees",
         "description": "Restores and migrations cost your customers nothing extra, so no bill-shock disputes land on you."
       },
-      {
+      "twoWaysToBill": {
         "title": "Two ways to bill",
         "description": "Monthly consumption per customer subaccount, or 12-month prepaid capacity bundles for annual purchase orders."
       }
-    ],
+    },
     "calculator": {
       "title": "Estimate your earnings",
       "description": "Move the slider to see what Internxt S3 can be worth to your business.",

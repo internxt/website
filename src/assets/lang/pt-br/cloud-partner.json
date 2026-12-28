@@ -12,8 +12,8 @@
   "PartnerRoutesSection": {
     "title": "Três formas de ser parceiro da Internxt",
     "description": "Escolha o caminho que combina com a sua forma de vender. O mesmo armazenamento, as mesmas regras, um único programa em toda a Europa.",
-    "cards": [
-      {
+    "cards": {
+      "distributors": {
         "title": "Distribuidores",
         "description": "Adicione o Internxt S3 ao seu portfólio e leve-o aos MSPs e revendedores do seu território.",
         "bullets": [
@@ -23,7 +23,7 @@
         ],
         "cta": "Torne-se distribuidor"
       },
-      {
+      "mspsResellers": {
         "title": "MSPs e revendedores",
         "description": "Revenda o Internxt S3 ou integre-o ao seu serviço de backup gerenciado, por meio do seu distribuidor.",
         "bullets": [
@@ -34,7 +34,7 @@
         ],
         "cta": "Torne-se parceiro"
       },
-      {
+      "serviceProviders": {
         "title": "Provedores de serviços",
         "description": "Fornecedores de backup e provedores de hospedagem que operam seu próprio serviço de armazenamento sobre o Internxt S3 via API.",
         "bullets": [
@@ -44,7 +44,7 @@
         ],
         "cta": "Fale conosco"
       }
-    ]
+    }
   },
   "AccordionSection": {
     "title": "Vantagens do programa de parceiros da Internxt",
@@ -62,20 +62,20 @@
     "title": "Como os parceiros ganham",
     "description": "Um único preço de tabela recomendado. Você decide quanto seus clientes pagam, e nada do nosso lado reduz a sua margem.",
     "listPriceLabel": "por TB por mês, preço de tabela recomendado",
-    "points": [
-      {
+    "points": {
+      "ownPrice": {
         "title": "Você define seu próprio preço",
         "description": "A Internxt recomenda um preço de tabela e nunca fixa o que distribuidores ou parceiros cobram."
       },
-      {
+      "noHiddenFees": {
         "title": "Sem taxas de saída, de API ou ocultas",
         "description": "Restaurações e migrações não custam nada a mais para seus clientes, então nenhuma disputa por fatura inesperada cai no seu colo."
       },
-      {
+      "twoWaysToBill": {
         "title": "Duas formas de faturar",
         "description": "Consumo mensal por subconta de cliente ou pacotes de capacidade pré-pagos de 12 meses para pedidos de compra anuais."
       }
-    ],
+    },
     "calculator": {
       "title": "Estime seus ganhos",
       "description": "Mova o controle deslizante para ver quanto o Internxt S3 pode valer para o seu negócio.",
