@@ -37,6 +37,7 @@ export const EXCLUDED_PATHS_FOR_BANNER = [
   '/cloudwards',
   '/cloud-object-storage',
   '/cloud-object-storage/checkout',
+  '/cloud-partner',
   '/affiliates',
   '/black-friday',
   '/lifetime/celebration/singlesday',
@@ -64,7 +65,7 @@ export const EXCLUDED_PATHS_FOR_BANNER = [
   '/nas',
 ];
 
-export const EXCLUDED_PATHS_FOR_TOP_BANNER = ['/notification'];
+export const EXCLUDED_PATHS_FOR_TOP_BANNER = ['/notification', '/cloud-partner'];
 
 export const ROUTES_WITH_OWN_PAGES = ['ga', 'fb', 'affiliates/campaigns'];
 

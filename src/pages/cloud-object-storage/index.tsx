@@ -1,4 +1,5 @@
 import { CloudObjectStorageText } from '@/assets/types/cloud-object-storage';
+import { CloudPartnerText } from '@/assets/types/cloud-partner';
 import { FooterText, MetatagsDescription, NavigationBarText } from '@/assets/types/layout/types';
 import { CertificationsSection } from '@/components/cloud-object-storage/certificationsSections';
 import { HeroSection } from '@/components/cloud-object-storage/HeroSection';
@@ -17,6 +18,7 @@ import { sm_breadcrumb, sm_faq } from '@/components/utils/schema-markup-generato
 import Script from 'next/script';
 import { ContactSalesForm } from '@/components/shared/ContactSalesForm';
 import { PartnersSection } from '@/components/cloud-object-storage/PartnersSection';
+import PartnerHeroSection from '@/components/cloud-partner/HeroSection';
 
 interface CloudObjectStorageProps {
   metatagsDescription: MetatagsDescription[];
@@ -25,6 +27,7 @@ interface CloudObjectStorageProps {
   footerText: FooterText;
   locale: GetStaticPropsContext['locale'];
   relationalLinksText: any;
+  partnerHeroText: CloudPartnerText['HeroSection'];
 }
 
 const CloudObjectStorage = ({
@@ -34,6 +37,7 @@ const CloudObjectStorage = ({
   footerText,
   locale,
   relationalLinksText,
+  partnerHeroText,
 }: CloudObjectStorageProps): JSX.Element => {
   const metatags = metatagsDescription.filter((metatag) => metatag.id === 'cloud-object-storage')[0];
 
@@ -87,23 +91,7 @@ const CloudObjectStorage = ({
           needsDivider={false}
         />
 
-        <FloatingCtaSectionv2
-          textContent={textContent.CtaSectionV2}
-          url={'#storageSection'}
-          customText={
-            <div className="flex flex-col items-center gap-4 px-4 text-center lg:px-0">
-              <h2 className="text-2xl font-semibold leading-tight text-gray-95 lg:text-4xl">
-                {textContent.CtaSectionV2.title}
-              </h2>
-              <p className="text-base font-normal leading-tight text-gray-55 lg:w-[663px] lg:text-center lg:text-xl">
-                {textContent.CtaSectionV2.description}
-              </p>
-            </div>
-          }
-          bgGradientContainerColor="linear-gradient(115.95deg, rgba(244, 248, 255, 0.75) 10.92%, rgba(255, 255, 255, 0.08) 96.4%)"
-          containerDetails="backdrop-blur-[55px] shadow-[0px_4px_20px_0px_rgba(0,0,0,0.1)]"
-          bgPadding="px-10"
-        />
+        <PartnerHeroSection textContent={partnerHeroText} href="/cloud-partner" TitleTag="h2" offsetNavbar={false} />
 
         <FAQSection
           textContent={{
@@ -140,6 +128,7 @@ export function getStaticProps(ctx: GetStaticPropsContext) {
   const textContent = require(`@/assets/lang/${locale}/cloud-object-storage.json`);
   const footerText = require(`@/assets/lang/${locale}/footer.json`);
   const relationalLinksText = require(`@/assets/lang/${locale}/relational-links.json`);
+  const partnerHeroText = require(`@/assets/lang/${locale}/cloud-partner.json`).HeroSection;
 
   return {
     props: {
@@ -149,6 +138,7 @@ export function getStaticProps(ctx: GetStaticPropsContext) {
       footerText,
       locale,
       relationalLinksText,
+      partnerHeroText,
     },
   };
 }

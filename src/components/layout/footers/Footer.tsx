@@ -18,12 +18,14 @@ export default function Footer({
   textContent,
   lang,
   hideNewsletter,
+  hideDownloadApp,
   darkMode,
   breadcrumbItems,
 }: Readonly<{
   textContent: FooterText;
   lang: string;
   hideNewsletter?: boolean;
+  hideDownloadApp?: boolean;
   darkMode?: boolean;
   needsH2?: boolean;
   breadcrumbItems?: BreadcrumbItem[];
@@ -93,7 +95,9 @@ export default function Footer({
           />
         )}
 
+        {(!hideDownloadApp || !hideNewsletter) && (
         <div className="flex w-full flex-col gap-6 p-6 lg:flex-row lg:justify-between lg:gap-8 lg:p-0">
+          {!hideDownloadApp && (
           <div className="flex w-full flex-row items-end gap-6 lg:w-[48%] xl:w-[43%] 2xl:w-[35%]">
             <div className="flex flex-1 flex-col items-start justify-between gap-9">
               <div className="flex flex-col gap-2">
@@ -146,6 +150,7 @@ export default function Footer({
               />
             </div>
           </div>
+          )}
 
           {!hideNewsletter && (
             <div className="flex w-full flex-col gap-3 lg:w-1/3 2xl:w-1/3">
@@ -197,8 +202,11 @@ export default function Footer({
             </div>
           )}
         </div>
+        )}
 
+        {(!hideDownloadApp || !hideNewsletter) && (
         <div className={`w-full bg-green-120 ${darkMode ? 'bg-cool-gray-90' : 'bg-cool-gray-10'} h-[1px] lg:my-10`} />
+        )}
 
         <footer className="flex w-full items-center justify-center">
           <div className="hidden w-full flex-col items-center justify-center md:space-y-16 lg:flex">

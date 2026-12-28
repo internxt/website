@@ -1,24 +1,143 @@
 {
   "HeroSection": {
-    "title": "Internxt 经销商计划",
+    "title": "Internxt 合作伙伴计划",
     "description": "兼容 S3，100% 热云存储",
-    "cta": "成为经销商"
+    "tagline": "轻松加入。高利润。欧洲设计。",
+    "cta": "成为合作伙伴"
   },
   "FeatureSection": {
     "title": "Internxt S3",
-    "description": "通过 Internxt 合作伙伴计划，您可以以固定且具有竞争力的成本为您客户提供对海量云存储的快速访问，且无额外费用。与其他超大规模服务提供商相比，可节省高达 80% 的费用。"
+    "description": "通过 Internxt 合作伙伴计划，您可以以固定且具有竞争力的成本为您客户提供对海量云存储的快速访问，且无额外费用。"
+  },
+  "PartnerRoutesSection": {
+    "title": "与 Internxt 合作的三种方式",
+    "description": "选择与您的销售模式相匹配的路径。同样的存储，同样的规则，覆盖全欧洲的同一个计划。",
+    "cards": [
+      {
+        "title": "分销商",
+        "description": "将 Internxt S3 加入您的产品线，推广给您所在区域的 MSP 和经销商。",
+        "bullets": ["您自行设定合作伙伴价格", "Internxt 在您所在区域提供的合作伙伴线索", "按月按用量计费，一张发票"],
+        "cta": "成为分销商"
+      },
+      {
+        "title": "MSP 和经销商",
+        "description": "通过您的分销商转售 Internxt S3，或将其集成到您的托管备份服务中。",
+        "bullets": ["在线点击即签协议，无最低承诺", "按客户子账户按月计费", "面向年度订单的 12 个月容量套餐", "销售和技术培训，即用型营销活动套件"],
+        "cta": "成为合作伙伴"
+      },
+      {
+        "title": "服务提供商",
+        "description": "通过 API 在 Internxt S3 上运行自有存储服务的备份厂商和托管服务提供商。",
+        "bullets": ["承诺用量的批发价格", "兼容 AWS S3 的 API", "专属技术联系人"],
+        "cta": "联系我们"
+      }
+    ]
   },
   "AccordionSection": {
-    "title": "Internxt 经销商计划的优势",
-    "description": "我们的经销商计划为数据访问、备份和归档提供了一种低成本、高影响力的解决方案。",
+    "title": "Internxt 合作伙伴计划的优势",
+    "description": "我们的合作伙伴计划为数据访问、备份和归档提供了一种低成本、高影响力的解决方案。",
     "accordionSection": {
       "titles": ["企业级对象存储", "定价和可扩展性", "API 访问"],
       "descriptions": [
         "满足数据合规性和管理的最新标准，具有 11 个 9 的数据持久性，以确保通过快速的上传和下载安全可靠地访问 PB 级数据。从您的 Web 控制台以快速的上传和下载速度转售 PB 级的存储空间。",
-        "从单个仪表板管理客户帐户，享受无额外费用的即用即付固定定价。根据需要添加尽可能多的存储空间以满足合作伙伴的需求。我们提供极其经济实惠的成本结构，让您在转售我们解决方案的同时赚取高额利润。",
+        "从单个仪表板管理客户帐户，享受无额外费用的即用即付固定定价。根据需要添加尽可能多的存储空间以满足合作伙伴的需求。我们提供极其经济实惠的成本结构，让您在转售我们解决方案的同时赚取[高额利润](#earn)。",
         "API 访问使您能够轻松地管理合作伙伴，控制数据存储位置，并安全地访问资源，所有这些都可以从一个界面完成。集中用户管理，改善数据控制，并实现安全、量身定制的存储访问。"
       ]
     }
+  },
+  "HowPartnersEarnSection": {
+    "title": "合作伙伴如何获利",
+    "description": "一个建议零售价。您决定客户支付的价格，我们这边不会侵蚀您的利润。",
+    "listPriceLabel": "每 TB 每月，建议零售价",
+    "points": [
+      {
+        "title": "您自行定价",
+        "description": "Internxt 建议一个零售价，绝不限定分销商或合作伙伴的收费。"
+      },
+      {
+        "title": "无出站流量费、API 费或隐藏费用",
+        "description": "恢复和迁移不会让您的客户多花一分钱，因此不会有账单纠纷落到您头上。"
+      },
+      {
+        "title": "两种计费方式",
+        "description": "按客户子账户按月按用量计费，或面向年度采购订单的 12 个月预付容量套餐。"
+      }
+    ],
+    "calculator": {
+      "title": "估算您的收益",
+      "description": "拖动滑块，看看 Internxt S3 能为您的业务带来多少价值。",
+      "storageLabel": "管理的存储量",
+      "revenueLabel": "您的客户每年按零售价的存储支出",
+      "marginTitle": "您的利润",
+      "marginDescription": "以您的合作伙伴价格显示",
+      "marginLocked": "注册后可见",
+      "cta": "获取合作伙伴价格",
+      "disclaimer": "示例按 {{price}} 的建议零售价计算。合作伙伴和分销商价格在计划指南中提供。"
+    },
+    "packageIt": {
+      "title": "存储只是开始，而非全部利润",
+      "description": "大多数 MSP 通过将 Internxt S3 集成到按设备或按用户定价的托管备份服务中获得更高收益。Package it 指南为您提供三个现成的套餐作为起点。",
+      "cta": "加入时获取指南"
+    }
+  },
+  "PartnerLevelsSection": {
+    "title": "两个合作伙伴级别",
+    "description": "免费从 Registered 开始。随着您与我们业务的增长升级到 Premier。",
+    "columns": {
+      "feature": "您将获得",
+      "registered": {
+        "title": "Registered",
+        "subtitle": "免费加入"
+      },
+      "premier": {
+        "title": "Premier",
+        "subtitle": "凭业务量获得"
+      }
+    },
+    "included": "包含",
+    "notIncluded": "不包含",
+    "rows": [
+      {
+        "label": "如何加入",
+        "registered": "在线接受合作伙伴条款",
+        "premier": "已计费 50 TB 或 3 个活跃客户"
+      },
+      {
+        "label": "合作伙伴价格",
+        "registered": "合作伙伴折扣",
+        "premier": "更高的合作伙伴折扣"
+      },
+      {
+        "label": "控制台访问、培训和营销活动套件",
+        "registered": true,
+        "premier": true
+      },
+      {
+        "label": "商机注册奖励",
+        "registered": false,
+        "premier": "25 TB 及以上的新客户"
+      },
+      {
+        "label": "来自 Internxt 市场部的线索",
+        "registered": false,
+        "premier": true
+      },
+      {
+        "label": "合作伙伴目录展示",
+        "registered": false,
+        "premier": true
+      },
+      {
+        "label": "联合计划和市场资金",
+        "registered": false,
+        "premier": "按申请"
+      },
+      {
+        "label": "认证",
+        "registered": "一人，短期课程",
+        "premier": "一名销售和一名技术人员"
+      }
+    ]
   },
   "ThreeCardsSection": {
     "title": "轻松扩展您的存储业务",
@@ -32,9 +151,57 @@
       ]
     }
   },
+  "BuiltForBackupSection": {
+    "title": "为备份而生",
+    "description": "将您已在使用的备份软件指向 Internxt S3，为客户保留一份值得信赖的异地副本。",
+    "cards": [
+      {
+        "title": "支持 Veeam 和 Acronis",
+        "description": "Veeam Backup and Replication 和 Acronis Cyber Protect 的分步设置指南。",
+        "cta": "阅读设置指南"
+      },
+      {
+        "title": "Object Lock 不可变性",
+        "description": "借助 S3 Object Lock 保护备份副本免受勒索软件和误删除的影响。"
+      },
+      {
+        "title": "无最短存储期限",
+        "description": "可自由删除每日增量。客户不再存储的日子，您永远不必付费。"
+      },
+      {
+        "title": "欧洲区域",
+        "description": "选择客户数据的存放位置，包括英国区域。"
+      }
+    ]
+  },
   "TrustedSection": {
     "title": "值得信赖的欧洲对象存储",
     "description": "为所有行业提供最佳且合规的对象存储、数据保护和安全性。我们支持冗余数据存储，在多台服务器上复制和分发数据，以实现超低延迟和超快速的数据访问。"
+  },
+  "FaqSection": {
+    "title": "合作伙伴常见问题",
+    "faq": [
+      {
+        "question": "是否有最短存储期限？",
+        "answer": "没有。对象仅按存储时长计费，因此删除备份增量永远不会产生额外费用。"
+      },
+      {
+        "question": "我是从 Internxt 还是从分销商购买？",
+        "answer": "从您所在国家/地区的授权分销商购买。在尚无分销商的地区，您可直接从 Internxt 购买，并在分销商签约后以相同或更优的条件转移。"
+      },
+      {
+        "question": "如何计费？",
+        "answer": "按月后付，以欧元结算，每个客户一个子账户，一张发票。经销商还可以购买 12 个月的预付容量套餐。"
+      },
+      {
+        "question": "商机注册如何运作？",
+        "answer": "Premier 合作伙伴可注册 25 TB 及以上的新客户。我们在两个工作日内做出决定，并为该商机提供 90 天的保护。"
+      },
+      {
+        "question": "合作伙伴能获得哪些支持？",
+        "answer": "您负责客户的一线支持，我们负责平台。"
+      }
+    ]
   },
   "ContactSales": {
     "title": "联系销售人员",
@@ -44,6 +211,14 @@
       "email": "电子邮件地址",
       "company": "公司名称",
       "phone": "电话号码",
+      "country": "国家/地区",
+      "countryPlaceholder": "选择您的国家/地区",
+      "partnerType": "合作伙伴类型",
+      "partnerTypeOptions": ["选择", "分销商", "MSP", "经销商", "服务提供商或备份厂商"],
+      "backupSoftware": "备份软件",
+      "backupSoftwareOptions": ["选择", "Veeam", "Acronis", "其他", "无"],
+      "currentProvider": "当前存储提供商",
+      "currentProviderPlaceholder": "例如 AWS S3 或本地部署",
       "howMuchStorage": "您需要多少存储空间？",
       "totalCharacters": " /1000",
       "options": ["选择", "少于 10TB", "10TB - 50TB", "50TB - 100TB", "大于 100TB"],
