@@ -163,25 +163,25 @@
   "BuiltForBackupSection": {
     "title": "Built for backup",
     "description": "Point the backup software you already use at Internxt S3 and keep an offsite copy your customers can trust.",
-    "cards": [
-      {
+    "cards": {
+      "setupGuides": {
         "title": "Veeam and Acronis ready",
         "description": "Step-by-step setup guides for Veeam Backup and Replication and Acronis Cyber Protect.",
         "cta": "Read the setup guides"
       },
-      {
+      "objectLock": {
         "title": "Object Lock immutability",
         "description": "Protect backup copies against ransomware and accidental deletion with S3 Object Lock."
       },
-      {
+      "noMinimumDuration": {
         "title": "No minimum storage duration",
         "description": "Delete daily increments freely. You never pay for days your customers no longer store."
       },
-      {
+      "europeanRegions": {
         "title": "European regions",
         "description": "Choose where your customers' data lives, including a UK region."
       }
-    ]
+    }
   },
   "TrustedSection": {
     "title": "Trusted, European object storage",

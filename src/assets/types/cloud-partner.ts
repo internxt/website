@@ -114,7 +114,7 @@ export interface Cards {
 export interface BuiltForBackupSection {
   title: string;
   description: string;
-  cards: BackupCard[];
+  cards: { setupGuides: BackupCard; objectLock: BackupCard; noMinimumDuration: BackupCard; europeanRegions: BackupCard };
 }
 
 export interface BackupCard {

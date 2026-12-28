@@ -167,25 +167,25 @@
   "BuiltForBackupSection": {
     "title": "Progettato per il backup",
     "description": "Punta il software di backup che già usi verso Internxt S3 e conserva una copia offsite di cui i tuoi clienti possano fidarsi.",
-    "cards": [
-      {
+    "cards": {
+      "setupGuides": {
         "title": "Pronto per Veeam e Acronis",
         "description": "Guide di configurazione passo passo per Veeam Backup and Replication e Acronis Cyber Protect.",
         "cta": "Leggi le guide di configurazione"
       },
-      {
+      "objectLock": {
         "title": "Immutabilità con Object Lock",
         "description": "Proteggi le copie di backup da ransomware e cancellazioni accidentali con S3 Object Lock."
       },
-      {
+      "noMinimumDuration": {
         "title": "Nessuna durata minima di archiviazione",
         "description": "Elimina liberamente gli incrementali giornalieri. Non paghi mai per giorni in cui i tuoi clienti non archiviano più."
       },
-      {
+      "europeanRegions": {
         "title": "Regioni europee",
         "description": "Scegli dove risiedono i dati dei tuoi clienti, inclusa una regione nel Regno Unito."
       }
-    ]
+    }
   },
   "TrustedSection": {
     "title": "Archiviazione a oggetti europea e affidabile",

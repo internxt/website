@@ -154,25 +154,25 @@
   "BuiltForBackupSection": {
     "title": "为备份而生",
     "description": "将您已在使用的备份软件指向 Internxt S3，为客户保留一份值得信赖的异地副本。",
-    "cards": [
-      {
+    "cards": {
+      "setupGuides": {
         "title": "支持 Veeam 和 Acronis",
         "description": "Veeam Backup and Replication 和 Acronis Cyber Protect 的分步设置指南。",
         "cta": "阅读设置指南"
       },
-      {
+      "objectLock": {
         "title": "Object Lock 不可变性",
         "description": "借助 S3 Object Lock 保护备份副本免受勒索软件和误删除的影响。"
       },
-      {
+      "noMinimumDuration": {
         "title": "无最短存储期限",
         "description": "可自由删除每日增量。客户不再存储的日子，您永远不必付费。"
       },
-      {
+      "europeanRegions": {
         "title": "欧洲区域",
         "description": "选择客户数据的存放位置，包括英国区域。"
       }
-    ]
+    }
   },
   "TrustedSection": {
     "title": "值得信赖的欧洲对象存储",
