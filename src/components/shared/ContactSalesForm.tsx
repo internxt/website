@@ -6,7 +6,6 @@ import { currencyService } from '@/services/currency.service';
 
 interface ContactSalesFormProps {
   textContent: any;
-  isReseller?: boolean;
   locale?: string;
   needsTopDivider?: boolean;
   needsBottomDivider?: boolean;
@@ -80,6 +79,11 @@ const PHONE_PREFIXES = [
   { code: '+974', flag: '🇶🇦', label: 'QA' },
 ];
 
+const PARTNER_TYPES = ['Distributor', 'MSP', 'Reseller', 'Service provider or backup vendor'];
+const BACKUP_SOFTWARE = ['Veeam', 'Acronis', 'Other', 'None'];
+const COUNTRY_CODES =
+  'AD AE AF AG AI AL AM AO AR AS AT AU AW AX AZ BA BB BD BE BF BG BH BI BJ BL BM BN BO BQ BR BS BT BW BY BZ CA CC CD CF CG CH CI CK CL CM CN CO CR CU CV CW CX CY CZ DE DJ DK DM DO DZ EC EE EG EH ER ES ET FI FJ FK FM FO FR GA GB GD GE GF GG GH GI GL GM GN GP GQ GR GT GU GW GY HK HN HR HT HU ID IE IL IM IN IO IQ IR IS IT JE JM JO JP KE KG KH KI KM KN KP KR KW KY KZ LA LB LC LI LK LR LS LT LU LV LY MA MC MD ME MF MG MH MK ML MM MN MO MP MQ MR MS MT MU MV MW MX MY MZ NA NC NE NF NG NI NL NO NP NR NU NZ OM PA PE PF PG PH PK PL PM PN PR PS PT PW PY QA RE RO RS RU RW SA SB SC SD SE SG SH SI SJ SK SL SM SN SO SR SS ST SV SX SY SZ TC TD TG TH TJ TK TL TM TN TO TR TT TV TW TZ UA UG US UY UZ VA VC VE VG VI VN VU WF WS YE YT ZA ZM ZW'.split(' ');
+
 const sleep = (ms: number) => new Promise((resolve) => setTimeout(resolve, ms));
 
 const shannonEntropy = (str: string): number => {
@@ -107,6 +111,11 @@ const isValidPhone = (phone: string): boolean => {
   return /^\+?[\d\s\-().]{7,20}$/.test(phone.trim());
 };
 
+const getCountryOptions = (locale: string) => {
+  const regionNames = new Intl.DisplayNames([locale], { type: 'region' });
+  return COUNTRY_CODES.map((code) => ({ code, name: regionNames.of(code) ?? code })).sort((a, b) => a.name.localeCompare(b.name, locale));
+};
+
 const isFormDataLegitimate = (data: {
   name: string;
   company: string;
@@ -123,21 +132,26 @@ const isFormDataLegitimate = (data: {
 
 export const ContactSalesForm = ({
   textContent,
-  isReseller,
   locale,
   needsTopDivider = true,
   needsBottomDivider = true,
 }: ContactSalesFormProps) => {
+  const hasPartnerFields = Boolean(textContent.form.partnerType);
   const [formData, setFormData] = useState({
     name: '',
     company: '',
     email: '',
     phone: '',
+    country: '',
+    partnerType: '',
+    backupSoftware: '',
+    currentProvider: '',
     storage: '',
     help: '',
   });
 
   const [phonePrefix, setPhonePrefix] = useState('+34');
+  const [countryOptions, setCountryOptions] = useState<{ code: string; name: string }[]>([]);
   const [isFormValid, setIsFormValid] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [formStatus, setFormStatus] = useState<FormStatus>('default');
@@ -156,12 +170,16 @@ export const ContactSalesForm = ({
     })
   },[])
 
+  useEffect(() => {
+    if (hasPartnerFields) setCountryOptions(getCountryOptions(locale ?? 'en'));
+  }, [hasPartnerFields, locale]);
+
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => {
     const { id, value } = e.target;
 
     setFormData((prev) => {
       const updatedFormData = { ...prev, [id]: value };
-      const fieldsToValidate = ['name', 'company', 'email', 'phone', 'storage'];
+      const fieldsToValidate = ['name', 'company', 'email', 'phone', 'storage', ...(hasPartnerFields ? ['country', 'partnerType'] : [])];
       const isValid = fieldsToValidate.every((field) => updatedFormData[field].trim() !== '');
       setIsFormValid(isValid);
       return updatedFormData;
@@ -171,7 +189,7 @@ export const ContactSalesForm = ({
   const onSubmitSuccess = async () => {
     setFormStatus('success');
     await sleep(3000);
-    setFormData({ name: '', company: '', email: '', phone: '', storage: '', help: '' });
+    setFormData({ name: '', company: '', email: '', phone: '', country: '', partnerType: '', backupSoftware: '', currentProvider: '', storage: '', help: '' });
     setIsFormValid(false);
     setFormStatus('default');
   };
@@ -182,7 +200,7 @@ export const ContactSalesForm = ({
   };
 
   const handleSubmitDebounced = useCallback(
-    debounce(async (formData, phonePrefix, isReseller, locale, onSubmitSuccess, onSubmitError, setIsSubmitting) => {
+    debounce(async (formData, phonePrefix, locale, onSubmitSuccess, onSubmitError, setIsSubmitting) => {
       const fullPhone = `${phonePrefix} ${formData.phone}`.trim();
 
       if (!isFormDataLegitimate({ ...formData, phone: fullPhone })) {
@@ -191,16 +209,18 @@ export const ContactSalesForm = ({
       }
 
       setIsSubmitting(true);
-      const origin_contact = isReseller ? 'Reseller' : 'S3';
       const payload = {
         email: formData.email,
         name: formData.name,
         company: formData.company,
         phone: fullPhone,
-        origin_contact: origin_contact,
         help: formData.help,
         storage: formData.storage,
         locale: locale,
+        country: formData.country,
+        partnerType: formData.partnerType,
+        backupSoftware: formData.backupSoftware,
+        currentProvider: formData.currentProvider,
       };
 
       try {
@@ -219,7 +239,7 @@ export const ContactSalesForm = ({
 
   const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    handleSubmitDebounced(formData, phonePrefix, isReseller, locale, onSubmitSuccess, onSubmitError, setIsSubmitting);
+    handleSubmitDebounced(formData, phonePrefix, locale, onSubmitSuccess, onSubmitError, setIsSubmitting);
   };
 
   return (
@@ -313,6 +333,41 @@ export const ContactSalesForm = ({
                 </div>
               </div>
 
+              {hasPartnerFields && (
+                <>
+                  <div className="flex flex-col space-y-6 lg:flex-row lg:space-x-4 lg:space-y-0">
+                    <div className="relative w-full lg:w-1/2">
+                      <label className="mb-1 block text-sm" htmlFor="country">{textContent.form.country}</label>
+                      <select id="country" className={`w-full appearance-none rounded-lg border border-highlight bg-white px-3 py-2 ${formData.country === '' ? 'text-gray-40' : 'text-gray-100'}`} value={formData.country} onChange={handleChange}>
+                        <option value="" className="text-gray-40">{textContent.form.countryPlaceholder}</option>
+                        {countryOptions.map(({ code, name }) => <option key={code} value={code} className="text-gray-100">{name}</option>)}
+                      </select>
+                      <CaretDown className="pointer-events-none absolute right-6 top-1/2 h-6 w-6 transform text-gray-100" />
+                    </div>
+                    <div className="relative w-full lg:w-1/2">
+                      <label className="mb-1 block text-sm" htmlFor="partnerType">{textContent.form.partnerType}</label>
+                      <select id="partnerType" className={`w-full appearance-none rounded-lg border border-highlight bg-white px-3 py-2 ${formData.partnerType === '' ? 'text-gray-40' : 'text-gray-100'}`} value={formData.partnerType} onChange={handleChange}>
+                        {textContent.form.partnerTypeOptions.map((option, index) => <option key={option} value={index === 0 ? '' : PARTNER_TYPES[index - 1]} className={index === 0 ? 'text-gray-40' : 'text-gray-100'}>{option}</option>)}
+                      </select>
+                      <CaretDown className="pointer-events-none absolute right-6 top-1/2 h-6 w-6 transform text-gray-100" />
+                    </div>
+                  </div>
+
+                  <div className="flex flex-col space-y-6 lg:flex-row lg:space-x-4 lg:space-y-0">
+                    <div className="relative w-full lg:w-1/2">
+                      <label className="mb-1 block text-sm" htmlFor="backupSoftware">{textContent.form.backupSoftware}</label>
+                      <select id="backupSoftware" className={`w-full appearance-none rounded-lg border border-highlight bg-white px-3 py-2 ${formData.backupSoftware === '' ? 'text-gray-40' : 'text-gray-100'}`} value={formData.backupSoftware} onChange={handleChange}>
+                        {textContent.form.backupSoftwareOptions.map((option, index) => <option key={option} value={index === 0 ? '' : BACKUP_SOFTWARE[index - 1]} className={index === 0 ? 'text-gray-40' : 'text-gray-100'}>{option}</option>)}
+                      </select>
+                      <CaretDown className="pointer-events-none absolute right-6 top-1/2 h-6 w-6 transform text-gray-100" />
+                    </div>
+                    <div className="w-full lg:w-1/2">
+                      <label className="mb-1 block text-sm" htmlFor="currentProvider">{textContent.form.currentProvider}</label>
+                      <input id="currentProvider" type="text" maxLength={100} placeholder={textContent.form.currentProviderPlaceholder} className="w-full rounded-lg border border-highlight px-3 py-2 focus:outline-none" value={formData.currentProvider} onChange={handleChange} />
+                    </div>
+                  </div>
+                </>
+              )}
               <div className="relative">
                 <label className="mb-1 block text-sm" htmlFor="storage">
                   {textContent.form.howMuchStorage}

@@ -17,6 +17,7 @@ export interface Links {
   chooseStorage: string;
   checkout: string;
   business: string;
+  becomePartner: string;
 }
 
 export interface OurValues {

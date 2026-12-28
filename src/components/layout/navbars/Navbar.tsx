@@ -190,6 +190,12 @@ export default function Navbar(props: Readonly<NavbarProps>) {
                   </button>
                 ) : undefined}
 
+                {props.cta[0] === 'becomePartner' ? (
+                  <button onClick={() => router.push('#contactSalesForm')} id="become-partner-button" className="flex justify-center whitespace-nowrap rounded-lg border border-transparent bg-primary px-3 py-1 text-sm font-medium text-white transition-all duration-75 hover:bg-primary-dark focus:outline-none active:bg-primary-dark sm:inline-flex">
+                    {props.textContent.links.becomePartner}
+                  </button>
+                ) : undefined}
+
                 {props.cta[0] === 'payment' ? (
                   <button
                     onClick={() => router.push('#payment')}
