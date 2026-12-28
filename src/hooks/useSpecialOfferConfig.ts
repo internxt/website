@@ -1065,7 +1065,7 @@ export const COUPON_CODES = {
   mohit: PromoCodeName.mohit,
   astech: PromoCodeName.astech,
   astrotim: PromoCodeName.astrotim,
-  kripesh: PromoCodeName.kripesh,
+  kripesh: PromoCodeName.Kripesh,
 };
 
 interface OfferConfig {
