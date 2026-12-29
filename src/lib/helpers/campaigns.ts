@@ -34,6 +34,7 @@ const CAMPAIGN_EXCEPTIONS: ReadonlySet<PromoCodeName> = new Set([
   PromoCodeName.heise87,
   PromoCodeName.awde87,
   PromoCodeName.igraal87,
+  PromoCodeName.igraales87,
   PromoCodeName.shoop87,
   PromoCodeName.tdes87,
   PromoCodeName.tdpt87,

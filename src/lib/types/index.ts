@@ -507,6 +507,7 @@ export enum PromoCodeName {
   mohit = 'MOHIT',
   astech = 'ASTECH',
   astrotim = 'ASTROTIM',
+  igraales87 = 'IGRAALES87',
 }
 
 export interface PromoCodeProps {
