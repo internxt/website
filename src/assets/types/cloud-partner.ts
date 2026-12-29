@@ -27,7 +27,7 @@ export interface FeatureSection {
 export interface PartnerRoutesSection {
   title: string;
   description: string;
-  cards: PartnerRouteCard[];
+  cards: { distributors: PartnerRouteCard; mspsResellers: PartnerRouteCard; serviceProviders: PartnerRouteCard };
 }
 
 export interface PartnerRouteCard {
@@ -52,7 +52,7 @@ export interface HowPartnersEarnSection {
   title: string;
   description: string;
   listPriceLabel: string;
-  points: TitleDescription[];
+  points: { ownPrice: TitleDescription; noHiddenFees: TitleDescription; twoWaysToBill: TitleDescription };
   calculator: EarningsCalculator;
   packageIt: TitleDescription & { cta: string };
 }
@@ -114,7 +114,7 @@ export interface Cards {
 export interface BuiltForBackupSection {
   title: string;
   description: string;
-  cards: BackupCard[];
+  cards: { setupGuides: BackupCard; objectLock: BackupCard; noMinimumDuration: BackupCard; europeanRegions: BackupCard };
 }
 
 export interface BackupCard {

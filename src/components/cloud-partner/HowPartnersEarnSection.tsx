@@ -15,7 +15,6 @@ const MAX_TB = 5000;
 const STEP_TB = 10;
 const DEFAULT_TB = 100;
 const STORAGE_PRESETS_TB = [10, 50, 100, 500, 1000, 5000];
-const ICONS = [Tag, ShieldCheck, CalendarBlank];
 
 const formatStorage = (tb: number, lang: string) => (tb >= 1000 ? `${new Intl.NumberFormat(lang, { maximumFractionDigits: 2 }).format(tb / 1000)} PB` : `${tb} TB`);
 const formatEur = (value: number, lang: string, fractionDigits: number) => new Intl.NumberFormat(lang, { style: 'currency', currency: 'EUR', minimumFractionDigits: fractionDigits, maximumFractionDigits: fractionDigits }).format(value);
@@ -23,6 +22,11 @@ const formatEur = (value: number, lang: string, fractionDigits: number) => new I
 export default function HowPartnersEarnSection({ textContent, lang }: Readonly<HowPartnersEarnSectionProps>): JSX.Element {
   const [storageTb, setStorageTb] = useState(DEFAULT_TB);
   const { calculator, packageIt } = textContent;
+  const points = [
+    { id: 'ownPrice', icon: Tag, text: textContent.points.ownPrice },
+    { id: 'noHiddenFees', icon: ShieldCheck, text: textContent.points.noHiddenFees },
+    { id: 'twoWaysToBill', icon: CalendarBlank, text: textContent.points.twoWaysToBill },
+  ];
   const listPrice = formatEur(LIST_PRICE_EUR_PER_TB_MONTH, lang, 2);
   const yearlySpend = formatEur(storageTb * LIST_PRICE_EUR_PER_TB_MONTH * 12, lang, 0);
 
@@ -39,18 +43,15 @@ export default function HowPartnersEarnSection({ textContent, lang }: Readonly<H
             <span className="text-base text-gray-80">{textContent.listPriceLabel}</span>
           </div>
           <div className="flex flex-col gap-5">
-            {textContent.points.map((point, index) => {
-              const Icon = ICONS[index];
-              return (
-                <div key={point.title} className="flex gap-4">
-                  <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-white"><Icon size={24} className="text-primary" /></div>
-                  <div className="flex flex-col gap-1">
-                    <p className="text-xl font-medium text-gray-100">{point.title}</p>
-                    <p className="text-base font-normal leading-tight text-gray-55">{point.description}</p>
-                  </div>
+            {points.map((point) => (
+              <div key={point.id} className="flex gap-4">
+                <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-white"><point.icon size={24} className="text-primary" /></div>
+                <div className="flex flex-col gap-1">
+                  <p className="text-xl font-medium text-gray-100">{point.text.title}</p>
+                  <p className="text-base font-normal leading-tight text-gray-55">{point.text.description}</p>
                 </div>
-              );
-            })}
+              </div>
+            ))}
           </div>
         </div>
         <div className="flex flex-col gap-6 rounded-16 bg-white p-6 shadow-soft lg:p-8">

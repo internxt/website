@@ -4,10 +4,13 @@ export interface SpecialOfferText {
   HeroSection: HeroSection;
   PriorityHeroSection: PriorityHeroSection;
   GiftHeroSection: HeroSection;
+  NewYearHeroSection: NewYearHeroSection;
   ReviewSection: ReviewSection;
+  ResolutionsSection: ResolutionsSection;
   TrustedBySection: TrustedBySection;
   NextGenSection: NextGenSection;
   ctaSection: NextGenSection;
+  newYearCtaSection: NextGenSection;
   ctaSection2: NextGenSection;
   tableSection: TableSection;
   FeaturesSection: FeaturesSection;
@@ -122,6 +125,42 @@ export interface Products {
   meet: string;
   mail: string;
   photos: string;
+}
+
+export interface NewYearHeroSection {
+  products: Products;
+  eyebrow: string;
+  title: string;
+  subtitle: string;
+  description: string;
+  checklist: string[];
+  cta: string;
+  secondaryCta: string;
+  guarantee: string;
+  illustration: NewYearIllustration;
+}
+
+export interface NewYearIllustration {
+  month: string;
+  year: string;
+  listTitle: string;
+  discarded: string[];
+  kept: string;
+}
+
+export interface ResolutionsSection {
+  eyebrow: string;
+  title: string;
+  description: string;
+  meaningTitle: string;
+  cards: { postQuantum: ResolutionCard; openSource: ResolutionCard; zeroKnowledge: ResolutionCard };
+}
+
+export interface ResolutionCard {
+  label: string;
+  title: string;
+  description: string;
+  meaning: string;
 }
 
 export interface NextGenSection {
