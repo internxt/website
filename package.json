@@ -38,7 +38,7 @@
     "@stripe/stripe-js": "^4.1.0",
     "@types/offscreencanvas": "^2019.7.3",
     "autoprefixer": "^10.0.2",
-    "axios": "^1.20.0",
+    "axios": "^1.22.0",
     "browser-image-compression": "^2.0.2",
     "bytes": "^3.1.0",
     "cookies": "^0.8.0",
@@ -121,11 +121,12 @@
     "tinyglobby/picomatch": "^4.0.3",
     "sharp": "^0.35.5",
     "jspdf": "4.2.1",
-    "postcss-selector-parser": "7.1.6",
+    "postcss-selector-parser": "^7.1.8",
     "ws": "^8.23.1",
     "terser": "^5.51.4",
     "next-csrf/cookie": "^0.7.2",
-    "css-what": "^8.1.0"
+    "css-what": "^8.1.0",
+    "domutils": "^4.1.0"
   },
   "engines": {
     "node": ">=22.0.0"
