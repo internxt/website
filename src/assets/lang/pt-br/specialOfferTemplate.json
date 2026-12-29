@@ -62,12 +62,64 @@
       "guarantee": "Pagamento único · 30 dias de garantia de reembolso"
     }
   },
+  "NewYearHeroSection": {
+    "products": {
+      "drive": "Drive",
+      "antivirus": "Antivirus",
+      "cleaner": "Cleaner",
+      "vpn": "VPN",
+      "meet": "Meet",
+      "mail": "Mail",
+      "photos": "Photos"
+    },
+    "eyebrow": "Edição Ano Novo 2027",
+    "title": "Este ano, cumpra a resolução que **realmente importa**",
+    "subtitle": "{{discount}}% em todos os planos · Anual e vitalício",
+    "description": "Nem academia nem dieta. A resolução mais fácil de 2027 é que ninguém além de você possa ver seus arquivos. Criptografia pós-quântica, código aberto e um ecossistema privado, com **{{discount}}% de desconto** aplicado automaticamente.",
+    "checklist": ["Criptografia pós-quântica", "Código aberto e auditado", "Ecossistema totalmente privado"],
+    "cta": "Cumprir minha resolução",
+    "secondaryCta": "Ver planos",
+    "guarantee": "Desconto aplicado automaticamente · 30 dias de garantia de reembolso",
+    "illustration": {
+      "month": "Janeiro",
+      "year": "2027",
+      "listTitle": "Resoluções 2027",
+      "discarded": ["Ir à academia", "Aprender um idioma"],
+      "kept": "Meus arquivos, só para mim"
+    }
+  },
   "ReviewSection": {
     "forbes": "A Internxt consolida sua posição como alternativa europeia às gigantes da tecnologia",
     "deloitte": "Recebeu o prêmio Deloitte Fast 50, que reconhece as empresas de crescimento mais rápido",
     "techradar": "A Internxt é um excelente serviço de armazenamento na nuvem; acessível, intuitivo e confiável",
     "fortune": "A Internxt está construindo uma internet onde a privacidade e a segurança vêm em primeiro lugar",
     "trustpilot": "Excelente custo-benefício pela segurança e pelos recursos oferecidos. Serviço e suporte excelentes."
+  },
+  "ResolutionsSection": {
+    "eyebrow": "Resoluções 2027",
+    "title": "Três resoluções que você vai cumprir de verdade",
+    "description": "Cada uma é um pilar da Internxt e as três vêm incluídas em todos os planos. Você as marca como cumpridas no dia em que se cadastra.",
+    "meaningTitle": "O que isso significa para você",
+    "cards": {
+      "postQuantum": {
+        "label": "Resolução 1",
+        "title": "Que meus arquivos continuem privados por muitos anos",
+        "description": "Criptografia pós-quântica: seus arquivos são protegidos com algoritmos projetados para resistir aos computadores quânticos do futuro.",
+        "meaning": "O que você guarda em 2027 continuará ilegível para os outros: se a tecnologia avançar, a Internxt também avançará."
+      },
+      "openSource": {
+        "label": "Resolução 2",
+        "title": "Confiar apenas no que posso comprovar",
+        "description": "Código aberto e auditado: nosso código é público no GitHub e revisado por auditores independentes.",
+        "meaning": "Você não precisa acreditar em nós: qualquer pessoa pode verificar que fazemos o que dizemos."
+      },
+      "zeroKnowledge": {
+        "label": "Resolução 3",
+        "title": "Que ninguém analise nem venda meus dados",
+        "description": "Ecossistema de conhecimento zero: Drive, Photos, Mail, Meet, VPN e Antivirus, sem que a Internxt possa ver seu conteúdo.",
+        "meaning": "Seus arquivos são seus. Não os vemos, não os analisamos e não os vendemos."
+      }
+    }
   },
   "TrustedBySection": {
     "description": "A Internxt é sobre ter o controle. Com a Internxt, você tem a tranquilidade de saber que seus dados estão criptografados, protegidos e que sua vida digital pertence a você."
@@ -96,6 +148,11 @@
     "title": "Armazenamento na nuvem com pagamento único",
     "description": "Tenha tranquilidade com este desconto exclusivo. Privacidade e segurança totais.",
     "cta": "Aceitar convite"
+  },
+  "newYearCtaSection": {
+    "title": "Ano novo. Uma nuvem que não consegue ler seus arquivos.",
+    "description": "Comece 2027 com {{discount}}% de desconto em qualquer plano, anual ou vitalício. Sem códigos nem letras miúdas: o desconto já está aplicado.",
+    "cta": "Começar 2027 protegido"
   },
   "ctaSection2": {
     "title": "Entre os planos vitalícios da Internxt: qual devo escolher? 1 TB, 2 TB ou 3 TB?",

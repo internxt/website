@@ -61,12 +61,64 @@
       "guarantee": "Pagamento unico · 30 giorni di garanzia di rimborso"
     }
   },
+  "NewYearHeroSection": {
+    "products": {
+      "drive": "Drive",
+      "antivirus": "Antivirus",
+      "cleaner": "Cleaner",
+      "vpn": "VPN",
+      "meet": "Meet",
+      "mail": "Mail",
+      "photos": "Photos"
+    },
+    "eyebrow": "Edizione Capodanno 2027",
+    "title": "Quest'anno, mantieni il proposito che **conta davvero**",
+    "subtitle": "{{discount}}% su tutti i piani · Annuale e a vita",
+    "description": "Niente palestra né dieta. Il proposito più facile del 2027 è che nessuno tranne te possa vedere i tuoi file. Crittografia post-quantistica, codice open source e un ecosistema privato, con uno **sconto del {{discount}}%** applicato automaticamente.",
+    "checklist": ["Crittografia post-quantistica", "Open source e verificato", "Ecosistema completamente privato"],
+    "cta": "Mantenere il mio proposito",
+    "secondaryCta": "Vedi i piani",
+    "guarantee": "Sconto applicato automaticamente · 30 giorni di garanzia di rimborso",
+    "illustration": {
+      "month": "Gennaio",
+      "year": "2027",
+      "listTitle": "Propositi 2027",
+      "discarded": ["Andare in palestra", "Imparare una lingua"],
+      "kept": "I miei file, solo per me"
+    }
+  },
   "ReviewSection": {
     "forbes": "Internxt consolida la sua posizione come alternativa europea ai giganti tecnologici",
     "deloitte": "Ha ricevuto il premio Deloitte Fast 50, che riconosce le aziende in più rapida crescita",
     "techradar": "Un provider di cloud storage molto attento alla privacy e alla sicurezza",
     "fortune": "Internxt sta costruendo un internet dove la privacy e la sicurezza vengono prima di tutto",
     "trustpilot": "Tantissimo spazio privato e sicuro. Supporto eccellente. Decisamente conveniente."
+  },
+  "ResolutionsSection": {
+    "eyebrow": "Propositi 2027",
+    "title": "Tre propositi che manterrai davvero",
+    "description": "Ognuno è un pilastro di Internxt e tutti e tre sono inclusi in ogni piano. Li spunti il giorno stesso in cui ti iscrivi.",
+    "meaningTitle": "Cosa significa per te",
+    "cards": {
+      "postQuantum": {
+        "label": "Proposito 1",
+        "title": "Che i miei file restino privati per molti anni",
+        "description": "Crittografia post-quantistica: i tuoi file sono protetti con algoritmi progettati per resistere ai computer quantistici del futuro.",
+        "meaning": "Ciò che salvi nel 2027 resterà illeggibile per gli altri: se la tecnologia avanza, anche Internxt lo farà."
+      },
+      "openSource": {
+        "label": "Proposito 2",
+        "title": "Fidarmi solo di ciò che posso verificare",
+        "description": "Open source e verificato: il nostro codice è pubblico su GitHub e viene revisionato da auditor indipendenti.",
+        "meaning": "Non devi crederci sulla parola: chiunque può verificare che facciamo ciò che diciamo."
+      },
+      "zeroKnowledge": {
+        "label": "Proposito 3",
+        "title": "Che nessuno analizzi né venda i miei dati",
+        "description": "Ecosistema a conoscenza zero: Drive, Photos, Mail, Meet, VPN e Antivirus, senza che Internxt possa vedere i tuoi contenuti.",
+        "meaning": "I tuoi file sono tuoi. Non li vediamo, non li analizziamo e non li vendiamo."
+      }
+    }
   },
   "TrustedBySection": {
     "description": "Internxt riguarda il controllo. Con Internxt, hai la tranquillità di sapere che i tuoi dati sono crittografati, protetti e che la tua vita digitale ti appartiene."
@@ -95,6 +147,11 @@
     "title": "Massima Privacy con {{discount}}% di sconto",
     "description": "Ottieni tranquillità con questo sconto esclusivo. Privacy e sicurezza totali.",
     "cta": "Accetta l'invito"
+  },
+  "newYearCtaSection": {
+    "title": "Anno nuovo. Un cloud che non può leggere i tuoi file.",
+    "description": "Inizia il 2027 con il {{discount}}% di sconto su qualsiasi piano, annuale o a vita. Niente codici né clausole in piccolo: lo sconto è già applicato.",
+    "cta": "Iniziare il 2027 protetto"
   },
   "ctaSection2": {
     "title": "Il cloud storage più privato al mondo",
