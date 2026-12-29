@@ -62,12 +62,64 @@
       "guarantee": "One-time payment · 30-day money-back guarantee"
     }
   },
+  "NewYearHeroSection": {
+    "products": {
+      "drive": "Drive",
+      "antivirus": "Antivirus",
+      "cleaner": "Cleaner",
+      "vpn": "VPN",
+      "meet": "Meet",
+      "mail": "Mail",
+      "photos": "Photos"
+    },
+    "eyebrow": "New Year 2027 edition",
+    "title": "This year, keep the resolution that **really matters**",
+    "subtitle": "{{discount}}% off all plans · Annual and lifetime",
+    "description": "No gym, no diet. The easiest resolution of 2027 is making sure nobody but you can see your files. Post-quantum encryption, open source and a private ecosystem, with a **{{discount}}% discount** applied automatically.",
+    "checklist": ["Post-quantum encryption", "Open source and audited", "Fully private ecosystem"],
+    "cta": "Keep my resolution",
+    "secondaryCta": "See plans",
+    "guarantee": "Discount applied automatically · 30-day money-back guarantee",
+    "illustration": {
+      "month": "January",
+      "year": "2027",
+      "listTitle": "2027 resolutions",
+      "discarded": ["Hit the gym", "Learn a new language"],
+      "kept": "My files, for my eyes only"
+    }
+  },
   "ReviewSection": {
     "forbes": "Internxt consolidates its position as an European alternative to the tech giants",
     "deloitte": "Received Deloitte Fast 50 Award, which recognizes fastest-growing companies",
     "techradar": "Internxt is an excellent cloud storage service; affordable, intuitive, and reliable",
     "fortune": "Internxt is building an internet where privacy and security come first",
     "trustpilot": "Outstanding value given the security and features offered. Excellent service and support."
+  },
+  "ResolutionsSection": {
+    "eyebrow": "2027 resolutions",
+    "title": "Three resolutions you will actually keep",
+    "description": "Each one is a pillar of Internxt, and all three come included in every plan. You tick them off the day you sign up.",
+    "meaningTitle": "What it means for you",
+    "cards": {
+      "postQuantum": {
+        "label": "Resolution 1",
+        "title": "Keep my files private for many years to come",
+        "description": "Post-quantum encryption: your files are protected with algorithms designed to withstand the quantum computers of the future.",
+        "meaning": "What you store in 2027 will stay unreadable to others: as technology advances, so will Internxt."
+      },
+      "openSource": {
+        "label": "Resolution 2",
+        "title": "Only trust what I can verify",
+        "description": "Open source and audited: our code is public on GitHub and reviewed by independent auditors.",
+        "meaning": "You don't have to take our word for it: anyone can verify that we do what we say."
+      },
+      "zeroKnowledge": {
+        "label": "Resolution 3",
+        "title": "Make sure nobody analyzes or sells my data",
+        "description": "Zero-knowledge ecosystem: Drive, Photos, Mail, Meet, VPN and Antivirus, without Internxt being able to see your content.",
+        "meaning": "Your files are yours. We don't see them, we don't analyze them and we don't sell them."
+      }
+    }
   },
   "TrustedBySection": {
     "description": "Internxt is about being in control. With Internxt, you get peace of mind knowing that your data is encrypted, protected and your digital life belongs to you."
@@ -96,6 +148,11 @@
     "title": "One time payment cloud storage",
     "description": "Get peace of mind with this exclusive discount. Total privacy and security.",
     "cta": "Accept Invite"
+  },
+  "newYearCtaSection": {
+    "title": "New year. A cloud that can't read your files.",
+    "description": "Start 2027 with {{discount}}% off any plan, annual or lifetime. No codes, no fine print: the discount is already applied.",
+    "cta": "Start 2027 protected"
   },
   "ctaSection2": {
     "title": "Among Internxt’s lifetime plans: Which one should I choose? 1TB, 2TB, or 3TB?",

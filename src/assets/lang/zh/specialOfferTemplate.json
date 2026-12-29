@@ -59,12 +59,64 @@
       "guarantee": "一次性付款 · 30天退款保证"
     }
   },
+  "NewYearHeroSection": {
+    "products": {
+      "drive": "Drive",
+      "antivirus": "杀毒软件",
+      "cleaner": "清理工具",
+      "vpn": "VPN",
+      "meet": "Meet",
+      "mail": "邮箱",
+      "photos": "Photos"
+    },
+    "eyebrow": "2027 新年特别版",
+    "title": "今年，实现那个**真正重要**的新年目标",
+    "subtitle": "所有方案享{{discount}}%折扣 · 年付和终身",
+    "description": "不用健身，也不用节食。2027年最容易实现的目标：除了你，没人能看到你的文件。后量子加密、开源代码和私密的生态系统，**{{discount}}%折扣**自动生效。",
+    "checklist": ["后量子加密", "开源且经过审计", "完全私密的生态系统"],
+    "cta": "实现我的目标",
+    "secondaryCta": "查看方案",
+    "guarantee": "折扣自动应用 · 30天退款保证",
+    "illustration": {
+      "month": "一月",
+      "year": "2027",
+      "listTitle": "2027 新年目标",
+      "discarded": ["去健身房", "学一门新语言"],
+      "kept": "我的文件，只有我能看"
+    }
+  },
   "ReviewSection": {
     "forbes": "Internxt巩固了其作为欧洲科技巨头替代方案的地位",
     "deloitte": "荣获德勤Fast 50大奖，表彰增长最快的企业",
     "techradar": "注重隐私和安全的云存储服务商",
     "fortune": "Internxt正在构建一个以隐私和安全为先的互联网",
     "trustpilot": "大量私密、安全的存储空间。出色的支持。绝对物有所值。"
+  },
+  "ResolutionsSection": {
+    "eyebrow": "2027 新年目标",
+    "title": "三个你一定能实现的新年目标",
+    "description": "每一个都是 Internxt 的支柱，三个都包含在所有方案中。注册当天即可全部达成。",
+    "meaningTitle": "这对你意味着什么",
+    "cards": {
+      "postQuantum": {
+        "label": "目标 1",
+        "title": "让我的文件在多年后依然保持私密",
+        "description": "后量子加密：你的文件由专为抵御未来量子计算机而设计的算法保护。",
+        "meaning": "你在2027年保存的内容，对他人将始终不可读：技术在进步，Internxt 也在进步。"
+      },
+      "openSource": {
+        "label": "目标 2",
+        "title": "只信任我能验证的东西",
+        "description": "开源且经过审计：我们的代码在 GitHub 上公开，并由独立审计机构审查。",
+        "meaning": "你无需相信我们的话：任何人都可以验证我们言行一致。"
+      },
+      "zeroKnowledge": {
+        "label": "目标 3",
+        "title": "不让任何人分析或出售我的数据",
+        "description": "零知识生态系统：Drive、Photos、Mail、Meet、VPN 和 Antivirus，Internxt 无法看到你的内容。",
+        "meaning": "你的文件属于你。我们不看、不分析、也不出售。"
+      }
+    }
   },
   "TrustedBySection": {
     "description": "Internxt 让您掌握控制权。使用 Internxt，您可以放心，您的数据已加密、受到保护，您的数字生活属于您自己。"
@@ -88,6 +140,11 @@
     "title": "最大隐私保护享{{discount}}%折扣",
     "description": "通过这个独家折扣获得内心平静。完全的隐私和安全。",
     "cta": "接受邀请"
+  },
+  "newYearCtaSection": {
+    "title": "新的一年，一个无法读取你文件的云。",
+    "description": "以{{discount}}%折扣开启2027年，任意方案，年付或终身。没有优惠码，没有小字条款：折扣已自动生效。",
+    "cta": "安全开启 2027"
   },
   "ctaSection2": {
     "title": "全球最私密的云存储",

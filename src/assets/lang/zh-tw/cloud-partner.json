@@ -12,26 +12,26 @@
   "PartnerRoutesSection": {
     "title": "與 Internxt 合作的三種方式",
     "description": "選擇與您的銷售模式相符的路徑。同樣的儲存，同樣的規則，涵蓋全歐洲的同一個計劃。",
-    "cards": [
-      {
+    "cards": {
+      "distributors": {
         "title": "代理商",
         "description": "將 Internxt S3 加入您的產品線，推廣給您所在區域的 MSP 和經銷商。",
         "bullets": ["您自行設定合作夥伴價格", "Internxt 在您所在區域提供的合作夥伴潛在客戶", "按月依用量計費，一張發票"],
         "cta": "成為代理商"
       },
-      {
+      "mspsResellers": {
         "title": "MSP 和經銷商",
         "description": "透過您的代理商轉售 Internxt S3，或將其整合到您的託管備份服務中。",
         "bullets": ["線上點選即簽協議，無最低承諾", "依客戶子帳戶按月計費", "針對年度訂單的 12 個月容量方案", "銷售和技術培訓，即用型行銷活動套件"],
         "cta": "成為合作夥伴"
       },
-      {
+      "serviceProviders": {
         "title": "服務供應商",
         "description": "透過 API 在 Internxt S3 上運行自有儲存服務的備份廠商和主機代管供應商。",
         "bullets": ["承諾用量的批發價格", "相容 AWS S3 的 API", "專屬技術聯絡人"],
         "cta": "聯絡我們"
       }
-    ]
+    }
   },
   "AccordionSection": {
     "title": "Internxt 合作夥伴計劃的優勢",
@@ -49,20 +49,20 @@
     "title": "合作夥伴如何獲利",
     "description": "一個建議零售價。您決定客戶支付的價格，我們這邊不會侵蝕您的利潤。",
     "listPriceLabel": "每 TB 每月，建議零售價",
-    "points": [
-      {
+    "points": {
+      "ownPrice": {
         "title": "您自行定價",
         "description": "Internxt 建議一個零售價，絕不限定代理商或合作夥伴的收費。"
       },
-      {
+      "noHiddenFees": {
         "title": "無輸出流量費、API 費或隱藏費用",
         "description": "還原和遷移不會讓您的客戶多花一分錢，因此不會有帳單糾紛落到您頭上。"
       },
-      {
+      "twoWaysToBill": {
         "title": "兩種計費方式",
         "description": "依客戶子帳戶按月依用量計費，或針對年度採購訂單的 12 個月預付容量方案。"
       }
-    ],
+    },
     "calculator": {
       "title": "估算您的收益",
       "description": "拖曳滑桿，看看 Internxt S3 能為您的業務帶來多少價值。",
@@ -154,25 +154,25 @@
   "BuiltForBackupSection": {
     "title": "為備份而生",
     "description": "將您已在使用的備份軟體指向 Internxt S3，為客戶保留一份值得信賴的異地副本。",
-    "cards": [
-      {
+    "cards": {
+      "setupGuides": {
         "title": "支援 Veeam 和 Acronis",
         "description": "Veeam Backup and Replication 和 Acronis Cyber Protect 的逐步設定指南。",
         "cta": "閱讀設定指南"
       },
-      {
+      "objectLock": {
         "title": "Object Lock 不可變性",
         "description": "藉助 S3 Object Lock 保護備份副本免受勒索軟體和誤刪除的影響。"
       },
-      {
+      "noMinimumDuration": {
         "title": "無最短儲存期限",
         "description": "可自由刪除每日增量。客戶不再儲存的日子，您永遠不必付費。"
       },
-      {
+      "europeanRegions": {
         "title": "歐洲區域",
         "description": "選擇客戶資料的存放位置，包括英國區域。"
       }
-    ]
+    }
   },
   "TrustedSection": {
     "title": "值得信賴的歐洲物件儲存",

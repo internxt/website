@@ -12,8 +12,8 @@
   "PartnerRoutesSection": {
     "title": "Drei Wege, Partner von Internxt zu werden",
     "description": "Wählen Sie den Weg, der zu Ihrem Vertrieb passt. Gleicher Speicher, gleiche Regeln, ein Programm für ganz Europa.",
-    "cards": [
-      {
+    "cards": {
+      "distributors": {
         "title": "Distributoren",
         "description": "Nehmen Sie Internxt S3 in Ihr Portfolio auf und bringen Sie es zu den MSPs und Resellern in Ihrem Gebiet.",
         "bullets": [
@@ -23,7 +23,7 @@
         ],
         "cta": "Distributor werden"
       },
-      {
+      "mspsResellers": {
         "title": "MSPs und Reseller",
         "description": "Verkaufen Sie Internxt S3 weiter oder integrieren Sie es über Ihren Distributor in Ihren Managed-Backup-Service.",
         "bullets": [
@@ -34,7 +34,7 @@
         ],
         "cta": "Partner werden"
       },
-      {
+      "serviceProviders": {
         "title": "Service-Provider",
         "description": "Backup-Anbieter und Hosting-Provider, die über die API ihren eigenen Speicherdienst auf Internxt S3 betreiben.",
         "bullets": [
@@ -44,7 +44,7 @@
         ],
         "cta": "Sprechen Sie mit uns"
       }
-    ]
+    }
   },
   "AccordionSection": {
     "title": "Vorteile des Internxt Partnerprogramms",
@@ -62,20 +62,20 @@
     "title": "So verdienen Partner",
     "description": "Ein empfohlener Listenpreis. Sie entscheiden, was Ihre Kunden zahlen, und nichts auf unserer Seite schmälert Ihre Marge.",
     "listPriceLabel": "pro TB und Monat, empfohlener Listenpreis",
-    "points": [
-      {
+    "points": {
+      "ownPrice": {
         "title": "Sie legen Ihren eigenen Preis fest",
         "description": "Internxt empfiehlt einen Listenpreis und schreibt Distributoren oder Partnern nie vor, was sie verlangen."
       },
-      {
+      "noHiddenFees": {
         "title": "Keine Egress-, API- oder versteckten Gebühren",
         "description": "Wiederherstellungen und Migrationen kosten Ihre Kunden nichts extra, sodass keine Streitigkeiten über überraschende Rechnungen bei Ihnen landen."
       },
-      {
+      "twoWaysToBill": {
         "title": "Zwei Abrechnungsmodelle",
         "description": "Monatlicher Verbrauch pro Kunden-Unterkonto oder vorausbezahlte 12-Monats-Kapazitätspakete für jährliche Bestellungen."
       }
-    ],
+    },
     "calculator": {
       "title": "Schätzen Sie Ihre Einnahmen",
       "description": "Bewegen Sie den Regler, um zu sehen, was Internxt S3 für Ihr Geschäft wert sein kann.",
@@ -167,25 +167,25 @@
   "BuiltForBackupSection": {
     "title": "Für Backup gemacht",
     "description": "Richten Sie die Backup-Software, die Sie bereits nutzen, auf Internxt S3 und bewahren Sie eine externe Kopie auf, der Ihre Kunden vertrauen können.",
-    "cards": [
-      {
+    "cards": {
+      "setupGuides": {
         "title": "Bereit für Veeam und Acronis",
         "description": "Schritt-für-Schritt-Anleitungen für Veeam Backup and Replication und Acronis Cyber Protect.",
         "cta": "Einrichtungsanleitungen lesen"
       },
-      {
+      "objectLock": {
         "title": "Unveränderlichkeit mit Object Lock",
         "description": "Schützen Sie Backup-Kopien mit S3 Object Lock vor Ransomware und versehentlichem Löschen."
       },
-      {
+      "noMinimumDuration": {
         "title": "Keine Mindestspeicherdauer",
         "description": "Löschen Sie tägliche Inkremente nach Belieben. Sie zahlen nie für Tage, an denen Ihre Kunden nichts mehr speichern."
       },
-      {
+      "europeanRegions": {
         "title": "Europäische Regionen",
         "description": "Wählen Sie, wo die Daten Ihrer Kunden liegen, einschließlich einer Region im Vereinigten Königreich."
       }
-    ]
+    }
   },
   "TrustedSection": {
     "title": "Vertrauenswürdiger, europäischer Objektspeicher",

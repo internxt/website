@@ -61,12 +61,64 @@
       "guarantee": "Pago único · 30 días de garantía de devolución"
     }
   },
+  "NewYearHeroSection": {
+    "products": {
+      "drive": "Drive",
+      "antivirus": "Antivirus",
+      "cleaner": "Cleaner",
+      "vpn": "VPN",
+      "meet": "Meet",
+      "mail": "Mail",
+      "photos": "Photos"
+    },
+    "eyebrow": "Edición Año Nuevo 2027",
+    "title": "Este año, cumple el propósito que **sí importa**",
+    "subtitle": "{{discount}}% en todos los planes · Anual y de por vida",
+    "description": "Ni gimnasio ni dieta. El propósito más fácil de 2027 es que nadie más que tú pueda ver tus archivos. Cifrado poscuántico, código abierto y un ecosistema privado, con un **{{discount}}% de descuento** que se aplica solo.",
+    "checklist": ["Cifrado poscuántico", "Código abierto y auditado", "Ecosistema totalmente privado"],
+    "cta": "Cumplir mi propósito",
+    "secondaryCta": "Ver planes",
+    "guarantee": "Descuento aplicado automáticamente · Garantía de devolución de 30 días",
+    "illustration": {
+      "month": "Enero",
+      "year": "2027",
+      "listTitle": "Propósitos 2027",
+      "discarded": ["Ir al gimnasio", "Aprender inglés"],
+      "kept": "Mis archivos, solo míos"
+    }
+  },
   "ReviewSection": {
     "forbes": "Internxt consolida su posición como alternativa europea a los gigantes tecnológicos",
     "deloitte": "Recibió el premio Deloitte Fast 50, que reconoce a las empresas de más rápido crecimiento",
     "techradar": "Un proveedor de almacenamiento en la nube muy comprometido con la privacidad y la seguridad",
     "fortune": "Internxt está construyendo un internet donde la privacidad y la seguridad son lo primero",
     "trustpilot": "Montones de espacio privado y seguro. Soporte excelente. Sin duda, una buena relación calidad-precio."
+  },
+  "ResolutionsSection": {
+    "eyebrow": "Propósitos 2027",
+    "title": "Tres propósitos que sí vas a cumplir",
+    "description": "Cada uno es un pilar de Internxt y los tres vienen incluidos en todos los planes. Los marcas como cumplidos el día que te das de alta.",
+    "meaningTitle": "Qué significa para ti",
+    "cards": {
+      "postQuantum": {
+        "label": "Propósito 1",
+        "title": "Que mis archivos sigan siendo privados dentro de muchos años",
+        "description": "Cifrado poscuántico: tus archivos se protegen con algoritmos diseñados para resistir a los ordenadores cuánticos del futuro.",
+        "meaning": "Lo que guardas en 2027 seguirá siendo ilegible para otros: aunque la tecnología avance, Internxt también lo hará."
+      },
+      "openSource": {
+        "label": "Propósito 2",
+        "title": "Fiarme solo de lo que puedo comprobar",
+        "description": "Código abierto y auditado: nuestro código es público en GitHub y lo revisan auditores independientes.",
+        "meaning": "No tienes que creernos: cualquiera puede verificar que hacemos lo que decimos."
+      },
+      "zeroKnowledge": {
+        "label": "Propósito 3",
+        "title": "Que nadie analice ni venda mis datos",
+        "description": "Ecosistema de conocimiento cero: Drive, Photos, Mail, Meet, VPN y Antivirus, sin que Internxt pueda ver tu contenido.",
+        "meaning": "Tus archivos son tuyos. No los vemos, no los analizamos y no los vendemos."
+      }
+    }
   },
   "TrustedBySection": {
     "description": "Internxt se trata de tener el control. Con Internxt, tienes la tranquilidad de saber que tus datos están cifrados, protegidos y que tu vida digital te pertenece a ti."
@@ -95,6 +147,11 @@
     "title": "Máxima Privacidad con {{discount}}% de descuento",
     "description": "Obtén tranquilidad con este descuento exclusivo.",
     "cta": "Aceptar Invitación"
+  },
+  "newYearCtaSection": {
+    "title": "Año nuevo. Una nube que no puede leer tus archivos.",
+    "description": "Empieza 2027 con un {{discount}}% de descuento en cualquier plan, anual o de por vida. Sin códigos ni letra pequeña: el descuento ya está aplicado.",
+    "cta": "Empezar 2027 protegido"
   },
   "ctaSection2": {
     "title": "El almacenamiento en la nube más privado del mundo",
